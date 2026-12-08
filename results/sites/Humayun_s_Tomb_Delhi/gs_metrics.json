@@ -1,0 +1,16 @@
+{
+ "scene_id": 139979,
+ "label": "Humayun's_Tomb,_Delhi",
+ "n_train": 284,
+ "n_test": 41,
+ "iters": 15000,
+ "n_gaussians": 964075,
+ "n_floaters_pruned": 83517,
+ "psnr": 14.882417216153666,
+ "ssim": 0.6208001226186752,
+ "psnr_identity_colour": 12.225087418142655,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 24.233922096093497,
+ "scene_scale": 7.9523606300354,
+ "arc_deg": 190.0
+}

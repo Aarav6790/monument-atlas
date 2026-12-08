@@ -1,0 +1,142 @@
+[
+ {
+  "monument": "Amber_Fort",
+  "source": "published",
+  "psnr": 14.721789774592397,
+  "ssim": 0.4603055138140917,
+  "size_mb": 294.9
+ },
+ {
+  "monument": "Charminar",
+  "source": "published",
+  "psnr": 13.025580827074304,
+  "ssim": 0.5520553722595557,
+  "size_mb": 111.6
+ },
+ {
+  "monument": "Chennakesava_Temple_Belur",
+  "source": "refit",
+  "psnr": 16.24397173813538,
+  "ssim": 0.544352085713078,
+  "size_mb": 144.9
+ },
+ {
+  "monument": "Chennakesava_Temple_Somanathapura",
+  "source": "published",
+  "psnr": 14.59563177434468,
+  "ssim": 0.49186368388208473,
+  "size_mb": 214.1
+ },
+ {
+  "monument": "Durga_Temple_Aihole",
+  "source": "published",
+  "psnr": 17.417877058758403,
+  "ssim": 0.6715835332870483,
+  "size_mb": 192.1
+ },
+ {
+  "monument": "Gateway_of_India",
+  "source": "refit",
+  "psnr": 14.95466815812765,
+  "ssim": 0.6694569580438661,
+  "size_mb": 114.8
+ },
+ {
+  "monument": "Harmandir_Sahib",
+  "source": "published",
+  "psnr": 13.760971996239203,
+  "ssim": 0.6203854368176571,
+  "size_mb": 22.9
+ },
+ {
+  "monument": "Hawa_Mahal",
+  "source": "published",
+  "psnr": 16.83749791830195,
+  "ssim": 0.5924178320308064,
+  "size_mb": 273.2
+ },
+ {
+  "monument": "Hoysaleswara_Temple",
+  "source": "published",
+  "psnr": 13.604709916420212,
+  "ssim": 0.3909505217203072,
+  "size_mb": 143.2
+ },
+ {
+  "monument": "Humayun_s_Tomb_Delhi",
+  "source": "published",
+  "psnr": 14.882417216153666,
+  "ssim": 0.6208001226186752,
+  "size_mb": 239.1
+ },
+ {
+  "monument": "Itmad-Ud-Daulah_s_Tomb",
+  "source": "published",
+  "psnr": 14.927316457568967,
+  "ssim": 0.5951855340424705,
+  "size_mb": 167.8
+ },
+ {
+  "monument": "Jama_Masjid_Delhi",
+  "source": "published",
+  "psnr": 12.883216681243505,
+  "ssim": 0.6271486192941665,
+  "size_mb": 103.4
+ },
+ {
+  "monument": "Konark_Sun_Temple",
+  "source": "published",
+  "psnr": 14.194753358833692,
+  "ssim": 0.5256148235578286,
+  "size_mb": 165.3
+ },
+ {
+  "monument": "Lotus_Mahal_Hampi",
+  "source": "published",
+  "psnr": 15.440593783872268,
+  "ssim": 0.6364544791479906,
+  "size_mb": 100.4
+ },
+ {
+  "monument": "Mysore_Palace",
+  "source": "published",
+  "psnr": 13.485978477357206,
+  "ssim": 0.594026743358857,
+  "size_mb": 79.2
+ },
+ {
+  "monument": "Qutb_Minar",
+  "source": "published",
+  "psnr": 14.205806525164219,
+  "ssim": 0.656866763319288,
+  "size_mb": 110.4
+ },
+ {
+  "monument": "Shore_Temple",
+  "source": "published",
+  "psnr": 16.860597957618136,
+  "ssim": 0.7191536149808339,
+  "size_mb": 78.9
+ },
+ {
+  "monument": "Taj_Mahal",
+  "source": "published",
+  "psnr": 15.359020551982992,
+  "ssim": 0.6599074871767134,
+  "size_mb": 98.1
+ },
+ {
+  "monument": "Victoria_Memorial_Kolkata",
+  "source": "published",
+  "psnr": 16.228114705855916,
+  "ssim": 0.6830482448256293,
+  "size_mb": 108.7
+ },
+ {
+  "monument": "Vittala_Temple",
+  "source": "refit",
+  "psnr": 17.13592305114425,
+  "ssim": 0.6627169052759806,
+  "size_mb": 101.6
+ }
+]

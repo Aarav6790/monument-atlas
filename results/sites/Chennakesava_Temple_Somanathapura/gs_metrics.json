@@ -1,0 +1,16 @@
+{
+ "scene_id": 203574,
+ "label": "Chennakesava_Temple,_Somanathapura",
+ "n_train": 303,
+ "n_test": 44,
+ "iters": 15000,
+ "n_gaussians": 863114,
+ "n_floaters_pruned": 73460,
+ "psnr": 14.59563177434468,
+ "ssim": 0.49186368388208473,
+ "psnr_identity_colour": 13.436288228998313,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 23.09000542561213,
+ "scene_scale": 6.005429744720459,
+ "arc_deg": 220.0
+}

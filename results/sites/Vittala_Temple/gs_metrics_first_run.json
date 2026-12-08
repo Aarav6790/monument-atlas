@@ -1,0 +1,16 @@
+{
+ "scene_id": 208749,
+ "label": "Vittala_Temple",
+ "n_train": 142,
+ "n_test": 21,
+ "iters": 15000,
+ "n_gaussians": 447997,
+ "n_floaters_pruned": 32891,
+ "psnr": 15.648449094324363,
+ "ssim": 0.6367119266873315,
+ "psnr_identity_colour": 13.441215900418765,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 20.26466234922409,
+ "scene_scale": 11.616697311401367,
+ "arc_deg": 220.0
+}

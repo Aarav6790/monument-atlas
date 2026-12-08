@@ -1,0 +1,12 @@
+it 500 psnr 18.63 140s
+it 1000 psnr 19.24 295s
+it 1500 psnr 19.76 462s
+it 2000 psnr 19.65 633s
+it 2500 psnr 20.40 789s
+it 3000 psnr 20.86 948s
+it 3500 psnr 20.61 1100s
+it 4000 psnr 20.40 1266s
+it 4500 psnr 20.76 1435s
+it 5000 psnr 20.97 1605s
+it 5500 psnr 20.44 1760s
+it 6000 psnr 20.96 1908s

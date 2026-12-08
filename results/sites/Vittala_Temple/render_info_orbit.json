@@ -1,0 +1,26 @@
+{
+ "scene_id": 208749,
+ "label": "Vittala_Temple",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 220.0,
+ "full_360": false,
+ "az_range": [
+  75.0,
+  285.0
+ ],
+ "elev_range": [
+  -2.3267757688795965,
+  -2.3267757688795965
+ ],
+ "train_elev_p95": 2.8253836447120415,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 7.28818162412793,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 46141,
+ "obj_radius": 2.6993265274547884,
+ "focal": 974.7101425091168,
+ "n_gaussians": 401856,
+ "video": "orbit_orbit.mp4"
+}

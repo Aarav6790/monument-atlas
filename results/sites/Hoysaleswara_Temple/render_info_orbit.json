@@ -1,0 +1,26 @@
+{
+ "scene_id": 207483,
+ "label": "Hoysaleswara_Temple",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 250.0,
+ "full_360": false,
+ "az_range": [
+  5.0,
+  245.0
+ ],
+ "elev_range": [
+  -1.6931247277480894,
+  -1.6931247277480894
+ ],
+ "train_elev_p95": 2.989769769787182,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 5.899952007479808,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 123497,
+ "obj_radius": 2.1851674101777063,
+ "focal": 974.2337992686525,
+ "n_gaussians": 453841,
+ "video": "orbit_orbit.mp4"
+}

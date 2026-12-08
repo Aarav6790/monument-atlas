@@ -1,0 +1,16 @@
+{
+ "scene_id": 159326,
+ "label": "Victoria_Memorial,_Kolkata",
+ "n_train": 295,
+ "n_test": 43,
+ "iters": 15000,
+ "n_gaussians": 438157,
+ "n_floaters_pruned": 37361,
+ "psnr": 16.228114705855916,
+ "ssim": 0.6830482448256293,
+ "psnr_identity_colour": 13.636230093907313,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 21.832435870170592,
+ "scene_scale": 7.294530391693115,
+ "arc_deg": 360.0
+}

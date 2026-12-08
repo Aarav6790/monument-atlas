@@ -1,0 +1,19 @@
+{
+ "scene_id": 113418,
+ "label": "Itmad-Ud-Daulah's Tomb",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 233,
+ "n_test": 34,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 15.55170714873295,
+ "ssim": 0.5468849807101137,
+ "psnr_identity_colour": 14.354242275147095,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 29.505845085779825,
+ "eval_minutes": 4.52470584710439,
+ "arc_deg": 150.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

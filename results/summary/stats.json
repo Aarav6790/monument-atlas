@@ -1,0 +1,437 @@
+{
+ "paired": {
+  "n": 10,
+  "gs_ssim_mean": 0.5911,
+  "nerf_ssim_mean": 0.5168,
+  "ssim_gap_mean": 0.0743,
+  "ssim_gap_min": 0.0414,
+  "ssim_gap_max": 0.1196,
+  "ssim_gap_min_site": "Hoysaleswara_Temple",
+  "ssim_gap_max_site": "Chennakesava_Temple_Somanathapura",
+  "gs_wins_ssim": 10,
+  "ssim_rel_gap_mean": 0.1529,
+  "ssim_rel_gap_min": 0.0765,
+  "ssim_rel_gap_max": 0.3214,
+  "rel_gap_by_site": {
+   "Chennakesava_Temple_Belur": 0.27,
+   "Chennakesava_Temple_Somanathapura": 0.321,
+   "Gateway_of_India": 0.16,
+   "Hawa_Mahal": 0.17,
+   "Hoysaleswara_Temple": 0.118,
+   "Humayun_s_Tomb_Delhi": 0.076,
+   "Itmad-Ud-Daulah_s_Tomb": 0.088,
+   "Taj_Mahal": 0.079,
+   "Victoria_Memorial_Kolkata": 0.123,
+   "Vittala_Temple": 0.123
+  },
+  "gs_psnr_mean": 15.4769,
+  "nerf_psnr_mean": 15.2586,
+  "psnr_gap_mean": 0.2183,
+  "nerf_wins_psnr": 4,
+  "wilcoxon_ssim_p": 0.002,
+  "wilcoxon_psnr_p": 0.4922,
+  "rank_agreement_ssim": {
+   "rho": 0.915,
+   "p": 0.0,
+   "n": 10
+  },
+  "rank_agreement_psnr": {
+   "rho": 0.83,
+   "p": 0.003,
+   "n": 10
+  },
+  "gs_minutes_mean": 24.5478,
+  "nerf_minutes_mean": 34.5856,
+  "gs_size_mb_mean": 160.55,
+  "raw_colour_drop_nerf": 1.6629,
+  "raw_colour_drop_gs": 2.3192
+ },
+ "machine_A_sites": {
+  "n": 10,
+  "nerf_psnr_mean": 15.9369,
+  "gs_psnr_640_mean": 14.7746,
+  "nerf_minus_gs_mean": 1.1623,
+  "nerf_ahead": 10,
+  "nerf_ahead_by_over_0p1": 8,
+  "max_site": "Jama_Masjid_Delhi",
+  "max": 3.477,
+  "wilcoxon_psnr_p": 0.002
+ },
+ "all20_nerf_psnr_ahead": 14,
+ "resolution_effect_psnr": 0.1996,
+ "resolution_effect_ssim": -0.0256,
+ "resolution_effect_n": 17,
+ "scale_fix": {
+  "Chennakesava_Temple_Belur": {
+   "scale_first": 10.1984,
+   "psnr": [
+    15.6921,
+    16.244
+   ],
+   "ssim": [
+    0.5303,
+    0.5444
+   ]
+  },
+  "Gateway_of_India": {
+   "scale_first": 34.365,
+   "psnr": [
+    13.1503,
+    14.9547
+   ],
+   "ssim": [
+    0.6305,
+    0.6695
+   ]
+  },
+  "Vittala_Temple": {
+   "scale_first": 11.6167,
+   "psnr": [
+    15.6484,
+    17.1359
+   ],
+   "ssim": [
+    0.6367,
+    0.6627
+   ]
+  }
+ },
+ "funnel": {
+  "registered": 13886,
+  "usable": 12179,
+  "selected": 3232,
+  "dropped": 191,
+  "kept": 3041,
+  "person_masked": 1782,
+  "train": 2656,
+  "test": 385,
+  "drop_reasons": {
+   "near-greyscale": 175,
+   "people 27%": 1,
+   "people 20%": 3,
+   "people 24%": 2,
+   "people 26%": 1,
+   "people 19%": 4,
+   "flat/featureless": 1,
+   "people 21%": 2,
+   "people 23%": 1,
+   "people 31%": 1
+  },
+  "bands_available": {
+   "ground": 10122,
+   "raised": 46,
+   "high": 6,
+   "aerial": 0
+  },
+  "per_site": {
+   "Chennakesava_Temple_Belur": [
+    947,
+    545,
+    279,
+    267,
+    233,
+    34
+   ],
+   "Chennakesava_Temple_Somanathapura": [
+    906,
+    738,
+    350,
+    347,
+    303,
+    44
+   ],
+   "Gateway_of_India": [
+    446,
+    445,
+    350,
+    322,
+    281,
+    41
+   ],
+   "Hawa_Mahal": [
+    550,
+    550,
+    350,
+    343,
+    300,
+    43
+   ],
+   "Hoysaleswara_Temple": [
+    1354,
+    1008,
+    349,
+    332,
+    290,
+    42
+   ],
+   "Humayun_s_Tomb_Delhi": [
+    2447,
+    2391,
+    349,
+    325,
+    284,
+    41
+   ],
+   "Itmad-Ud-Daulah_s_Tomb": [
+    654,
+    582,
+    335,
+    270,
+    236,
+    34
+   ],
+   "Taj_Mahal": [
+    5334,
+    4768,
+    350,
+    334,
+    292,
+    42
+   ],
+   "Victoria_Memorial_Kolkata": [
+    945,
+    943,
+    350,
+    338,
+    295,
+    43
+   ],
+   "Vittala_Temple": [
+    303,
+    209,
+    170,
+    163,
+    142,
+    21
+   ]
+  }
+ },
+ "all20": {
+  "registered_total": 21128,
+  "registered_min": 151,
+  "registered_max": 5334,
+  "selected_min": 147,
+  "selected_max": 350,
+  "aerial_total": 14,
+  "n_test_min": 19,
+  "n_test_max": 44,
+  "sites_capped": 20,
+  "frac_used_median": 0.4673
+ },
+ "spearman": {
+  "n_registered": {
+   "gs_ssim_20": {
+    "rho": -0.165,
+    "p": 0.486,
+    "n": 20
+   },
+   "gs_psnr_20": {
+    "rho": -0.335,
+    "p": 0.148,
+    "n": 20
+   },
+   "nerf_ssim_10": {
+    "rho": -0.018,
+    "p": 0.96,
+    "n": 10
+   },
+   "nerf_psnr_20": {
+    "rho": -0.326,
+    "p": 0.16,
+    "n": 20
+   },
+   "ssim_gap_10": {
+    "rho": -0.406,
+    "p": 0.244,
+    "n": 10
+   }
+  },
+  "n_selected": {
+   "gs_ssim_20": {
+    "rho": 0.094,
+    "p": 0.694,
+    "n": 20
+   },
+   "gs_psnr_20": {
+    "rho": -0.27,
+    "p": 0.25,
+    "n": 20
+   },
+   "nerf_ssim_10": {
+    "rho": -0.007,
+    "p": 0.984,
+    "n": 10
+   },
+   "nerf_psnr_20": {
+    "rho": -0.123,
+    "p": 0.604,
+    "n": 20
+   },
+   "ssim_gap_10": {
+    "rho": -0.067,
+    "p": 0.854,
+    "n": 10
+   }
+  },
+  "arc_deg": {
+   "gs_ssim_20": {
+    "rho": 0.329,
+    "p": 0.156,
+    "n": 20
+   },
+   "gs_psnr_20": {
+    "rho": 0.145,
+    "p": 0.541,
+    "n": 20
+   },
+   "nerf_ssim_10": {
+    "rho": 0.278,
+    "p": 0.437,
+    "n": 10
+   },
+   "nerf_psnr_20": {
+    "rho": 0.192,
+    "p": 0.417,
+    "n": 20
+   },
+   "ssim_gap_10": {
+    "rho": -0.105,
+    "p": 0.773,
+    "n": 10
+   }
+  },
+  "view_entropy": {
+   "gs_ssim_20": {
+    "rho": 0.284,
+    "p": 0.225,
+    "n": 20
+   },
+   "gs_psnr_20": {
+    "rho": 0.171,
+    "p": 0.47,
+    "n": 20
+   },
+   "nerf_ssim_10": {
+    "rho": 0.43,
+    "p": 0.214,
+    "n": 10
+   },
+   "nerf_psnr_20": {
+    "rho": 0.156,
+    "p": 0.51,
+    "n": 20
+   },
+   "ssim_gap_10": {
+    "rho": -0.103,
+    "p": 0.777,
+    "n": 10
+   }
+  }
+ },
+ "arc_tiers": {
+  "360": {
+   "n": 3,
+   "gs_ssim": 0.6666,
+   "gs_psnr": 15.2643,
+   "nerf_psnr": 15.8763,
+   "n_paired": 2,
+   "nerf_ssim_paired": 0.6099,
+   "gs_ssim_paired": 0.6715,
+   "sites": [
+    "Qutb_Minar",
+    "Taj_Mahal",
+    "Victoria_Memorial_Kolkata"
+   ]
+  },
+  "190-250": {
+   "n": 10,
+   "gs_ssim": 0.5943,
+   "gs_psnr": 15.0871,
+   "nerf_psnr": 15.8633,
+   "n_paired": 5,
+   "nerf_ssim_paired": 0.4635,
+   "gs_ssim_paired": 0.5421,
+   "sites": [
+    "Chennakesava_Temple_Belur",
+    "Chennakesava_Temple_Somanathapura",
+    "Durga_Temple_Aihole",
+    "Harmandir_Sahib",
+    "Hoysaleswara_Temple",
+    "Humayun_s_Tomb_Delhi",
+    "Jama_Masjid_Delhi",
+    "Mysore_Palace",
+    "Shore_Temple",
+    "Vittala_Temple"
+   ]
+  },
+  "120-180": {
+   "n": 7,
+   "gs_ssim": 0.5759,
+   "gs_psnr": 14.8717,
+   "nerf_psnr": 15.099,
+   "n_paired": 3,
+   "nerf_ssim_paired": 0.5435,
+   "gs_ssim_paired": 0.619,
+   "sites": [
+    "Amber_Fort",
+    "Charminar",
+    "Gateway_of_India",
+    "Hawa_Mahal",
+    "Itmad-Ud-Daulah_s_Tomb",
+    "Konark_Sun_Temple",
+    "Lotus_Mahal_Hampi"
+   ]
+  }
+ },
+ "count_tiers": {
+  "low": {
+   "n": 7,
+   "range": [
+    151,
+    550
+   ],
+   "gs_ssim": 0.6124,
+   "gs_psnr": 15.7135,
+   "nerf_psnr": 16.105,
+   "n_paired": 3,
+   "nerf_ssim_paired": 0.558
+  },
+  "mid": {
+   "n": 6,
+   "range": [
+    583,
+    806
+   ],
+   "gs_ssim": 0.6066,
+   "gs_psnr": 14.2754,
+   "nerf_psnr": 15.9589,
+   "n_paired": 1,
+   "nerf_ssim_paired": 0.5469
+  },
+  "high": {
+   "n": 7,
+   "range": [
+    906,
+    5334
+   ],
+   "gs_ssim": 0.5783,
+   "gs_psnr": 15.0171,
+   "nerf_psnr": 14.781,
+   "n_paired": 6,
+   "nerf_ssim_paired": 0.4911
+  }
+ },
+ "drone": {
+  "n_registered": 176,
+  "elev_min": 10.3889,
+  "elev_max": 28.2292,
+  "elev_median": 17.1803,
+  "tourist_drift": 0.0,
+  "n_test_aerial": 22,
+  "psnr_tourist": 16.8126,
+  "ssim_tourist": 0.6114,
+  "psnr_aerial": 11.5176,
+  "ssim_aerial": 0.5707,
+  "taj_max_tourist_elev": 4.4896
+ }
+}

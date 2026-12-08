@@ -1,0 +1,2824 @@
+{
+ "n_input": 350,
+ "n_dropped": 7,
+ "n_kept": 343,
+ "n_with_person_pixels_masked": 144,
+ "mean_person_frac_kept": 0.012737712311915967,
+ "drop_person_frac": 0.18,
+ "records": [
+  {
+   "file": "00000.jpg",
+   "person_frac": 0.003410216718266254,
+   "blur_var": 710.300543159466,
+   "mean_saturation": 127.54677505919494,
+   "flatness": 0.1958382004735596,
+   "drop_reasons": []
+  },
+  {
+   "file": "00001.jpg",
+   "person_frac": 0.0,
+   "blur_var": 619.4506935030196,
+   "mean_saturation": 75.00468665768194,
+   "flatness": 0.18231132075471698,
+   "drop_reasons": []
+  },
+  {
+   "file": "00002.jpg",
+   "person_frac": 0.0,
+   "blur_var": 699.2266697310342,
+   "mean_saturation": 148.9696002538071,
+   "flatness": 0.2090110587382161,
+   "drop_reasons": []
+  },
+  {
+   "file": "00003.jpg",
+   "person_frac": 0.0,
+   "blur_var": 785.3227829640423,
+   "mean_saturation": 206.32104829931973,
+   "flatness": 0.4978108843537415,
+   "drop_reasons": []
+  },
+  {
+   "file": "00004.jpg",
+   "person_frac": 0.0,
+   "blur_var": 413.23284704760715,
+   "mean_saturation": 63.851100137804316,
+   "flatness": 0.21881182054815496,
+   "drop_reasons": []
+  },
+  {
+   "file": "00005.jpg",
+   "person_frac": 0.0,
+   "blur_var": 620.2134490725961,
+   "mean_saturation": 101.33369426751592,
+   "flatness": 0.18909690627843495,
+   "drop_reasons": []
+  },
+  {
+   "file": "00006.jpg",
+   "person_frac": 0.03353303303303303,
+   "blur_var": 433.9634166863138,
+   "mean_saturation": 167.85437988056958,
+   "flatness": 0.4012004287245445,
+   "drop_reasons": []
+  },
+  {
+   "file": "00007.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1058.321322351876,
+   "mean_saturation": 100.12576381138393,
+   "flatness": 0.17625279017857143,
+   "drop_reasons": []
+  },
+  {
+   "file": "00008.jpg",
+   "person_frac": 0.007734875444839857,
+   "blur_var": 1096.88961764425,
+   "mean_saturation": 88.20760119803957,
+   "flatness": 0.2892675621709929,
+   "drop_reasons": []
+  },
+  {
+   "file": "00009.jpg",
+   "person_frac": 0.0,
+   "blur_var": 89.18320837962794,
+   "mean_saturation": 48.89082630044499,
+   "flatness": 0.32607794997698325,
+   "drop_reasons": []
+  },
+  {
+   "file": "00010.jpg",
+   "person_frac": 0.0,
+   "blur_var": 754.1412378065579,
+   "mean_saturation": 48.05219795918367,
+   "flatness": 0.25983333333333336,
+   "drop_reasons": []
+  },
+  {
+   "file": "00011.jpg",
+   "person_frac": 0.0,
+   "blur_var": 329.77857822371044,
+   "mean_saturation": 102.74830680272109,
+   "flatness": 0.26929251700680273,
+   "drop_reasons": []
+  },
+  {
+   "file": "00012.jpg",
+   "person_frac": 0.0,
+   "blur_var": 138.29594696802116,
+   "mean_saturation": 56.93939159122296,
+   "flatness": 0.34825149608715666,
+   "drop_reasons": []
+  },
+  {
+   "file": "00013.jpg",
+   "person_frac": 0.0,
+   "blur_var": 173.99931938653103,
+   "mean_saturation": 206.29730763335377,
+   "flatness": 0.48053724708767626,
+   "drop_reasons": []
+  },
+  {
+   "file": "00014.jpg",
+   "person_frac": 0.012756756756756757,
+   "blur_var": 827.7426276790353,
+   "mean_saturation": 101.5352380952381,
+   "flatness": 0.2715518297351095,
+   "drop_reasons": []
+  },
+  {
+   "file": "00015.jpg",
+   "person_frac": 0.01407473309608541,
+   "blur_var": 240.81075330643375,
+   "mean_saturation": 198.04364485134155,
+   "flatness": 0.28394760696156635,
+   "drop_reasons": []
+  },
+  {
+   "file": "00016.jpg",
+   "person_frac": 0.0,
+   "blur_var": 309.4927345437977,
+   "mean_saturation": 152.42909289442846,
+   "flatness": 0.44234419942473635,
+   "drop_reasons": []
+  },
+  {
+   "file": "00017.jpg",
+   "person_frac": 0.023186186186186186,
+   "blur_var": 344.5559993829031,
+   "mean_saturation": 91.20016000612463,
+   "flatness": 0.15994028479559025,
+   "drop_reasons": []
+  },
+  {
+   "file": "00018.jpg",
+   "person_frac": 0.0010186666666666666,
+   "blur_var": 580.1471310264704,
+   "mean_saturation": 100.90657482993197,
+   "flatness": 0.3053544217687075,
+   "drop_reasons": []
+  },
+  {
+   "file": "00019.jpg",
+   "person_frac": 0.030906666666666666,
+   "blur_var": 336.45958364562495,
+   "mean_saturation": 89.58974081632653,
+   "flatness": 0.2673986394557823,
+   "drop_reasons": []
+  },
+  {
+   "file": "00020.jpg",
+   "person_frac": 0.0,
+   "blur_var": 785.3227829640423,
+   "mean_saturation": 206.32104829931973,
+   "flatness": 0.4978108843537415,
+   "drop_reasons": []
+  },
+  {
+   "file": "00021.jpg",
+   "person_frac": 0.0,
+   "blur_var": 285.0260645882618,
+   "mean_saturation": 131.35937278911564,
+   "flatness": 0.17902448979591837,
+   "drop_reasons": []
+  },
+  {
+   "file": "00022.jpg",
+   "person_frac": 0.011645907473309609,
+   "blur_var": 2555.6091884776747,
+   "mean_saturation": 101.01408992023205,
+   "flatness": 0.22670141406816532,
+   "drop_reasons": []
+  },
+  {
+   "file": "00023.jpg",
+   "person_frac": 0.021430517711171663,
+   "blur_var": 124.47600988894763,
+   "mean_saturation": 122.509073790995,
+   "flatness": 0.47856378543635353,
+   "drop_reasons": []
+  },
+  {
+   "file": "00024.jpg",
+   "person_frac": 0.029896396396396397,
+   "blur_var": 362.64785109687466,
+   "mean_saturation": 93.17645460113306,
+   "flatness": 0.24095314653192468,
+   "drop_reasons": []
+  },
+  {
+   "file": "00025.jpg",
+   "person_frac": 0.009352074966532798,
+   "blur_var": 1132.6332674754212,
+   "mean_saturation": 166.56574569789674,
+   "flatness": 0.23100587271237366,
+   "drop_reasons": []
+  },
+  {
+   "file": "00026.jpg",
+   "person_frac": 0.015537333333333334,
+   "blur_var": 752.193691055856,
+   "mean_saturation": 98.10388367346938,
+   "flatness": 0.5465761904761904,
+   "drop_reasons": []
+  },
+  {
+   "file": "00027.jpg",
+   "person_frac": 0.0032162162162162164,
+   "blur_var": 735.057975719861,
+   "mean_saturation": 102.85709768794977,
+   "flatness": 0.2557219415097229,
+   "drop_reasons": []
+  },
+  {
+   "file": "00028.jpg",
+   "person_frac": 0.010106606606606606,
+   "blur_var": 450.34936980239127,
+   "mean_saturation": 105.49136502832644,
+   "flatness": 0.27588730669116523,
+   "drop_reasons": []
+  },
+  {
+   "file": "00029.jpg",
+   "person_frac": 0.01346797153024911,
+   "blur_var": 147.27478098027086,
+   "mean_saturation": 50.4292929751316,
+   "flatness": 0.1922408785623525,
+   "drop_reasons": []
+  },
+  {
+   "file": "00030.jpg",
+   "person_frac": 0.0,
+   "blur_var": 561.5602190466399,
+   "mean_saturation": 155.40921224489796,
+   "flatness": 0.4720843537414966,
+   "drop_reasons": []
+  },
+  {
+   "file": "00031.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1237.035022234365,
+   "mean_saturation": 55.92821700680272,
+   "flatness": 0.21750748299319728,
+   "drop_reasons": []
+  },
+  {
+   "file": "00032.jpg",
+   "person_frac": 0.0,
+   "blur_var": 168.41261887087603,
+   "mean_saturation": 201.65475646258503,
+   "flatness": 0.21342925170068028,
+   "drop_reasons": []
+  },
+  {
+   "file": "00033.jpg",
+   "person_frac": 0.09096085409252669,
+   "blur_var": 106.6378245253217,
+   "mean_saturation": 31.74797331639136,
+   "flatness": 0.21181974950081683,
+   "drop_reasons": []
+  },
+  {
+   "file": "00034.jpg",
+   "person_frac": 0.029044,
+   "blur_var": 705.3516378136887,
+   "mean_saturation": 90.30850408163265,
+   "flatness": 0.24772244897959184,
+   "drop_reasons": []
+  },
+  {
+   "file": "00035.jpg",
+   "person_frac": 0.0861085409252669,
+   "blur_var": 723.4446921280032,
+   "mean_saturation": 88.48463230431767,
+   "flatness": 0.35584809115982,
+   "drop_reasons": []
+  },
+  {
+   "file": "00036.jpg",
+   "person_frac": 0.0,
+   "blur_var": 705.7454142449836,
+   "mean_saturation": 183.3031051906293,
+   "flatness": 0.27243071505129385,
+   "drop_reasons": []
+  },
+  {
+   "file": "00037.jpg",
+   "person_frac": 0.0,
+   "blur_var": 619.7162886900454,
+   "mean_saturation": 80.17343537414966,
+   "flatness": 0.244721768707483,
+   "drop_reasons": []
+  },
+  {
+   "file": "00038.jpg",
+   "person_frac": 0.027893238434163702,
+   "blur_var": 2498.045743286982,
+   "mean_saturation": 47.908701957940536,
+   "flatness": 0.4639829586656998,
+   "drop_reasons": []
+  },
+  {
+   "file": "00039.jpg",
+   "person_frac": 0.027684,
+   "blur_var": 215.90831033974683,
+   "mean_saturation": 130.42655102040817,
+   "flatness": 0.34596122448979594,
+   "drop_reasons": []
+  },
+  {
+   "file": "00040.jpg",
+   "person_frac": 0.0,
+   "blur_var": 600.6030570948753,
+   "mean_saturation": 64.48613809523809,
+   "flatness": 0.2374904761904762,
+   "drop_reasons": []
+  },
+  {
+   "file": "00041.jpg",
+   "person_frac": 0.06941066666666666,
+   "blur_var": 120.57734345539312,
+   "mean_saturation": 96.6286394557823,
+   "flatness": 0.48138503401360544,
+   "drop_reasons": []
+  },
+  {
+   "file": "00042.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1447.026095812482,
+   "mean_saturation": 130.6167576324885,
+   "flatness": 0.2642194700460829,
+   "drop_reasons": []
+  },
+  {
+   "file": "00043.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3087.770545117486,
+   "mean_saturation": 96.60092653061224,
+   "flatness": 0.21019727891156462,
+   "drop_reasons": []
+  },
+  {
+   "file": "00044.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3493.1931962966605,
+   "mean_saturation": 122.78499846884091,
+   "flatness": 0.19304700658398408,
+   "drop_reasons": []
+  },
+  {
+   "file": "00045.jpg",
+   "person_frac": 0.0,
+   "blur_var": 869.595555001434,
+   "mean_saturation": 49.886844897959186,
+   "flatness": 0.15419047619047618,
+   "drop_reasons": []
+  },
+  {
+   "file": "00046.jpg",
+   "person_frac": 0.0,
+   "blur_var": 247.0966267557902,
+   "mean_saturation": 141.4527087044294,
+   "flatness": 0.2368608241301508,
+   "drop_reasons": []
+  },
+  {
+   "file": "00047.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1930.9859763584996,
+   "mean_saturation": 71.74732142857142,
+   "flatness": 0.18721173469387756,
+   "drop_reasons": []
+  },
+  {
+   "file": "00048.jpg",
+   "person_frac": 0.003392,
+   "blur_var": 162.42882650052061,
+   "mean_saturation": 140.35301156462586,
+   "flatness": 0.5341714285714285,
+   "drop_reasons": []
+  },
+  {
+   "file": "00049.jpg",
+   "person_frac": 0.0079593837535014,
+   "blur_var": 859.0555758967138,
+   "mean_saturation": 80.59444285714285,
+   "flatness": 0.25225714285714285,
+   "drop_reasons": []
+  },
+  {
+   "file": "00050.jpg",
+   "person_frac": 0.03351801801801802,
+   "blur_var": 362.970718949164,
+   "mean_saturation": 82.41956285408054,
+   "flatness": 0.27952993416015925,
+   "drop_reasons": []
+  },
+  {
+   "file": "00051.jpg",
+   "person_frac": 0.021925333333333335,
+   "blur_var": 716.3638633440214,
+   "mean_saturation": 61.17188299319728,
+   "flatness": 0.2428938775510204,
+   "drop_reasons": []
+  },
+  {
+   "file": "00052.jpg",
+   "person_frac": 0.0,
+   "blur_var": 154.05342498905551,
+   "mean_saturation": 178.3813956515082,
+   "flatness": 0.25499004746593174,
+   "drop_reasons": []
+  },
+  {
+   "file": "00053.jpg",
+   "person_frac": 0.0,
+   "blur_var": 475.5015037007152,
+   "mean_saturation": 102.63657572041693,
+   "flatness": 0.21066140404659717,
+   "drop_reasons": []
+  },
+  {
+   "file": "00054.jpg",
+   "person_frac": 0.017758007117437722,
+   "blur_var": 218.02596884664268,
+   "mean_saturation": 123.15688723712836,
+   "flatness": 0.3945096084118927,
+   "drop_reasons": []
+  },
+  {
+   "file": "00055.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1528.6419570951196,
+   "mean_saturation": 68.55041700680272,
+   "flatness": 0.25654965986394557,
+   "drop_reasons": []
+  },
+  {
+   "file": "00056.jpg",
+   "person_frac": 0.007811387900355872,
+   "blur_var": 905.0371851849656,
+   "mean_saturation": 45.873061728395065,
+   "flatness": 0.19717654320987654,
+   "drop_reasons": []
+  },
+  {
+   "file": "00057.jpg",
+   "person_frac": 0.0,
+   "blur_var": 930.1822203346217,
+   "mean_saturation": 136.78284081632654,
+   "flatness": 0.18985510204081632,
+   "drop_reasons": []
+  },
+  {
+   "file": "00058.jpg",
+   "person_frac": 0.02002666666666667,
+   "blur_var": 1592.962989960605,
+   "mean_saturation": 87.99759727891157,
+   "flatness": 0.26679115646258506,
+   "drop_reasons": []
+  },
+  {
+   "file": "00059.jpg",
+   "person_frac": 0.00138763197586727,
+   "blur_var": 149.9055794369354,
+   "mean_saturation": 161.54978548362294,
+   "flatness": 0.3437467322774104,
+   "drop_reasons": []
+  },
+  {
+   "file": "00060.jpg",
+   "person_frac": 0.004333333333333333,
+   "blur_var": 1116.2821107691234,
+   "mean_saturation": 183.40511224489796,
+   "flatness": 0.3031578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00061.jpg",
+   "person_frac": 0.08242933333333333,
+   "blur_var": 142.0469551020112,
+   "mean_saturation": 39.449606802721085,
+   "flatness": 0.22292448979591836,
+   "drop_reasons": []
+  },
+  {
+   "file": "00062.jpg",
+   "person_frac": 0.0,
+   "blur_var": 964.3894141734215,
+   "mean_saturation": 79.74401774397973,
+   "flatness": 0.22275303277204417,
+   "drop_reasons": []
+  },
+  {
+   "file": "00063.jpg",
+   "person_frac": 0.054384,
+   "blur_var": 849.3557172094735,
+   "mean_saturation": 41.89332653061224,
+   "flatness": 0.22234353741496599,
+   "drop_reasons": []
+  },
+  {
+   "file": "00064.jpg",
+   "person_frac": 0.0,
+   "blur_var": 757.0528270387905,
+   "mean_saturation": 93.10539837997055,
+   "flatness": 0.35136671575846834,
+   "drop_reasons": []
+  },
+  {
+   "file": "00065.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1032.9280778975494,
+   "mean_saturation": 160.25344850424221,
+   "flatness": 0.2160597884815148,
+   "drop_reasons": []
+  },
+  {
+   "file": "00066.jpg",
+   "person_frac": 0.003672,
+   "blur_var": 424.8058388576981,
+   "mean_saturation": 71.15269931972789,
+   "flatness": 0.24285714285714285,
+   "drop_reasons": []
+  },
+  {
+   "file": "00067.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1000.2782145094078,
+   "mean_saturation": 144.8913755606905,
+   "flatness": 0.20385958950659236,
+   "drop_reasons": []
+  },
+  {
+   "file": "00068.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1352.2355354510382,
+   "mean_saturation": 95.21621246587807,
+   "flatness": 0.2412882923870185,
+   "drop_reasons": []
+  },
+  {
+   "file": "00069.jpg",
+   "person_frac": 0.0,
+   "blur_var": 479.6814789529149,
+   "mean_saturation": 147.52972625090646,
+   "flatness": 0.26400018129079045,
+   "drop_reasons": []
+  },
+  {
+   "file": "00070.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1489.3822101898345,
+   "mean_saturation": 46.82246039081067,
+   "flatness": 0.278147610245577,
+   "drop_reasons": []
+  },
+  {
+   "file": "00071.jpg",
+   "person_frac": 0.03148178137651822,
+   "blur_var": 206.71934061882206,
+   "mean_saturation": 74.39957679603633,
+   "flatness": 0.29118772364437107,
+   "drop_reasons": []
+  },
+  {
+   "file": "00072.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2297.0744275139914,
+   "mean_saturation": 160.29876818251415,
+   "flatness": 0.35655182973510946,
+   "drop_reasons": []
+  },
+  {
+   "file": "00073.jpg",
+   "person_frac": 0.029712,
+   "blur_var": 986.072454489329,
+   "mean_saturation": 75.09944217687075,
+   "flatness": 0.29895374149659865,
+   "drop_reasons": []
+  },
+  {
+   "file": "00074.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1354.0174506399203,
+   "mean_saturation": 117.52341496598639,
+   "flatness": 0.20342040816326531,
+   "drop_reasons": []
+  },
+  {
+   "file": "00075.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1281.9033285283795,
+   "mean_saturation": 97.42915374149659,
+   "flatness": 0.34040544217687074,
+   "drop_reasons": []
+  },
+  {
+   "file": "00076.jpg",
+   "person_frac": 0.0,
+   "blur_var": 81.04762561309825,
+   "mean_saturation": 142.4943761904762,
+   "flatness": 0.38646054421768705,
+   "drop_reasons": []
+  },
+  {
+   "file": "00077.jpg",
+   "person_frac": 0.00168,
+   "blur_var": 97.09721745641353,
+   "mean_saturation": 86.83281360544218,
+   "flatness": 0.5336414965986395,
+   "drop_reasons": []
+  },
+  {
+   "file": "00078.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1178.0489888014365,
+   "mean_saturation": 72.75040204081633,
+   "flatness": 0.1769482993197279,
+   "drop_reasons": []
+  },
+  {
+   "file": "00079.jpg",
+   "person_frac": 0.0011708185053380784,
+   "blur_var": 4012.570173743903,
+   "mean_saturation": 114.97450807769106,
+   "flatness": 0.22241786168088581,
+   "drop_reasons": []
+  },
+  {
+   "file": "00080.jpg",
+   "person_frac": 0.08182,
+   "blur_var": 1552.3637563753764,
+   "mean_saturation": 114.7601768707483,
+   "flatness": 0.20656190476190475,
+   "drop_reasons": []
+  },
+  {
+   "file": "00081.jpg",
+   "person_frac": 0.0,
+   "blur_var": 290.494151688385,
+   "mean_saturation": 100.50883333333333,
+   "flatness": 0.29653945578231294,
+   "drop_reasons": []
+  },
+  {
+   "file": "00082.jpg",
+   "person_frac": 0.03945045045045045,
+   "blur_var": 624.2593313360957,
+   "mean_saturation": 59.478494870617055,
+   "flatness": 0.33514622569284946,
+   "drop_reasons": []
+  },
+  {
+   "file": "00083.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2157.0661463482,
+   "mean_saturation": 110.82183336358686,
+   "flatness": 0.31962062080232345,
+   "drop_reasons": []
+  },
+  {
+   "file": "00084.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1076.1088221056593,
+   "mean_saturation": 108.0121243794759,
+   "flatness": 0.3742713928222656,
+   "drop_reasons": []
+  },
+  {
+   "file": "00085.jpg",
+   "person_frac": 0.0,
+   "blur_var": 599.3534189984376,
+   "mean_saturation": 123.10637551020409,
+   "flatness": 0.16998639455782313,
+   "drop_reasons": []
+  },
+  {
+   "file": "00086.jpg",
+   "person_frac": 0.021053333333333334,
+   "blur_var": 980.1611241260567,
+   "mean_saturation": 56.47727142857143,
+   "flatness": 0.24377619047619048,
+   "drop_reasons": []
+  },
+  {
+   "file": "00087.jpg",
+   "person_frac": 0.01008176943699732,
+   "blur_var": 642.8961147252642,
+   "mean_saturation": 87.76253725222146,
+   "flatness": 0.17951127819548873,
+   "drop_reasons": []
+  },
+  {
+   "file": "00088.jpg",
+   "person_frac": 0.10164133333333333,
+   "blur_var": 456.71569109385484,
+   "mean_saturation": 55.05758639455782,
+   "flatness": 0.19545374149659864,
+   "drop_reasons": []
+  },
+  {
+   "file": "00089.jpg",
+   "person_frac": 0.032588,
+   "blur_var": 514.0609030947309,
+   "mean_saturation": 69.41634761904761,
+   "flatness": 0.2246360544217687,
+   "drop_reasons": []
+  },
+  {
+   "file": "00090.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1986.1785606491405,
+   "mean_saturation": 117.77441472624292,
+   "flatness": 0.29113803230543317,
+   "drop_reasons": []
+  },
+  {
+   "file": "00091.jpg",
+   "person_frac": 0.0,
+   "blur_var": 911.293505768248,
+   "mean_saturation": 69.06450607902735,
+   "flatness": 0.18861474164133737,
+   "drop_reasons": []
+  },
+  {
+   "file": "00092.jpg",
+   "person_frac": 0.0,
+   "blur_var": 784.1832594807667,
+   "mean_saturation": 51.096515563409,
+   "flatness": 0.26999388337637625,
+   "drop_reasons": []
+  },
+  {
+   "file": "00093.jpg",
+   "person_frac": 0.0,
+   "blur_var": 494.0237977433065,
+   "mean_saturation": 96.1431074829932,
+   "flatness": 0.24621224489795918,
+   "drop_reasons": []
+  },
+  {
+   "file": "00094.jpg",
+   "person_frac": 0.04771069868995633,
+   "blur_var": 3287.793790981079,
+   "mean_saturation": 0.0,
+   "flatness": 0.17754314664291282,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00095.jpg",
+   "person_frac": 0.0,
+   "blur_var": 735.0964781303675,
+   "mean_saturation": 76.0276469387755,
+   "flatness": 0.23644761904761905,
+   "drop_reasons": []
+  },
+  {
+   "file": "00096.jpg",
+   "person_frac": 0.0,
+   "blur_var": 823.4115395899273,
+   "mean_saturation": 70.97585185687178,
+   "flatness": 0.17801504472756843,
+   "drop_reasons": []
+  },
+  {
+   "file": "00097.jpg",
+   "person_frac": 0.0,
+   "blur_var": 823.9815305022662,
+   "mean_saturation": 87.74487291379575,
+   "flatness": 0.17999004746593172,
+   "drop_reasons": []
+  },
+  {
+   "file": "00098.jpg",
+   "person_frac": 0.03417717717717718,
+   "blur_var": 583.4708708610432,
+   "mean_saturation": 78.2955359056806,
+   "flatness": 0.18210151584749656,
+   "drop_reasons": []
+  },
+  {
+   "file": "00099.jpg",
+   "person_frac": 0.024518072289156628,
+   "blur_var": 697.6282852021202,
+   "mean_saturation": 91.80537557603687,
+   "flatness": 0.27361290322580645,
+   "drop_reasons": []
+  },
+  {
+   "file": "00100.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1130.6650933564877,
+   "mean_saturation": 83.50679834634819,
+   "flatness": 0.22701347419996937,
+   "drop_reasons": []
+  },
+  {
+   "file": "00101.jpg",
+   "person_frac": 0.0,
+   "blur_var": 897.358555768809,
+   "mean_saturation": 91.7522102281427,
+   "flatness": 0.204627162762211,
+   "drop_reasons": []
+  },
+  {
+   "file": "00102.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1163.6923707987044,
+   "mean_saturation": 119.3911328125,
+   "flatness": 0.21913519965277778,
+   "drop_reasons": []
+  },
+  {
+   "file": "00103.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1462.1649027098438,
+   "mean_saturation": 142.60077313054498,
+   "flatness": 0.16835415535035306,
+   "drop_reasons": []
+  },
+  {
+   "file": "00104.jpg",
+   "person_frac": 0.005100600600600601,
+   "blur_var": 977.9575524131035,
+   "mean_saturation": 70.08274766498239,
+   "flatness": 0.23301332108406064,
+   "drop_reasons": []
+  },
+  {
+   "file": "00105.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1165.0210847631888,
+   "mean_saturation": 75.68038843537416,
+   "flatness": 0.23336938775510205,
+   "drop_reasons": []
+  },
+  {
+   "file": "00106.jpg",
+   "person_frac": 0.0,
+   "blur_var": 910.5197973856654,
+   "mean_saturation": 92.776031292517,
+   "flatness": 0.22771156462585035,
+   "drop_reasons": []
+  },
+  {
+   "file": "00107.jpg",
+   "person_frac": 0.0,
+   "blur_var": 635.2062299091656,
+   "mean_saturation": 49.96012925170068,
+   "flatness": 0.21381768707482993,
+   "drop_reasons": []
+  },
+  {
+   "file": "00108.jpg",
+   "person_frac": 0.029494666666666666,
+   "blur_var": 222.47371018875285,
+   "mean_saturation": 32.52251768707483,
+   "flatness": 0.24005714285714286,
+   "drop_reasons": []
+  },
+  {
+   "file": "00109.jpg",
+   "person_frac": 0.0,
+   "blur_var": 619.2336298370419,
+   "mean_saturation": 105.90061989471774,
+   "flatness": 0.4190642584861136,
+   "drop_reasons": []
+  },
+  {
+   "file": "00110.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1312.9847119646033,
+   "mean_saturation": 142.22730816326532,
+   "flatness": 0.18331292517006803,
+   "drop_reasons": []
+  },
+  {
+   "file": "00111.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1198.2843600937344,
+   "mean_saturation": 147.9880775510204,
+   "flatness": 0.29549115646258506,
+   "drop_reasons": []
+  },
+  {
+   "file": "00112.jpg",
+   "person_frac": 0.0019668769716088327,
+   "blur_var": 1000.6511049840342,
+   "mean_saturation": 0.0,
+   "flatness": 0.23043918918918918,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00113.jpg",
+   "person_frac": 0.0,
+   "blur_var": 785.3227829640423,
+   "mean_saturation": 206.32104829931973,
+   "flatness": 0.4978108843537415,
+   "drop_reasons": []
+  },
+  {
+   "file": "00114.jpg",
+   "person_frac": 0.04383007518796993,
+   "blur_var": 110.63829457541954,
+   "mean_saturation": 54.652213441767685,
+   "flatness": 0.28889136105570046,
+   "drop_reasons": []
+  },
+  {
+   "file": "00115.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1377.008128921342,
+   "mean_saturation": 114.6123870770173,
+   "flatness": 0.2219193079160925,
+   "drop_reasons": []
+  },
+  {
+   "file": "00116.jpg",
+   "person_frac": 0.031910666666666664,
+   "blur_var": 1811.2124531063002,
+   "mean_saturation": 137.60456258503402,
+   "flatness": 0.19211496598639455,
+   "drop_reasons": []
+  },
+  {
+   "file": "00117.jpg",
+   "person_frac": 0.028350666666666666,
+   "blur_var": 1402.1828031853836,
+   "mean_saturation": 81.19644546508789,
+   "flatness": 0.31001027425130206,
+   "drop_reasons": []
+  },
+  {
+   "file": "00118.jpg",
+   "person_frac": 0.027066165413533835,
+   "blur_var": 105.54517484696484,
+   "mean_saturation": 55.789909467546416,
+   "flatness": 0.303223876016572,
+   "drop_reasons": []
+  },
+  {
+   "file": "00119.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3287.6830284046205,
+   "mean_saturation": 57.879642471875485,
+   "flatness": 0.16659038372630605,
+   "drop_reasons": []
+  },
+  {
+   "file": "00120.jpg",
+   "person_frac": 0.019812312312312313,
+   "blur_var": 1112.0414265570412,
+   "mean_saturation": 80.72649977032614,
+   "flatness": 0.18565150819170112,
+   "drop_reasons": []
+  },
+  {
+   "file": "00121.jpg",
+   "person_frac": 0.04030533333333333,
+   "blur_var": 552.8495973550114,
+   "mean_saturation": 84.72170544217687,
+   "flatness": 0.23072857142857142,
+   "drop_reasons": []
+  },
+  {
+   "file": "00122.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1066.401087887237,
+   "mean_saturation": 112.7780194457204,
+   "flatness": 0.24560557341907824,
+   "drop_reasons": []
+  },
+  {
+   "file": "00123.jpg",
+   "person_frac": 0.021948398576512457,
+   "blur_var": 1107.4352339048744,
+   "mean_saturation": 123.55946814303866,
+   "flatness": 0.1707378834634235,
+   "drop_reasons": []
+  },
+  {
+   "file": "00124.jpg",
+   "person_frac": 0.0,
+   "blur_var": 104.13620149320168,
+   "mean_saturation": 55.79851849010281,
+   "flatness": 0.33980282338499307,
+   "drop_reasons": []
+  },
+  {
+   "file": "00125.jpg",
+   "person_frac": 0.0,
+   "blur_var": 414.0111209980268,
+   "mean_saturation": 112.42064489795918,
+   "flatness": 0.28003537414965984,
+   "drop_reasons": []
+  },
+  {
+   "file": "00126.jpg",
+   "person_frac": 0.042521021021021024,
+   "blur_var": 192.28919143804723,
+   "mean_saturation": 94.22586510488439,
+   "flatness": 0.2512310519062931,
+   "drop_reasons": []
+  },
+  {
+   "file": "00127.jpg",
+   "person_frac": 0.0388781954887218,
+   "blur_var": 71.11855276319727,
+   "mean_saturation": 72.47133190118153,
+   "flatness": 0.2174313334356299,
+   "drop_reasons": []
+  },
+  {
+   "file": "00128.jpg",
+   "person_frac": 0.0,
+   "blur_var": 687.6376275105126,
+   "mean_saturation": 80.87029406425849,
+   "flatness": 0.2701624614267562,
+   "drop_reasons": []
+  },
+  {
+   "file": "00129.jpg",
+   "person_frac": 0.06192985074626866,
+   "blur_var": 1729.9095889097089,
+   "mean_saturation": 51.05148772971252,
+   "flatness": 0.180986740356623,
+   "drop_reasons": []
+  },
+  {
+   "file": "00130.jpg",
+   "person_frac": 0.0,
+   "blur_var": 909.4668297295946,
+   "mean_saturation": 91.95297657326596,
+   "flatness": 0.15320701270862042,
+   "drop_reasons": []
+  },
+  {
+   "file": "00131.jpg",
+   "person_frac": 0.009367867867867868,
+   "blur_var": 435.5394016993117,
+   "mean_saturation": 178.04912188026336,
+   "flatness": 0.24749578931250957,
+   "drop_reasons": []
+  },
+  {
+   "file": "00132.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1973.8597024435396,
+   "mean_saturation": 145.1772425670776,
+   "flatness": 0.20013959390862945,
+   "drop_reasons": []
+  },
+  {
+   "file": "00133.jpg",
+   "person_frac": 0.0,
+   "blur_var": 496.909665735606,
+   "mean_saturation": 73.89683647570703,
+   "flatness": 0.1760605511240029,
+   "drop_reasons": []
+  },
+  {
+   "file": "00134.jpg",
+   "person_frac": 0.0,
+   "blur_var": 628.7121624589755,
+   "mean_saturation": 139.23085306122448,
+   "flatness": 0.26495238095238094,
+   "drop_reasons": []
+  },
+  {
+   "file": "00135.jpg",
+   "person_frac": 0.025968421052631578,
+   "blur_var": 142.64630448070227,
+   "mean_saturation": 49.147176615006906,
+   "flatness": 0.2590202547184287,
+   "drop_reasons": []
+  },
+  {
+   "file": "00136.jpg",
+   "person_frac": 0.019644398766700925,
+   "blur_var": 756.3945786412316,
+   "mean_saturation": 80.90151137197358,
+   "flatness": 0.15495964783565663,
+   "drop_reasons": []
+  },
+  {
+   "file": "00137.jpg",
+   "person_frac": 0.03261733333333333,
+   "blur_var": 366.91359300175856,
+   "mean_saturation": 31.6162,
+   "flatness": 0.3006278911564626,
+   "drop_reasons": []
+  },
+  {
+   "file": "00138.jpg",
+   "person_frac": 0.0,
+   "blur_var": 537.313353108827,
+   "mean_saturation": 110.27261020408163,
+   "flatness": 0.2625816326530612,
+   "drop_reasons": []
+  },
+  {
+   "file": "00139.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1168.1020801590244,
+   "mean_saturation": 96.6075953146532,
+   "flatness": 0.17815189098147297,
+   "drop_reasons": []
+  },
+  {
+   "file": "00140.jpg",
+   "person_frac": 0.0,
+   "blur_var": 399.9357514239481,
+   "mean_saturation": 115.96895058483375,
+   "flatness": 0.28838546458141673,
+   "drop_reasons": []
+  },
+  {
+   "file": "00141.jpg",
+   "person_frac": 0.0,
+   "blur_var": 717.9212207661295,
+   "mean_saturation": 127.38973894126178,
+   "flatness": 0.18929568527918783,
+   "drop_reasons": []
+  },
+  {
+   "file": "00142.jpg",
+   "person_frac": 0.003730666666666667,
+   "blur_var": 511.23338915482947,
+   "mean_saturation": 132.7371850340136,
+   "flatness": 0.28944965986394555,
+   "drop_reasons": []
+  },
+  {
+   "file": "00143.jpg",
+   "person_frac": 0.0,
+   "blur_var": 4173.385731925023,
+   "mean_saturation": 111.13394205673498,
+   "flatness": 0.23663176602773617,
+   "drop_reasons": []
+  },
+  {
+   "file": "00144.jpg",
+   "person_frac": 0.0,
+   "blur_var": 839.2950413915462,
+   "mean_saturation": 92.5929298729138,
+   "flatness": 0.17662302863267493,
+   "drop_reasons": []
+  },
+  {
+   "file": "00145.jpg",
+   "person_frac": 0.0,
+   "blur_var": 547.1941773596885,
+   "mean_saturation": 165.13346462585034,
+   "flatness": 0.19044625850340136,
+   "drop_reasons": []
+  },
+  {
+   "file": "00146.jpg",
+   "person_frac": 0.00619538188277087,
+   "blur_var": 1547.9395449395709,
+   "mean_saturation": 0.0,
+   "flatness": 0.19533545205764055,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00147.jpg",
+   "person_frac": 0.002352941176470588,
+   "blur_var": 693.9656897590122,
+   "mean_saturation": 110.05634785714285,
+   "flatness": 0.24397,
+   "drop_reasons": []
+  },
+  {
+   "file": "00148.jpg",
+   "person_frac": 0.0,
+   "blur_var": 906.1335953943316,
+   "mean_saturation": 101.31783071661744,
+   "flatness": 0.21984455153116741,
+   "drop_reasons": []
+  },
+  {
+   "file": "00149.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1246.1088737378277,
+   "mean_saturation": 140.75928164428166,
+   "flatness": 0.17116402116402116,
+   "drop_reasons": []
+  },
+  {
+   "file": "00150.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2151.166882226625,
+   "mean_saturation": 92.71400205761317,
+   "flatness": 0.2213014403292181,
+   "drop_reasons": []
+  },
+  {
+   "file": "00151.jpg",
+   "person_frac": 0.0,
+   "blur_var": 445.51941893650786,
+   "mean_saturation": 89.85171700680272,
+   "flatness": 0.2285578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00152.jpg",
+   "person_frac": 0.0,
+   "blur_var": 900.2965423129021,
+   "mean_saturation": 127.2217615985301,
+   "flatness": 0.2218948093706936,
+   "drop_reasons": []
+  },
+  {
+   "file": "00153.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2006.1502227756318,
+   "mean_saturation": 63.61815989847716,
+   "flatness": 0.20750997099347354,
+   "drop_reasons": []
+  },
+  {
+   "file": "00154.jpg",
+   "person_frac": 0.19377568134171907,
+   "blur_var": 691.9109292128575,
+   "mean_saturation": 64.13072178171642,
+   "flatness": 0.28290578358208956,
+   "drop_reasons": [
+    "people 19%"
+   ]
+  },
+  {
+   "file": "00155.jpg",
+   "person_frac": 0.011928611738148983,
+   "blur_var": 1747.3253347237273,
+   "mean_saturation": 94.99055445823927,
+   "flatness": 0.2747107787810384,
+   "drop_reasons": []
+  },
+  {
+   "file": "00156.jpg",
+   "person_frac": 0.0,
+   "blur_var": 283.10700307739734,
+   "mean_saturation": 57.89561971028646,
+   "flatness": 0.33188756306966144,
+   "drop_reasons": []
+  },
+  {
+   "file": "00157.jpg",
+   "person_frac": 0.1441414271047228,
+   "blur_var": 1293.3910951305013,
+   "mean_saturation": 88.50218493326489,
+   "flatness": 0.23619096509240248,
+   "drop_reasons": []
+  },
+  {
+   "file": "00158.jpg",
+   "person_frac": 0.0,
+   "blur_var": 781.8689216440553,
+   "mean_saturation": 82.78694829931973,
+   "flatness": 0.22999115646258503,
+   "drop_reasons": []
+  },
+  {
+   "file": "00159.jpg",
+   "person_frac": 0.026493297587131367,
+   "blur_var": 408.03031608994104,
+   "mean_saturation": 73.05031989063568,
+   "flatness": 0.23357552973342446,
+   "drop_reasons": []
+  },
+  {
+   "file": "00160.jpg",
+   "person_frac": 0.0,
+   "blur_var": 696.2610582843269,
+   "mean_saturation": 90.93383899984754,
+   "flatness": 0.47977740509223965,
+   "drop_reasons": []
+  },
+  {
+   "file": "00161.jpg",
+   "person_frac": 0.0,
+   "blur_var": 118.28131124268738,
+   "mean_saturation": 117.49082417582417,
+   "flatness": 0.1430830966786023,
+   "drop_reasons": []
+  },
+  {
+   "file": "00162.jpg",
+   "person_frac": 0.0,
+   "blur_var": 343.3688373301579,
+   "mean_saturation": 91.55287704792528,
+   "flatness": 0.2805397335783188,
+   "drop_reasons": []
+  },
+  {
+   "file": "00163.jpg",
+   "person_frac": 0.0,
+   "blur_var": 550.7815365647998,
+   "mean_saturation": 113.48457310565635,
+   "flatness": 0.3681826497941759,
+   "drop_reasons": []
+  },
+  {
+   "file": "00164.jpg",
+   "person_frac": 0.0,
+   "blur_var": 338.44624961737753,
+   "mean_saturation": 117.21023401360544,
+   "flatness": 0.2318972789115646,
+   "drop_reasons": []
+  },
+  {
+   "file": "00165.jpg",
+   "person_frac": 0.0,
+   "blur_var": 827.0702309660742,
+   "mean_saturation": 82.5047354779692,
+   "flatness": 0.43642018600396404,
+   "drop_reasons": []
+  },
+  {
+   "file": "00166.jpg",
+   "person_frac": 0.0,
+   "blur_var": 887.1203877989091,
+   "mean_saturation": 81.83466610763836,
+   "flatness": 0.26205442902881537,
+   "drop_reasons": []
+  },
+  {
+   "file": "00167.jpg",
+   "person_frac": 0.0,
+   "blur_var": 444.99569279676297,
+   "mean_saturation": 84.27631574935204,
+   "flatness": 0.431732733648422,
+   "drop_reasons": []
+  },
+  {
+   "file": "00168.jpg",
+   "person_frac": 0.006562666666666666,
+   "blur_var": 89.96344144023277,
+   "mean_saturation": 132.27159523809524,
+   "flatness": 0.544578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00169.jpg",
+   "person_frac": 0.0,
+   "blur_var": 748.8885030446183,
+   "mean_saturation": 124.62903741496599,
+   "flatness": 0.3010061224489796,
+   "drop_reasons": []
+  },
+  {
+   "file": "00170.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1117.9075487519488,
+   "mean_saturation": 86.51223875661375,
+   "flatness": 0.1539021164021164,
+   "drop_reasons": []
+  },
+  {
+   "file": "00171.jpg",
+   "person_frac": 0.03240666666666667,
+   "blur_var": 111.19309177529917,
+   "mean_saturation": 32.61209183673469,
+   "flatness": 0.3110013605442177,
+   "drop_reasons": []
+  },
+  {
+   "file": "00172.jpg",
+   "person_frac": 0.05267081850533808,
+   "blur_var": 1035.8141095624646,
+   "mean_saturation": 89.27859952864395,
+   "flatness": 0.3044253081943437,
+   "drop_reasons": []
+  },
+  {
+   "file": "00173.jpg",
+   "person_frac": 0.013224764468371467,
+   "blur_var": 598.3106571766008,
+   "mean_saturation": 98.16222176478661,
+   "flatness": 0.23035336901331138,
+   "drop_reasons": []
+  },
+  {
+   "file": "00174.jpg",
+   "person_frac": 0.0,
+   "blur_var": 513.0039107420615,
+   "mean_saturation": 78.34768565303935,
+   "flatness": 0.22472362578471902,
+   "drop_reasons": []
+  },
+  {
+   "file": "00175.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2131.2601736169117,
+   "mean_saturation": 99.90777848248318,
+   "flatness": 0.1699184286046205,
+   "drop_reasons": []
+  },
+  {
+   "file": "00176.jpg",
+   "person_frac": 0.0,
+   "blur_var": 297.597367473116,
+   "mean_saturation": 57.717093908629444,
+   "flatness": 0.33658357505438724,
+   "drop_reasons": []
+  },
+  {
+   "file": "00177.jpg",
+   "person_frac": 0.012064,
+   "blur_var": 615.8161303463538,
+   "mean_saturation": 105.67923605442176,
+   "flatness": 0.23023469387755102,
+   "drop_reasons": []
+  },
+  {
+   "file": "00178.jpg",
+   "person_frac": 0.027245333333333333,
+   "blur_var": 1150.7442995307283,
+   "mean_saturation": 79.93424829931973,
+   "flatness": 0.20741020408163266,
+   "drop_reasons": []
+  },
+  {
+   "file": "00179.jpg",
+   "person_frac": 0.0,
+   "blur_var": 627.0986303441543,
+   "mean_saturation": 94.08664829275762,
+   "flatness": 0.32145919461032,
+   "drop_reasons": []
+  },
+  {
+   "file": "00180.jpg",
+   "person_frac": 0.014128839205058717,
+   "blur_var": 825.6348405329394,
+   "mean_saturation": 0.0,
+   "flatness": 0.1680541440831075,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00181.jpg",
+   "person_frac": 0.0,
+   "blur_var": 791.4405753144937,
+   "mean_saturation": 67.54973587505742,
+   "flatness": 0.3545475424896647,
+   "drop_reasons": []
+  },
+  {
+   "file": "00182.jpg",
+   "person_frac": 0.0,
+   "blur_var": 957.827710190391,
+   "mean_saturation": 106.76918843537415,
+   "flatness": 0.23248503401360543,
+   "drop_reasons": []
+  },
+  {
+   "file": "00183.jpg",
+   "person_frac": 0.0,
+   "blur_var": 652.5120282307539,
+   "mean_saturation": 49.9135843537415,
+   "flatness": 0.24259251700680273,
+   "drop_reasons": []
+  },
+  {
+   "file": "00184.jpg",
+   "person_frac": 0.0,
+   "blur_var": 705.7454142449836,
+   "mean_saturation": 183.3031051906293,
+   "flatness": 0.27243071505129385,
+   "drop_reasons": []
+  },
+  {
+   "file": "00185.jpg",
+   "person_frac": 0.034722666666666666,
+   "blur_var": 502.36480931233467,
+   "mean_saturation": 56.36415850340136,
+   "flatness": 0.26180068027210884,
+   "drop_reasons": []
+  },
+  {
+   "file": "00186.jpg",
+   "person_frac": 0.0,
+   "blur_var": 673.157828482256,
+   "mean_saturation": 131.28266759130838,
+   "flatness": 0.17422253043612268,
+   "drop_reasons": []
+  },
+  {
+   "file": "00187.jpg",
+   "person_frac": 0.03075929203539823,
+   "blur_var": 596.4707781198374,
+   "mean_saturation": 80.96881704894348,
+   "flatness": 0.1750135452411053,
+   "drop_reasons": []
+  },
+  {
+   "file": "00188.jpg",
+   "person_frac": 0.075732,
+   "blur_var": 657.5414716866819,
+   "mean_saturation": 68.47209863945578,
+   "flatness": 0.2526095238095238,
+   "drop_reasons": []
+  },
+  {
+   "file": "00189.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1504.856188382818,
+   "mean_saturation": 109.17831768707482,
+   "flatness": 0.31275714285714284,
+   "drop_reasons": []
+  },
+  {
+   "file": "00190.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1347.2277729165644,
+   "mean_saturation": 87.38165058949625,
+   "flatness": 0.21349716735568824,
+   "drop_reasons": []
+  },
+  {
+   "file": "00191.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2629.2714073578195,
+   "mean_saturation": 131.75643944542614,
+   "flatness": 0.20233315210004077,
+   "drop_reasons": []
+  },
+  {
+   "file": "00192.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2412.278292440261,
+   "mean_saturation": 94.91841360544218,
+   "flatness": 0.14928979591836736,
+   "drop_reasons": []
+  },
+  {
+   "file": "00193.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1137.283653814274,
+   "mean_saturation": 88.78536761519572,
+   "flatness": 0.26641340459338436,
+   "drop_reasons": []
+  },
+  {
+   "file": "00194.jpg",
+   "person_frac": 0.0,
+   "blur_var": 879.995490960058,
+   "mean_saturation": 74.03275906960597,
+   "flatness": 0.20030984204131227,
+   "drop_reasons": []
+  },
+  {
+   "file": "00195.jpg",
+   "person_frac": 0.0,
+   "blur_var": 156.9225744617845,
+   "mean_saturation": 26.89080223880597,
+   "flatness": 0.2474502487562189,
+   "drop_reasons": []
+  },
+  {
+   "file": "00196.jpg",
+   "person_frac": 0.016522522522522523,
+   "blur_var": 800.1435490033381,
+   "mean_saturation": 89.45263818710764,
+   "flatness": 0.3598859286479865,
+   "drop_reasons": []
+  },
+  {
+   "file": "00197.jpg",
+   "person_frac": 0.0,
+   "blur_var": 664.7749707190172,
+   "mean_saturation": 79.60959807073955,
+   "flatness": 0.2108559179298729,
+   "drop_reasons": []
+  },
+  {
+   "file": "00198.jpg",
+   "person_frac": 0.0,
+   "blur_var": 873.1334472645336,
+   "mean_saturation": 125.70604884397488,
+   "flatness": 0.1572975042106875,
+   "drop_reasons": []
+  },
+  {
+   "file": "00199.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3708.1978754861984,
+   "mean_saturation": 128.33905476905477,
+   "flatness": 0.15071714571714573,
+   "drop_reasons": []
+  },
+  {
+   "file": "00200.jpg",
+   "person_frac": 0.0,
+   "blur_var": 344.4206060505433,
+   "mean_saturation": 46.38043859649123,
+   "flatness": 0.34547081990691014,
+   "drop_reasons": []
+  },
+  {
+   "file": "00201.jpg",
+   "person_frac": 0.0010133333333333333,
+   "blur_var": 664.1784712108844,
+   "mean_saturation": 86.14851224489796,
+   "flatness": 0.21871020408163266,
+   "drop_reasons": []
+  },
+  {
+   "file": "00202.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3238.6143740162283,
+   "mean_saturation": 0.2032690246516613,
+   "flatness": 0.28856300719644773,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00203.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1221.110036881494,
+   "mean_saturation": 76.72204133430021,
+   "flatness": 0.177604242204496,
+   "drop_reasons": []
+  },
+  {
+   "file": "00204.jpg",
+   "person_frac": 0.13375866666666666,
+   "blur_var": 486.0508086267445,
+   "mean_saturation": 59.53370157877604,
+   "flatness": 0.2147038777669271,
+   "drop_reasons": []
+  },
+  {
+   "file": "00205.jpg",
+   "person_frac": 0.001568,
+   "blur_var": 795.0939554662872,
+   "mean_saturation": 68.62897074829932,
+   "flatness": 0.2427687074829932,
+   "drop_reasons": []
+  },
+  {
+   "file": "00206.jpg",
+   "person_frac": 0.14565915915915917,
+   "blur_var": 23.11428645757835,
+   "mean_saturation": 92.85482008880723,
+   "flatness": 0.19311820548154954,
+   "drop_reasons": []
+  },
+  {
+   "file": "00207.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2264.414265351548,
+   "mean_saturation": 86.93451620785144,
+   "flatness": 0.36663870337188464,
+   "drop_reasons": []
+  },
+  {
+   "file": "00208.jpg",
+   "person_frac": 0.004778666666666666,
+   "blur_var": 1008.3565218836596,
+   "mean_saturation": 84.59463469387755,
+   "flatness": 0.21316598639455783,
+   "drop_reasons": []
+  },
+  {
+   "file": "00209.jpg",
+   "person_frac": 0.0,
+   "blur_var": 738.6515584596244,
+   "mean_saturation": 76.81779918172519,
+   "flatness": 0.255872826457552,
+   "drop_reasons": []
+  },
+  {
+   "file": "00210.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1965.661944956889,
+   "mean_saturation": 76.70053583676268,
+   "flatness": 0.1844761659807956,
+   "drop_reasons": []
+  },
+  {
+   "file": "00211.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1789.2520341355644,
+   "mean_saturation": 158.17387096774195,
+   "flatness": 0.2106789802289282,
+   "drop_reasons": []
+  },
+  {
+   "file": "00212.jpg",
+   "person_frac": 0.04030533333333333,
+   "blur_var": 552.8495973550114,
+   "mean_saturation": 84.72170544217687,
+   "flatness": 0.23072857142857142,
+   "drop_reasons": []
+  },
+  {
+   "file": "00213.jpg",
+   "person_frac": 0.0,
+   "blur_var": 409.39132766187123,
+   "mean_saturation": 105.80401015228426,
+   "flatness": 0.2718255982596084,
+   "drop_reasons": []
+  },
+  {
+   "file": "00214.jpg",
+   "person_frac": 0.0,
+   "blur_var": 686.8045679714892,
+   "mean_saturation": 115.19037346938775,
+   "flatness": 0.17735986394557823,
+   "drop_reasons": []
+  },
+  {
+   "file": "00215.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1117.7075087095914,
+   "mean_saturation": 68.29199523809524,
+   "flatness": 0.2002829931972789,
+   "drop_reasons": []
+  },
+  {
+   "file": "00216.jpg",
+   "person_frac": 0.0,
+   "blur_var": 619.4506935030196,
+   "mean_saturation": 75.00468665768194,
+   "flatness": 0.18231132075471698,
+   "drop_reasons": []
+  },
+  {
+   "file": "00217.jpg",
+   "person_frac": 0.0,
+   "blur_var": 386.3985986381063,
+   "mean_saturation": 90.99782857142857,
+   "flatness": 0.17595850340136054,
+   "drop_reasons": []
+  },
+  {
+   "file": "00218.jpg",
+   "person_frac": 0.05790666666666667,
+   "blur_var": 115.01617822247951,
+   "mean_saturation": 126.69688707482993,
+   "flatness": 0.36579795918367347,
+   "drop_reasons": []
+  },
+  {
+   "file": "00219.jpg",
+   "person_frac": 0.0,
+   "blur_var": 557.6757747246982,
+   "mean_saturation": 74.36258949880668,
+   "flatness": 0.25221189907944086,
+   "drop_reasons": []
+  },
+  {
+   "file": "00220.jpg",
+   "person_frac": 0.029468,
+   "blur_var": 542.1583441180545,
+   "mean_saturation": 73.50697755102041,
+   "flatness": 0.19775646258503402,
+   "drop_reasons": []
+  },
+  {
+   "file": "00221.jpg",
+   "person_frac": 0.0,
+   "blur_var": 845.7469564181129,
+   "mean_saturation": 83.60641156462584,
+   "flatness": 0.2223,
+   "drop_reasons": []
+  },
+  {
+   "file": "00222.jpg",
+   "person_frac": 0.013756,
+   "blur_var": 894.4028251319501,
+   "mean_saturation": 71.79254829931973,
+   "flatness": 0.1747843537414966,
+   "drop_reasons": []
+  },
+  {
+   "file": "00223.jpg",
+   "person_frac": 0.001270603937270604,
+   "blur_var": 2490.217520704257,
+   "mean_saturation": 136.54623395768297,
+   "flatness": 0.28295438779049603,
+   "drop_reasons": []
+  },
+  {
+   "file": "00224.jpg",
+   "person_frac": 0.0,
+   "blur_var": 324.1581374850823,
+   "mean_saturation": 40.02562624795789,
+   "flatness": 0.2725222363405337,
+   "drop_reasons": []
+  },
+  {
+   "file": "00225.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1880.7564182086924,
+   "mean_saturation": 111.15274277688603,
+   "flatness": 0.1954494382022472,
+   "drop_reasons": []
+  },
+  {
+   "file": "00226.jpg",
+   "person_frac": 0.0,
+   "blur_var": 724.9216727604235,
+   "mean_saturation": 106.22844013605442,
+   "flatness": 0.1658578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00227.jpg",
+   "person_frac": 0.0,
+   "blur_var": 450.6229616009894,
+   "mean_saturation": 93.25920532843362,
+   "flatness": 0.17679069055274843,
+   "drop_reasons": []
+  },
+  {
+   "file": "00228.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1253.8902673544317,
+   "mean_saturation": 68.16992218675179,
+   "flatness": 0.3323510242085661,
+   "drop_reasons": []
+  },
+  {
+   "file": "00229.jpg",
+   "person_frac": 0.0,
+   "blur_var": 131.74357089676337,
+   "mean_saturation": 63.99416870748299,
+   "flatness": 0.2532795918367347,
+   "drop_reasons": []
+  },
+  {
+   "file": "00230.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1971.3741121421567,
+   "mean_saturation": 79.01680746918056,
+   "flatness": 0.32911711385061637,
+   "drop_reasons": []
+  },
+  {
+   "file": "00231.jpg",
+   "person_frac": 0.0028133333333333335,
+   "blur_var": 795.7346662739186,
+   "mean_saturation": 80.61678911564626,
+   "flatness": 0.26655578231292515,
+   "drop_reasons": []
+  },
+  {
+   "file": "00232.jpg",
+   "person_frac": 0.09355366269165247,
+   "blur_var": 522.145820205856,
+   "mean_saturation": 74.67106057976046,
+   "flatness": 0.3041407741711508,
+   "drop_reasons": []
+  },
+  {
+   "file": "00233.jpg",
+   "person_frac": 0.0,
+   "blur_var": 561.9613578715885,
+   "mean_saturation": 66.30578701577093,
+   "flatness": 0.2238876129229827,
+   "drop_reasons": []
+  },
+  {
+   "file": "00234.jpg",
+   "person_frac": 0.0,
+   "blur_var": 3367.7583203495487,
+   "mean_saturation": 110.35267278438369,
+   "flatness": 0.3332909458420718,
+   "drop_reasons": []
+  },
+  {
+   "file": "00235.jpg",
+   "person_frac": 0.034765333333333336,
+   "blur_var": 649.8044994746258,
+   "mean_saturation": 87.6602537414966,
+   "flatness": 0.19952517006802722,
+   "drop_reasons": []
+  },
+  {
+   "file": "00236.jpg",
+   "person_frac": 0.03561074918566775,
+   "blur_var": 521.1309539024618,
+   "mean_saturation": 84.22300581395349,
+   "flatness": 0.22643936877076412,
+   "drop_reasons": []
+  },
+  {
+   "file": "00237.jpg",
+   "person_frac": 0.0,
+   "blur_var": 984.9369775759639,
+   "mean_saturation": 123.24533605442177,
+   "flatness": 0.20594897959183672,
+   "drop_reasons": []
+  },
+  {
+   "file": "00238.jpg",
+   "person_frac": 0.013872372372372372,
+   "blur_var": 252.07947935796864,
+   "mean_saturation": 75.5038125861277,
+   "flatness": 0.19693768182514163,
+   "drop_reasons": []
+  },
+  {
+   "file": "00239.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1258.0760841509352,
+   "mean_saturation": 71.45295986394558,
+   "flatness": 0.2811095238095238,
+   "drop_reasons": []
+  },
+  {
+   "file": "00240.jpg",
+   "person_frac": 0.03687466666666667,
+   "blur_var": 997.0657767596372,
+   "mean_saturation": 60.28934557823129,
+   "flatness": 0.21474217687074829,
+   "drop_reasons": []
+  },
+  {
+   "file": "00241.jpg",
+   "person_frac": 0.0,
+   "blur_var": 289.50667052669536,
+   "mean_saturation": 60.199468027210884,
+   "flatness": 0.3289319727891156,
+   "drop_reasons": []
+  },
+  {
+   "file": "00242.jpg",
+   "person_frac": 0.0,
+   "blur_var": 761.0331212323118,
+   "mean_saturation": 105.4691490015361,
+   "flatness": 0.3153625192012289,
+   "drop_reasons": []
+  },
+  {
+   "file": "00243.jpg",
+   "person_frac": 0.0,
+   "blur_var": 879.995490960058,
+   "mean_saturation": 74.03275906960597,
+   "flatness": 0.20030984204131227,
+   "drop_reasons": []
+  },
+  {
+   "file": "00244.jpg",
+   "person_frac": 0.0,
+   "blur_var": 869.8575843166786,
+   "mean_saturation": 150.1606782312925,
+   "flatness": 0.26092993197278913,
+   "drop_reasons": []
+  },
+  {
+   "file": "00245.jpg",
+   "person_frac": 0.034481981981981984,
+   "blur_var": 539.4476816967685,
+   "mean_saturation": 156.1228984841525,
+   "flatness": 0.349184657785944,
+   "drop_reasons": []
+  },
+  {
+   "file": "00246.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2166.9227545056265,
+   "mean_saturation": 79.49329593001141,
+   "flatness": 0.20540723659186003,
+   "drop_reasons": []
+  },
+  {
+   "file": "00247.jpg",
+   "person_frac": 0.0,
+   "blur_var": 916.8472700266551,
+   "mean_saturation": 60.29203673469388,
+   "flatness": 0.19268231292517007,
+   "drop_reasons": []
+  },
+  {
+   "file": "00248.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1389.1729011198197,
+   "mean_saturation": 155.7125766926847,
+   "flatness": 0.2456725358504266,
+   "drop_reasons": []
+  },
+  {
+   "file": "00249.jpg",
+   "person_frac": 0.03447597597597597,
+   "blur_var": 849.2152785506785,
+   "mean_saturation": 113.5907303628847,
+   "flatness": 0.1888462716276221,
+   "drop_reasons": []
+  },
+  {
+   "file": "00250.jpg",
+   "person_frac": 0.0,
+   "blur_var": 786.7067685182564,
+   "mean_saturation": 71.12106802721088,
+   "flatness": 0.23913945578231294,
+   "drop_reasons": []
+  },
+  {
+   "file": "00251.jpg",
+   "person_frac": 0.0,
+   "blur_var": 4006.5975685539465,
+   "mean_saturation": 139.6078700680272,
+   "flatness": 0.23642108843537415,
+   "drop_reasons": []
+  },
+  {
+   "file": "00252.jpg",
+   "person_frac": 0.014850666666666667,
+   "blur_var": 523.362847994946,
+   "mean_saturation": 42.8230843537415,
+   "flatness": 0.3544047619047619,
+   "drop_reasons": []
+  },
+  {
+   "file": "00253.jpg",
+   "person_frac": 0.0,
+   "blur_var": 686.8045679714892,
+   "mean_saturation": 115.19037346938775,
+   "flatness": 0.17735986394557823,
+   "drop_reasons": []
+  },
+  {
+   "file": "00254.jpg",
+   "person_frac": 0.0,
+   "blur_var": 724.9216727604235,
+   "mean_saturation": 106.22844013605442,
+   "flatness": 0.1658578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00255.jpg",
+   "person_frac": 0.0,
+   "blur_var": 386.3985986381063,
+   "mean_saturation": 90.99782857142857,
+   "flatness": 0.17595850340136054,
+   "drop_reasons": []
+  },
+  {
+   "file": "00256.jpg",
+   "person_frac": 0.08954933333333333,
+   "blur_var": 1465.0511679807714,
+   "mean_saturation": 102.76032666666667,
+   "flatness": 0.42498933333333333,
+   "drop_reasons": []
+  },
+  {
+   "file": "00257.jpg",
+   "person_frac": 0.0,
+   "blur_var": 858.9467612159749,
+   "mean_saturation": 65.92768231292517,
+   "flatness": 0.2388891156462585,
+   "drop_reasons": []
+  },
+  {
+   "file": "00258.jpg",
+   "person_frac": 0.02408258258258258,
+   "blur_var": 562.456400615192,
+   "mean_saturation": 48.27042336548767,
+   "flatness": 0.35883249119583527,
+   "drop_reasons": []
+  },
+  {
+   "file": "00259.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1264.6061676325194,
+   "mean_saturation": 85.50686326530612,
+   "flatness": 0.21779319727891155,
+   "drop_reasons": []
+  },
+  {
+   "file": "00260.jpg",
+   "person_frac": 0.083376,
+   "blur_var": 1854.7154138583364,
+   "mean_saturation": 90.16200476190477,
+   "flatness": 0.18546598639455783,
+   "drop_reasons": []
+  },
+  {
+   "file": "00261.jpg",
+   "person_frac": 0.024774,
+   "blur_var": 2077.340282915859,
+   "mean_saturation": 72.94758214285714,
+   "flatness": 0.1772622448979592,
+   "drop_reasons": []
+  },
+  {
+   "file": "00262.jpg",
+   "person_frac": 0.0066890756302521006,
+   "blur_var": 500.1382384291918,
+   "mean_saturation": 99.53505285714286,
+   "flatness": 0.2697935714285714,
+   "drop_reasons": []
+  },
+  {
+   "file": "00263.jpg",
+   "person_frac": 0.010022666666666666,
+   "blur_var": 553.0241625178579,
+   "mean_saturation": 88.33723945578231,
+   "flatness": 0.176978231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00264.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1609.2181250867645,
+   "mean_saturation": 88.16451998162609,
+   "flatness": 0.25630301638340225,
+   "drop_reasons": []
+  },
+  {
+   "file": "00265.jpg",
+   "person_frac": 0.029757333333333334,
+   "blur_var": 809.6470187116925,
+   "mean_saturation": 102.03021020408163,
+   "flatness": 0.3194190476190476,
+   "drop_reasons": []
+  },
+  {
+   "file": "00266.jpg",
+   "person_frac": 0.0,
+   "blur_var": 167.28208094820445,
+   "mean_saturation": 150.24054489795918,
+   "flatness": 0.2728115646258503,
+   "drop_reasons": []
+  },
+  {
+   "file": "00267.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1350.6776383701142,
+   "mean_saturation": 184.6573808411215,
+   "flatness": 0.28044392523364486,
+   "drop_reasons": []
+  },
+  {
+   "file": "00268.jpg",
+   "person_frac": 0.0350911214953271,
+   "blur_var": 1218.9901478618003,
+   "mean_saturation": 143.4912429906542,
+   "flatness": 0.2133621495327103,
+   "drop_reasons": []
+  },
+  {
+   "file": "00269.jpg",
+   "person_frac": 0.0187803738317757,
+   "blur_var": 764.2926091179143,
+   "mean_saturation": 148.7986378504673,
+   "flatness": 0.22591121495327102,
+   "drop_reasons": []
+  },
+  {
+   "file": "00270.jpg",
+   "person_frac": 0.04472196261682243,
+   "blur_var": 882.03158539409,
+   "mean_saturation": 149.76290186915887,
+   "flatness": 0.23132242990654206,
+   "drop_reasons": []
+  },
+  {
+   "file": "00271.jpg",
+   "person_frac": 0.03653738317757009,
+   "blur_var": 913.6936678753548,
+   "mean_saturation": 123.93292757009345,
+   "flatness": 0.20747897196261683,
+   "drop_reasons": []
+  },
+  {
+   "file": "00272.jpg",
+   "person_frac": 0.1734368499257058,
+   "blur_var": 3848.49840049035,
+   "mean_saturation": 87.19652448657187,
+   "flatness": 0.1948580532058845,
+   "drop_reasons": []
+  },
+  {
+   "file": "00273.jpg",
+   "person_frac": 0.021430517711171663,
+   "blur_var": 124.47600988894763,
+   "mean_saturation": 122.509073790995,
+   "flatness": 0.47856378543635353,
+   "drop_reasons": []
+  },
+  {
+   "file": "00274.jpg",
+   "person_frac": 0.0,
+   "blur_var": 977.7252128745628,
+   "mean_saturation": 122.14094005239636,
+   "flatness": 0.2642857142857143,
+   "drop_reasons": []
+  },
+  {
+   "file": "00275.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1747.0917194582585,
+   "mean_saturation": 124.75494965986394,
+   "flatness": 0.22403877551020407,
+   "drop_reasons": []
+  },
+  {
+   "file": "00276.jpg",
+   "person_frac": 0.0,
+   "blur_var": 498.39533877528623,
+   "mean_saturation": 24.87255918367347,
+   "flatness": 0.2489074829931973,
+   "drop_reasons": []
+  },
+  {
+   "file": "00277.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1851.74382350716,
+   "mean_saturation": 92.59761578133138,
+   "flatness": 0.21043600135776264,
+   "drop_reasons": []
+  },
+  {
+   "file": "00278.jpg",
+   "person_frac": 0.015106666666666666,
+   "blur_var": 1478.7891911214656,
+   "mean_saturation": 99.52347959183673,
+   "flatness": 0.263687074829932,
+   "drop_reasons": []
+  },
+  {
+   "file": "00279.jpg",
+   "person_frac": 0.0,
+   "blur_var": 810.2540359179745,
+   "mean_saturation": 113.3583537414966,
+   "flatness": 0.31754625850340135,
+   "drop_reasons": []
+  },
+  {
+   "file": "00280.jpg",
+   "person_frac": 0.02896978851963746,
+   "blur_var": 1281.2506495509149,
+   "mean_saturation": 141.1630204962244,
+   "flatness": 0.2689374325782093,
+   "drop_reasons": []
+  },
+  {
+   "file": "00281.jpg",
+   "person_frac": 0.008790014684287813,
+   "blur_var": 2523.6661151363433,
+   "mean_saturation": 96.79516397124888,
+   "flatness": 0.3056783468104223,
+   "drop_reasons": []
+  },
+  {
+   "file": "00282.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1225.225883775314,
+   "mean_saturation": 88.05441020408163,
+   "flatness": 0.1878639455782313,
+   "drop_reasons": []
+  },
+  {
+   "file": "00283.jpg",
+   "person_frac": 0.007130666666666667,
+   "blur_var": 762.4589172812144,
+   "mean_saturation": 119.78799795918367,
+   "flatness": 0.22494965986394558,
+   "drop_reasons": []
+  },
+  {
+   "file": "00284.jpg",
+   "person_frac": 0.012094594594594594,
+   "blur_var": 1512.0514607046107,
+   "mean_saturation": 124.64259225233502,
+   "flatness": 0.17142933700811513,
+   "drop_reasons": []
+  },
+  {
+   "file": "00285.jpg",
+   "person_frac": 0.0,
+   "blur_var": 767.6283435281424,
+   "mean_saturation": 128.92046427506978,
+   "flatness": 0.14082220175034546,
+   "drop_reasons": []
+  },
+  {
+   "file": "00286.jpg",
+   "person_frac": 0.0,
+   "blur_var": 939.2888104574846,
+   "mean_saturation": 67.62499111414901,
+   "flatness": 0.20581818181818182,
+   "drop_reasons": []
+  },
+  {
+   "file": "00287.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1295.6290559917727,
+   "mean_saturation": 189.13159654272667,
+   "flatness": 0.24010926288323547,
+   "drop_reasons": []
+  },
+  {
+   "file": "00288.jpg",
+   "person_frac": 0.00933463796477495,
+   "blur_var": 2019.2798182458937,
+   "mean_saturation": 127.42112035225048,
+   "flatness": 0.2366046966731898,
+   "drop_reasons": []
+  },
+  {
+   "file": "00289.jpg",
+   "person_frac": 0.026777333333333334,
+   "blur_var": 651.1428696856491,
+   "mean_saturation": 66.9666462585034,
+   "flatness": 0.19167551020408163,
+   "drop_reasons": []
+  },
+  {
+   "file": "00290.jpg",
+   "person_frac": 0.030466153846153848,
+   "blur_var": 670.2624282882668,
+   "mean_saturation": 109.65206022978663,
+   "flatness": 0.2144537215442803,
+   "drop_reasons": []
+  },
+  {
+   "file": "00291.jpg",
+   "person_frac": 0.010427927927927927,
+   "blur_var": 545.817954403944,
+   "mean_saturation": 87.88979482468228,
+   "flatness": 0.17604118817945186,
+   "drop_reasons": []
+  },
+  {
+   "file": "00292.jpg",
+   "person_frac": 0.013085585585585586,
+   "blur_var": 1059.8560226337331,
+   "mean_saturation": 126.52929030776298,
+   "flatness": 0.299951768488746,
+   "drop_reasons": []
+  },
+  {
+   "file": "00293.jpg",
+   "person_frac": 0.004496996996996997,
+   "blur_var": 801.8079218133456,
+   "mean_saturation": 123.03288546930025,
+   "flatness": 0.35825141632215585,
+   "drop_reasons": []
+  },
+  {
+   "file": "00294.jpg",
+   "person_frac": 0.0,
+   "blur_var": 406.478896653935,
+   "mean_saturation": 131.81292757617516,
+   "flatness": 0.24030087276067982,
+   "drop_reasons": []
+  },
+  {
+   "file": "00295.jpg",
+   "person_frac": 0.020674666666666668,
+   "blur_var": 627.4033773287755,
+   "mean_saturation": 75.73833809523809,
+   "flatness": 0.24197210884353743,
+   "drop_reasons": []
+  },
+  {
+   "file": "00296.jpg",
+   "person_frac": 0.0,
+   "blur_var": 913.7490216527345,
+   "mean_saturation": 128.6273832491196,
+   "flatness": 0.41006737099984686,
+   "drop_reasons": []
+  },
+  {
+   "file": "00297.jpg",
+   "person_frac": 0.01509919028340081,
+   "blur_var": 595.8710780416924,
+   "mean_saturation": 94.19685177539223,
+   "flatness": 0.2736400701899257,
+   "drop_reasons": []
+  },
+  {
+   "file": "00298.jpg",
+   "person_frac": 0.011484,
+   "blur_var": 466.4789040471429,
+   "mean_saturation": 54.89301972789116,
+   "flatness": 0.23752108843537414,
+   "drop_reasons": []
+  },
+  {
+   "file": "00299.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1345.7708203061666,
+   "mean_saturation": 136.54921106557376,
+   "flatness": 0.282682962529274,
+   "drop_reasons": []
+  },
+  {
+   "file": "00300.jpg",
+   "person_frac": 0.03370347394540943,
+   "blur_var": 642.454969476428,
+   "mean_saturation": 75.34593002657219,
+   "flatness": 0.250755409338226,
+   "drop_reasons": []
+  },
+  {
+   "file": "00301.jpg",
+   "person_frac": 0.0007933333333333333,
+   "blur_var": 397.96760448257663,
+   "mean_saturation": 98.36571428571429,
+   "flatness": 0.24471768707482994,
+   "drop_reasons": []
+  },
+  {
+   "file": "00302.jpg",
+   "person_frac": 0.0,
+   "blur_var": 911.6345198472828,
+   "mean_saturation": 99.54528941798942,
+   "flatness": 0.20504444444444445,
+   "drop_reasons": []
+  },
+  {
+   "file": "00303.jpg",
+   "person_frac": 0.0,
+   "blur_var": 688.7760606817711,
+   "mean_saturation": 87.87273809523809,
+   "flatness": 0.39515102040816324,
+   "drop_reasons": []
+  },
+  {
+   "file": "00304.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1398.706184665804,
+   "mean_saturation": 120.4751612244898,
+   "flatness": 0.2027625850340136,
+   "drop_reasons": []
+  },
+  {
+   "file": "00305.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1835.825220003054,
+   "mean_saturation": 97.83248911564625,
+   "flatness": 0.24886734693877552,
+   "drop_reasons": []
+  },
+  {
+   "file": "00306.jpg",
+   "person_frac": 0.0,
+   "blur_var": 88.0641441901356,
+   "mean_saturation": 177.23244693877552,
+   "flatness": 0.2118013605442177,
+   "drop_reasons": []
+  },
+  {
+   "file": "00307.jpg",
+   "person_frac": 0.025038028169014084,
+   "blur_var": 125.66333494859798,
+   "mean_saturation": 154.82515809140557,
+   "flatness": 0.3719215291750503,
+   "drop_reasons": []
+  },
+  {
+   "file": "00308.jpg",
+   "person_frac": 0.02745208568207441,
+   "blur_var": 1471.3345630097353,
+   "mean_saturation": 118.86269420153863,
+   "flatness": 0.14220534701824417,
+   "drop_reasons": []
+  },
+  {
+   "file": "00309.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1890.2867248973935,
+   "mean_saturation": 78.12822250039117,
+   "flatness": 0.16201533406352683,
+   "drop_reasons": []
+  },
+  {
+   "file": "00310.jpg",
+   "person_frac": 0.0,
+   "blur_var": 12.715176726658338,
+   "mean_saturation": 148.0787775510204,
+   "flatness": 0.4727857142857143,
+   "drop_reasons": []
+  },
+  {
+   "file": "00311.jpg",
+   "person_frac": 0.010926666666666666,
+   "blur_var": 522.5263788823379,
+   "mean_saturation": 90.67160136054422,
+   "flatness": 0.15770272108843536,
+   "drop_reasons": []
+  },
+  {
+   "file": "00312.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1573.3160556253943,
+   "mean_saturation": 164.38926311541564,
+   "flatness": 0.23838902340597257,
+   "drop_reasons": []
+  },
+  {
+   "file": "00313.jpg",
+   "person_frac": 0.10213432835820896,
+   "blur_var": 993.1002964484613,
+   "mean_saturation": 76.82118717636308,
+   "flatness": 0.23177124581175754,
+   "drop_reasons": []
+  },
+  {
+   "file": "00314.jpg",
+   "person_frac": 0.028944776119402986,
+   "blur_var": 795.2424747301772,
+   "mean_saturation": 73.00779393847091,
+   "flatness": 0.24662427657630218,
+   "drop_reasons": []
+  },
+  {
+   "file": "00315.jpg",
+   "person_frac": 0.03443466666666667,
+   "blur_var": 550.93040029521,
+   "mean_saturation": 104.35664876987903,
+   "flatness": 0.400225635449232,
+   "drop_reasons": []
+  },
+  {
+   "file": "00316.jpg",
+   "person_frac": 0.0019573333333333335,
+   "blur_var": 277.4983945421556,
+   "mean_saturation": 98.99619455782313,
+   "flatness": 0.22625578231292517,
+   "drop_reasons": []
+  },
+  {
+   "file": "00317.jpg",
+   "person_frac": 0.06033423180592992,
+   "blur_var": 446.92576147438285,
+   "mean_saturation": 87.31970988587928,
+   "flatness": 0.18747421971676062,
+   "drop_reasons": []
+  },
+  {
+   "file": "00318.jpg",
+   "person_frac": 0.0,
+   "blur_var": 245.00095903437273,
+   "mean_saturation": 100.64734353741497,
+   "flatness": 0.24176666666666666,
+   "drop_reasons": []
+  },
+  {
+   "file": "00319.jpg",
+   "person_frac": 0.036624,
+   "blur_var": 536.4198761846712,
+   "mean_saturation": 177.63058231292516,
+   "flatness": 0.43764421768707484,
+   "drop_reasons": []
+  },
+  {
+   "file": "00320.jpg",
+   "person_frac": 0.0,
+   "blur_var": 193.60354071622746,
+   "mean_saturation": 71.71584761904762,
+   "flatness": 0.28376190476190477,
+   "drop_reasons": []
+  },
+  {
+   "file": "00321.jpg",
+   "person_frac": 0.007082666666666667,
+   "blur_var": 609.1851869485417,
+   "mean_saturation": 107.29834013605442,
+   "flatness": 0.21272244897959183,
+   "drop_reasons": []
+  },
+  {
+   "file": "00322.jpg",
+   "person_frac": 0.0,
+   "blur_var": 282.5505707435786,
+   "mean_saturation": 81.43718027210885,
+   "flatness": 0.27674421768707486,
+   "drop_reasons": []
+  },
+  {
+   "file": "00323.jpg",
+   "person_frac": 0.11546666666666666,
+   "blur_var": 1609.0003025755025,
+   "mean_saturation": 85.46839269002278,
+   "flatness": 0.3282457987467448,
+   "drop_reasons": []
+  },
+  {
+   "file": "00324.jpg",
+   "person_frac": 0.0,
+   "blur_var": 321.6738770921636,
+   "mean_saturation": 49.25489477726575,
+   "flatness": 0.2623463901689708,
+   "drop_reasons": []
+  },
+  {
+   "file": "00325.jpg",
+   "person_frac": 0.0,
+   "blur_var": 639.1997285086326,
+   "mean_saturation": 125.65290680272109,
+   "flatness": 0.29733333333333334,
+   "drop_reasons": []
+  },
+  {
+   "file": "00326.jpg",
+   "person_frac": 0.0,
+   "blur_var": 2809.3553420602766,
+   "mean_saturation": 0.0,
+   "flatness": 0.20260176991150441,
+   "drop_reasons": [
+    "near-greyscale"
+   ]
+  },
+  {
+   "file": "00327.jpg",
+   "person_frac": 0.0,
+   "blur_var": 390.65735637461427,
+   "mean_saturation": 128.31171292517007,
+   "flatness": 0.2906714285714286,
+   "drop_reasons": []
+  },
+  {
+   "file": "00328.jpg",
+   "person_frac": 0.0,
+   "blur_var": 706.4721159093735,
+   "mean_saturation": 114.03997397029552,
+   "flatness": 0.21227989588118207,
+   "drop_reasons": []
+  },
+  {
+   "file": "00329.jpg",
+   "person_frac": 0.0,
+   "blur_var": 4133.246675448612,
+   "mean_saturation": 91.31962486602357,
+   "flatness": 0.239653958046241,
+   "drop_reasons": []
+  },
+  {
+   "file": "00330.jpg",
+   "person_frac": 0.005994661921708185,
+   "blur_var": 1267.1774713104617,
+   "mean_saturation": 49.303218817984046,
+   "flatness": 0.2763587744742567,
+   "drop_reasons": []
+  },
+  {
+   "file": "00331.jpg",
+   "person_frac": 0.0,
+   "blur_var": 523.3009906196821,
+   "mean_saturation": 78.61419115646258,
+   "flatness": 0.28301632653061226,
+   "drop_reasons": []
+  },
+  {
+   "file": "00332.jpg",
+   "person_frac": 0.0027053333333333335,
+   "blur_var": 601.0451500925282,
+   "mean_saturation": 119.44251496598639,
+   "flatness": 0.2815414965986395,
+   "drop_reasons": []
+  },
+  {
+   "file": "00333.jpg",
+   "person_frac": 0.0233,
+   "blur_var": 891.2174238122541,
+   "mean_saturation": 100.71179319727891,
+   "flatness": 0.190556462585034,
+   "drop_reasons": []
+  },
+  {
+   "file": "00334.jpg",
+   "person_frac": 0.020686186186186187,
+   "blur_var": 537.415106715833,
+   "mean_saturation": 122.42853468075333,
+   "flatness": 0.3650612463634972,
+   "drop_reasons": []
+  },
+  {
+   "file": "00335.jpg",
+   "person_frac": 0.0,
+   "blur_var": 169.67542751329472,
+   "mean_saturation": 50.40624406675854,
+   "flatness": 0.39571505129382945,
+   "drop_reasons": []
+  },
+  {
+   "file": "00336.jpg",
+   "person_frac": 0.0,
+   "blur_var": 172.88216506211117,
+   "mean_saturation": 54.55013197278912,
+   "flatness": 0.20592040816326532,
+   "drop_reasons": []
+  },
+  {
+   "file": "00337.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1751.905606519726,
+   "mean_saturation": 92.78061020408163,
+   "flatness": 0.20109727891156462,
+   "drop_reasons": []
+  },
+  {
+   "file": "00338.jpg",
+   "person_frac": 0.0,
+   "blur_var": 1005.2425387730339,
+   "mean_saturation": 130.8964377583831,
+   "flatness": 0.22979712142091563,
+   "drop_reasons": []
+  },
+  {
+   "file": "00339.jpg",
+   "person_frac": 0.0,
+   "blur_var": 48.53051185459384,
+   "mean_saturation": 162.58623238903198,
+   "flatness": 0.2788016967126193,
+   "drop_reasons": []
+  },
+  {
+   "file": "00340.jpg",
+   "person_frac": 0.007619335347432024,
+   "blur_var": 756.694345101381,
+   "mean_saturation": 108.59323162274619,
+   "flatness": 0.4071405455386038,
+   "drop_reasons": []
+  },
+  {
+   "file": "00341.jpg",
+   "person_frac": 0.023137010676156585,
+   "blur_var": 88.853829043474,
+   "mean_saturation": 123.1352102973169,
+   "flatness": 0.23806925308194343,
+   "drop_reasons": []
+  },
+  {
+   "file": "00342.jpg",
+   "person_frac": 0.0,
+   "blur_var": 949.5440522214961,
+   "mean_saturation": 38.24187482993197,
+   "flatness": 0.2545993197278912,
+   "drop_reasons": []
+  },
+  {
+   "file": "00343.jpg",
+   "person_frac": 0.0,
+   "blur_var": 651.0262979749662,
+   "mean_saturation": 130.80764067127345,
+   "flatness": 0.29933013679311804,
+   "drop_reasons": []
+  },
+  {
+   "file": "00344.jpg",
+   "person_frac": 0.010503003003003003,
+   "blur_var": 441.32292187619095,
+   "mean_saturation": 77.49475042106874,
+   "flatness": 0.20475578012555504,
+   "drop_reasons": []
+  },
+  {
+   "file": "00345.jpg",
+   "person_frac": 0.0,
+   "blur_var": 947.5591789861483,
+   "mean_saturation": 80.80087839341344,
+   "flatness": 0.22166277258566977,
+   "drop_reasons": []
+  },
+  {
+   "file": "00346.jpg",
+   "person_frac": 0.03317066666666667,
+   "blur_var": 628.4562701426554,
+   "mean_saturation": 85.695431292517,
+   "flatness": 0.2365891156462585,
+   "drop_reasons": []
+  },
+  {
+   "file": "00347.jpg",
+   "person_frac": 0.0,
+   "blur_var": 53.15248254888378,
+   "mean_saturation": 84.1572978364278,
+   "flatness": 0.2845810955961332,
+   "drop_reasons": []
+  },
+  {
+   "file": "00348.jpg",
+   "person_frac": 0.004405333333333333,
+   "blur_var": 1077.7035220146047,
+   "mean_saturation": 114.60527891156462,
+   "flatness": 0.16655850340136055,
+   "drop_reasons": []
+  },
+  {
+   "file": "00349.jpg",
+   "person_frac": 0.0,
+   "blur_var": 858.8978355289762,
+   "mean_saturation": 172.39697624002775,
+   "flatness": 0.3056607700312175,
+   "drop_reasons": []
+  }
+ ]
+}

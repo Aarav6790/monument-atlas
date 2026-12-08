@@ -1,0 +1,16 @@
+{
+ "scene_id": 113418,
+ "label": "Itmad-Ud-Daulah's_Tomb",
+ "n_train": 236,
+ "n_test": 34,
+ "iters": 15000,
+ "n_gaussians": 676409,
+ "n_floaters_pruned": 68971,
+ "psnr": 14.927316457568967,
+ "ssim": 0.5951855340424705,
+ "psnr_identity_colour": 12.449607083803548,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 21.763665501276652,
+ "scene_scale": 8.553189277648926,
+ "arc_deg": 150.0
+}

@@ -1,0 +1,12 @@
+{
+ "scene_id": 18,
+ "label": "Gateway_of_India",
+ "n_train": 281,
+ "n_test": 41,
+ "iters": 15000,
+ "psnr": 14.95466815812765,
+ "ssim": 0.6694569580438661,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "arc_deg": 180.0,
+ "note": "refit with the 90th-percentile scene scale (train_gs.py as in this repo); PSNR/SSIM from results/summary/gs_scores_native.json; other fields of the refit run were not kept"
+}

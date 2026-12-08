@@ -1,0 +1,16 @@
+{
+ "scene_id": 178109,
+ "label": "Hawa_Mahal",
+ "n_train": 300,
+ "n_test": 43,
+ "iters": 15000,
+ "n_gaussians": 1101520,
+ "n_floaters_pruned": 98480,
+ "psnr": 16.83749791830195,
+ "ssim": 0.5924178320308064,
+ "psnr_identity_colour": 13.38691169150098,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 27.760288643836976,
+ "scene_scale": 17.862991333007812,
+ "arc_deg": 150.0
+}

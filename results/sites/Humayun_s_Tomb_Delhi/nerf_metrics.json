@@ -1,0 +1,19 @@
+{
+ "scene_id": 139979,
+ "label": "Humayun's Tomb, Delhi",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 288,
+ "n_test": 42,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 15.162124032897095,
+ "ssim": 0.5766924548716772,
+ "psnr_identity_colour": 13.400706963205488,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 31.799688315391542,
+ "eval_minutes": 5.096525553862254,
+ "arc_deg": 190.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

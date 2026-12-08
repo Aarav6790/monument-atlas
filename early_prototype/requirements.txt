@@ -1,0 +1,13 @@
+torch==2.15.0
+torchvision==0.29.2
+pycolmap==4.2.1
+open3d==0.20.0
+numpy==2.5.4
+scipy==1.18.1
+scikit-image==0.26.0
+pillow==13.0.0
+imageio==2.38.1
+imageio-ffmpeg==0.8.1
+plyfile==1.1.5
+matplotlib==3.11.2
+tqdm==4.70.1

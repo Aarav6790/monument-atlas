@@ -1,0 +1,26 @@
+{
+ "scene_id": 159326,
+ "label": "Victoria_Memorial,_Kolkata",
+ "mode": "ascend",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 360.0,
+ "full_360": true,
+ "az_range": [
+  0.0,
+  358.5
+ ],
+ "elev_range": [
+  -5.0,
+  16.005453407545534
+ ],
+ "train_elev_p95": -1.9945465924544667,
+ "elev_extrapolated_deg": 18.0,
+ "orbit_radius": 2.8112529421390824,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 33781,
+ "obj_radius": 0.9031554561415593,
+ "focal": 1125.160823589433,
+ "n_gaussians": 404376,
+ "video": "orbit_ascend.mp4"
+}

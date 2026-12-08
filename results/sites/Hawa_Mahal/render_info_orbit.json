@@ -1,0 +1,26 @@
+{
+ "scene_id": 178109,
+ "label": "Hawa_Mahal",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 150.0,
+ "full_360": false,
+ "az_range": [
+  205.0,
+  345.0
+ ],
+ "elev_range": [
+  -1.5995915157330565,
+  -1.5995915157330565
+ ],
+ "train_elev_p95": 8.495702385336953,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 5.678066668201238,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 123348,
+ "obj_radius": 1.7967067033817303,
+ "focal": 1139.7191031090558,
+ "n_gaussians": 978172,
+ "video": "orbit_orbit.mp4"
+}

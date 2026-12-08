@@ -1,0 +1,398 @@
+I20261129 20:11:14.229048 0x200e47f80 incremental_pipeline.cc:353] Loading database
+I20261129 20:11:14.229657 0x200e47f80 database_cache.cc:82] Loading rigs...
+I20261129 20:11:14.229710 0x200e47f80 database_cache.cc:92]  167 in 0.000s
+I20261129 20:11:14.229719 0x200e47f80 database_cache.cc:100] Loading cameras...
+I20261129 20:11:14.229786 0x200e47f80 database_cache.cc:118]  167 in 0.000s
+I20261129 20:11:14.229793 0x200e47f80 database_cache.cc:126] Loading frames...
+I20261129 20:11:14.230150 0x200e47f80 database_cache.cc:136]  342 in 0.000s
+I20261129 20:11:14.230161 0x200e47f80 database_cache.cc:144] Loading matches...
+I20261129 20:11:14.738606 0x200e47f80 database_cache.cc:163]  10584 in 0.508s
+I20261129 20:11:14.738671 0x200e47f80 database_cache.cc:171] Loading images...
+I20261129 20:11:14.849532 0x200e47f80 database_cache.cc:268]  342 in 0.111s (connected 342, loaded 342)
+I20261129 20:11:14.849642 0x200e47f80 database_cache.cc:282] Loading pose priors...
+I20261129 20:11:14.849653 0x200e47f80 database_cache.cc:290]  0 in 0.000s
+I20261129 20:11:14.849659 0x200e47f80 database_cache.cc:298] Building correspondence graph...
+I20261129 20:11:15.105512 0x200e47f80 database_cache.cc:327]  in 0.256s (ignored 0)
+I20261129 20:11:15.105928 0x200e47f80 timer.cc:90] Elapsed time: 0.015 [minutes]
+I20261129 20:11:15.181436 0x200e47f80 incremental_pipeline.cc:620] Registering image #258 (num_reg_frames=166)
+I20261129 20:11:15.181480 0x200e47f80 incremental_pipeline.cc:623] => Image sees 81 / 4912 points
+I20261129 20:11:15.274136 0x200e47f80 incremental_pipeline.cc:620] Registering image #260 (num_reg_frames=167)
+I20261129 20:11:15.274195 0x200e47f80 incremental_pipeline.cc:623] => Image sees 85 / 4898 points
+I20261129 20:11:15.405152 0x200e47f80 incremental_pipeline.cc:620] Registering image #259 (num_reg_frames=168)
+I20261129 20:11:15.405209 0x200e47f80 incremental_pipeline.cc:623] => Image sees 982 / 4976 points
+I20261129 20:11:15.497639 0x200e47f80 incremental_pipeline.cc:620] Registering image #257 (num_reg_frames=169)
+I20261129 20:11:15.497676 0x200e47f80 incremental_pipeline.cc:623] => Image sees 701 / 5122 points
+I20261129 20:11:15.707872 0x200e47f80 incremental_pipeline.cc:620] Registering image #256 (num_reg_frames=170)
+I20261129 20:11:15.707963 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1040 / 5135 points
+I20261129 20:11:15.900557 0x200e47f80 incremental_pipeline.cc:620] Registering image #255 (num_reg_frames=171)
+I20261129 20:11:15.900655 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2468 / 5088 points
+I20261129 20:11:16.244655 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:11:20.289416 0x200e47f80 incremental_pipeline.cc:620] Registering image #254 (num_reg_frames=172)
+I20261129 20:11:20.290068 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2756 / 4722 points
+I20261129 20:11:20.586475 0x200e47f80 incremental_pipeline.cc:620] Registering image #261 (num_reg_frames=173)
+I20261129 20:11:20.586544 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2690 / 4359 points
+I20261129 20:11:20.931058 0x200e47f80 incremental_pipeline.cc:620] Registering image #174 (num_reg_frames=174)
+I20261129 20:11:20.931143 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2659 / 4941 points
+I20261129 20:11:21.229490 0x200e47f80 incremental_pipeline.cc:620] Registering image #175 (num_reg_frames=175)
+I20261129 20:11:21.229634 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2984 / 5220 points
+I20261129 20:11:21.729015 0x200e47f80 incremental_pipeline.cc:620] Registering image #173 (num_reg_frames=176)
+I20261129 20:11:21.729113 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2867 / 5066 points
+I20261129 20:11:22.196652 0x200e47f80 incremental_pipeline.cc:620] Registering image #168 (num_reg_frames=177)
+I20261129 20:11:22.196860 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2598 / 4956 points
+I20261129 20:11:22.640543 0x200e47f80 incremental_pipeline.cc:620] Registering image #167 (num_reg_frames=178)
+I20261129 20:11:22.640647 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2545 / 5047 points
+I20261129 20:11:23.129459 0x200e47f80 incremental_pipeline.cc:620] Registering image #169 (num_reg_frames=179)
+I20261129 20:11:23.129702 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2370 / 4412 points
+I20261129 20:11:23.596095 0x200e47f80 incremental_pipeline.cc:620] Registering image #286 (num_reg_frames=180)
+I20261129 20:11:23.596141 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1032 / 3063 points
+I20261129 20:11:23.915340 0x200e47f80 incremental_pipeline.cc:620] Registering image #285 (num_reg_frames=181)
+I20261129 20:11:23.915382 0x200e47f80 incremental_pipeline.cc:623] => Image sees 983 / 3495 points
+I20261129 20:11:24.181780 0x200e47f80 incremental_pipeline.cc:620] Registering image #283 (num_reg_frames=182)
+I20261129 20:11:24.181850 0x200e47f80 incremental_pipeline.cc:623] => Image sees 846 / 3554 points
+I20261129 20:11:24.432461 0x200e47f80 incremental_pipeline.cc:620] Registering image #284 (num_reg_frames=183)
+I20261129 20:11:24.432541 0x200e47f80 incremental_pipeline.cc:623] => Image sees 966 / 3575 points
+I20261129 20:11:24.653456 0x200e47f80 incremental_pipeline.cc:620] Registering image #282 (num_reg_frames=184)
+I20261129 20:11:24.653506 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1175 / 3589 points
+I20261129 20:11:24.865948 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:11:32.048282 0x200e47f80 incremental_pipeline.cc:620] Registering image #281 (num_reg_frames=185)
+I20261129 20:11:32.048390 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1192 / 3470 points
+I20261129 20:11:32.267795 0x200e47f80 incremental_pipeline.cc:620] Registering image #280 (num_reg_frames=186)
+I20261129 20:11:32.267965 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1576 / 3546 points
+I20261129 20:11:32.467919 0x200e47f80 incremental_pipeline.cc:620] Registering image #279 (num_reg_frames=187)
+I20261129 20:11:32.467968 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1563 / 3585 points
+I20261129 20:11:32.683603 0x200e47f80 incremental_pipeline.cc:620] Registering image #278 (num_reg_frames=188)
+I20261129 20:11:32.683646 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1663 / 3583 points
+I20261129 20:11:32.864400 0x200e47f80 incremental_pipeline.cc:620] Registering image #277 (num_reg_frames=189)
+I20261129 20:11:32.864454 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1688 / 3541 points
+I20261129 20:11:33.075763 0x200e47f80 incremental_pipeline.cc:620] Registering image #276 (num_reg_frames=190)
+I20261129 20:11:33.075850 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1670 / 3530 points
+I20261129 20:11:33.250787 0x200e47f80 incremental_pipeline.cc:620] Registering image #275 (num_reg_frames=191)
+I20261129 20:11:33.250863 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1651 / 3491 points
+I20261129 20:11:33.424195 0x200e47f80 incremental_pipeline.cc:620] Registering image #274 (num_reg_frames=192)
+I20261129 20:11:33.424256 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1593 / 3314 points
+I20261129 20:11:33.602385 0x200e47f80 incremental_pipeline.cc:620] Registering image #273 (num_reg_frames=193)
+I20261129 20:11:33.602432 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1584 / 3601 points
+I20261129 20:11:33.773496 0x200e47f80 incremental_pipeline.cc:620] Registering image #272 (num_reg_frames=194)
+I20261129 20:11:33.773549 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1582 / 3649 points
+I20261129 20:11:33.954475 0x200e47f80 incremental_pipeline.cc:620] Registering image #271 (num_reg_frames=195)
+I20261129 20:11:33.954588 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1618 / 3753 points
+I20261129 20:11:34.133607 0x200e47f80 incremental_pipeline.cc:620] Registering image #270 (num_reg_frames=196)
+I20261129 20:11:34.133693 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2176 / 5036 points
+I20261129 20:11:34.333601 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:11:38.074446 0x200e47f80 incremental_pipeline.cc:620] Registering image #269 (num_reg_frames=197)
+I20261129 20:11:38.074885 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2310 / 4914 points
+I20261129 20:11:38.340124 0x200e47f80 incremental_pipeline.cc:620] Registering image #268 (num_reg_frames=198)
+I20261129 20:11:38.340185 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1681 / 3551 points
+I20261129 20:11:38.560324 0x200e47f80 incremental_pipeline.cc:620] Registering image #267 (num_reg_frames=199)
+I20261129 20:11:38.560418 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1634 / 3607 points
+I20261129 20:11:38.814329 0x200e47f80 incremental_pipeline.cc:620] Registering image #266 (num_reg_frames=200)
+I20261129 20:11:38.814384 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1741 / 3785 points
+I20261129 20:11:39.011856 0x200e47f80 incremental_pipeline.cc:620] Registering image #265 (num_reg_frames=201)
+I20261129 20:11:39.011905 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2281 / 5266 points
+I20261129 20:11:39.228704 0x200e47f80 incremental_pipeline.cc:620] Registering image #264 (num_reg_frames=202)
+I20261129 20:11:39.228789 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2462 / 5501 points
+I20261129 20:11:39.453593 0x200e47f80 incremental_pipeline.cc:620] Registering image #263 (num_reg_frames=203)
+I20261129 20:11:39.453702 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2599 / 5683 points
+I20261129 20:11:39.710075 0x200e47f80 incremental_pipeline.cc:620] Registering image #262 (num_reg_frames=204)
+I20261129 20:11:39.710150 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2740 / 5253 points
+I20261129 20:11:39.953661 0x200e47f80 incremental_pipeline.cc:620] Registering image #243 (num_reg_frames=205)
+I20261129 20:11:39.953725 0x200e47f80 incremental_pipeline.cc:623] => Image sees 203 / 4461 points
+I20261129 20:11:40.075585 0x200e47f80 incremental_pipeline.cc:620] Registering image #246 (num_reg_frames=206)
+I20261129 20:11:40.075646 0x200e47f80 incremental_pipeline.cc:623] => Image sees 232 / 4272 points
+I20261129 20:11:40.252210 0x200e47f80 incremental_pipeline.cc:620] Registering image #244 (num_reg_frames=207)
+I20261129 20:11:40.252278 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1277 / 4386 points
+I20261129 20:11:40.463647 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:11:44.017797 0x200e47f80 incremental_pipeline.cc:620] Registering image #247 (num_reg_frames=208)
+I20261129 20:11:44.017869 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1581 / 4373 points
+I20261129 20:11:44.272945 0x200e47f80 incremental_pipeline.cc:620] Registering image #245 (num_reg_frames=209)
+I20261129 20:11:44.273047 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1932 / 4391 points
+I20261129 20:11:44.496505 0x200e47f80 incremental_pipeline.cc:620] Registering image #242 (num_reg_frames=210)
+I20261129 20:11:44.496563 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1855 / 4373 points
+I20261129 20:11:44.778658 0x200e47f80 incremental_pipeline.cc:620] Registering image #241 (num_reg_frames=211)
+I20261129 20:11:44.778709 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2017 / 4330 points
+I20261129 20:11:45.069102 0x200e47f80 incremental_pipeline.cc:620] Registering image #240 (num_reg_frames=212)
+I20261129 20:11:45.069161 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2102 / 4282 points
+I20261129 20:11:45.352063 0x200e47f80 incremental_pipeline.cc:620] Registering image #248 (num_reg_frames=213)
+I20261129 20:11:45.352107 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2180 / 4262 points
+I20261129 20:11:45.623821 0x200e47f80 incremental_pipeline.cc:620] Registering image #249 (num_reg_frames=214)
+I20261129 20:11:45.623922 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2386 / 4212 points
+I20261129 20:11:45.976779 0x200e47f80 incremental_pipeline.cc:620] Registering image #250 (num_reg_frames=215)
+I20261129 20:11:45.976856 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2415 / 4206 points
+I20261129 20:11:46.334502 0x200e47f80 incremental_pipeline.cc:620] Registering image #251 (num_reg_frames=216)
+I20261129 20:11:46.334547 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2568 / 4172 points
+I20261129 20:11:46.711198 0x200e47f80 incremental_pipeline.cc:620] Registering image #252 (num_reg_frames=217)
+I20261129 20:11:46.711243 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2511 / 4089 points
+I20261129 20:11:47.139736 0x200e47f80 incremental_pipeline.cc:620] Registering image #253 (num_reg_frames=218)
+I20261129 20:11:47.139828 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2553 / 3840 points
+I20261129 20:11:47.563960 0x200e47f80 incremental_pipeline.cc:620] Registering image #239 (num_reg_frames=219)
+I20261129 20:11:47.564024 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2493 / 4345 points
+I20261129 20:11:47.911582 0x200e47f80 incremental_pipeline.cc:620] Registering image #238 (num_reg_frames=220)
+I20261129 20:11:47.911638 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2582 / 4437 points
+I20261129 20:11:48.257404 0x200e47f80 incremental_pipeline.cc:620] Registering image #237 (num_reg_frames=221)
+I20261129 20:11:48.257498 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2650 / 4338 points
+I20261129 20:11:48.652415 0x200e47f80 incremental_pipeline.cc:620] Registering image #236 (num_reg_frames=222)
+I20261129 20:11:48.652474 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2502 / 3752 points
+I20261129 20:11:49.062626 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:11:55.652678 0x200e47f80 incremental_pipeline.cc:620] Registering image #172 (num_reg_frames=223)
+I20261129 20:11:55.652794 0x200e47f80 incremental_pipeline.cc:623] => Image sees 913 / 3855 points
+I20261129 20:11:55.944603 0x200e47f80 incremental_pipeline.cc:620] Registering image #171 (num_reg_frames=224)
+I20261129 20:11:55.944655 0x200e47f80 incremental_pipeline.cc:623] => Image sees 997 / 4144 points
+I20261129 20:11:56.226728 0x200e47f80 incremental_pipeline.cc:620] Registering image #170 (num_reg_frames=225)
+I20261129 20:11:56.226933 0x200e47f80 incremental_pipeline.cc:623] => Image sees 973 / 4234 points
+I20261129 20:11:56.520362 0x200e47f80 incremental_pipeline.cc:620] Registering image #312 (num_reg_frames=226)
+I20261129 20:11:56.520411 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1380 / 4015 points
+I20261129 20:11:56.748522 0x200e47f80 incremental_pipeline.cc:620] Registering image #313 (num_reg_frames=227)
+I20261129 20:11:56.748606 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1274 / 4276 points
+I20261129 20:11:57.011801 0x200e47f80 incremental_pipeline.cc:620] Registering image #314 (num_reg_frames=228)
+I20261129 20:11:57.012086 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1567 / 4378 points
+I20261129 20:11:57.309398 0x200e47f80 incremental_pipeline.cc:620] Registering image #315 (num_reg_frames=229)
+I20261129 20:11:57.309477 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1806 / 4380 points
+I20261129 20:11:57.581519 0x200e47f80 incremental_pipeline.cc:620] Registering image #316 (num_reg_frames=230)
+I20261129 20:11:57.581561 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1831 / 4245 points
+I20261129 20:11:57.837195 0x200e47f80 incremental_pipeline.cc:620] Registering image #317 (num_reg_frames=231)
+I20261129 20:11:57.837243 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1709 / 4902 points
+I20261129 20:11:58.069541 0x200e47f80 incremental_pipeline.cc:620] Registering image #318 (num_reg_frames=232)
+I20261129 20:11:58.069634 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2123 / 5456 points
+I20261129 20:11:58.353207 0x200e47f80 incremental_pipeline.cc:620] Registering image #319 (num_reg_frames=233)
+I20261129 20:11:58.353273 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2355 / 5560 points
+I20261129 20:11:58.626810 0x200e47f80 incremental_pipeline.cc:620] Registering image #321 (num_reg_frames=234)
+I20261129 20:11:58.626847 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2583 / 5411 points
+I20261129 20:11:58.917943 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:12:06.138862 0x200e47f80 incremental_pipeline.cc:620] Registering image #320 (num_reg_frames=235)
+I20261129 20:12:06.139003 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2754 / 5403 points
+I20261129 20:12:06.489735 0x200e47f80 incremental_pipeline.cc:620] Registering image #322 (num_reg_frames=236)
+I20261129 20:12:06.489790 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2771 / 4877 points
+I20261129 20:12:06.894454 0x200e47f80 incremental_pipeline.cc:620] Registering image #214 (num_reg_frames=237)
+I20261129 20:12:06.894552 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1784 / 5552 points
+I20261129 20:12:07.246355 0x200e47f80 incremental_pipeline.cc:620] Registering image #215 (num_reg_frames=238)
+I20261129 20:12:07.246430 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2321 / 5146 points
+I20261129 20:12:07.596611 0x200e47f80 incremental_pipeline.cc:620] Registering image #213 (num_reg_frames=239)
+I20261129 20:12:07.596708 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2393 / 5614 points
+I20261129 20:12:07.938207 0x200e47f80 incremental_pipeline.cc:620] Registering image #212 (num_reg_frames=240)
+I20261129 20:12:07.938313 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2424 / 5629 points
+I20261129 20:12:08.325964 0x200e47f80 incremental_pipeline.cc:620] Registering image #211 (num_reg_frames=241)
+I20261129 20:12:08.326066 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2552 / 5644 points
+I20261129 20:12:08.746915 0x200e47f80 incremental_pipeline.cc:620] Registering image #210 (num_reg_frames=242)
+I20261129 20:12:08.747039 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2768 / 5718 points
+I20261129 20:12:09.212373 0x200e47f80 incremental_pipeline.cc:620] Registering image #209 (num_reg_frames=243)
+I20261129 20:12:09.212493 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2851 / 5795 points
+I20261129 20:12:09.673006 0x200e47f80 incremental_pipeline.cc:620] Registering image #208 (num_reg_frames=244)
+I20261129 20:12:09.673077 0x200e47f80 incremental_pipeline.cc:623] => Image sees 3014 / 5984 points
+I20261129 20:12:10.205888 0x200e47f80 incremental_pipeline.cc:620] Registering image #207 (num_reg_frames=245)
+I20261129 20:12:10.205961 0x200e47f80 incremental_pipeline.cc:623] => Image sees 3019 / 5966 points
+I20261129 20:12:10.656600 0x200e47f80 incremental_pipeline.cc:620] Registering image #205 (num_reg_frames=246)
+I20261129 20:12:10.656687 0x200e47f80 incremental_pipeline.cc:623] => Image sees 3177 / 6125 points
+I20261129 20:12:11.087638 0x200e47f80 incremental_pipeline.cc:620] Registering image #206 (num_reg_frames=247)
+I20261129 20:12:11.087778 0x200e47f80 incremental_pipeline.cc:623] => Image sees 3259 / 5854 points
+I20261129 20:12:11.526075 0x200e47f80 incremental_pipeline.cc:620] Registering image #204 (num_reg_frames=248)
+I20261129 20:12:11.526143 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2217 / 3753 points
+I20261129 20:12:11.877747 0x200e47f80 incremental_pipeline.cc:620] Registering image #203 (num_reg_frames=249)
+I20261129 20:12:11.877830 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1816 / 3154 points
+I20261129 20:12:12.172393 0x200e47f80 incremental_pipeline.cc:620] Registering image #202 (num_reg_frames=250)
+I20261129 20:12:12.172533 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1661 / 3082 points
+I20261129 20:12:12.438421 0x200e47f80 incremental_pipeline.cc:620] Registering image #201 (num_reg_frames=251)
+I20261129 20:12:12.438531 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1455 / 3163 points
+I20261129 20:12:12.707043 0x200e47f80 incremental_pipeline.cc:620] Registering image #199 (num_reg_frames=252)
+I20261129 20:12:12.707126 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1561 / 3153 points
+I20261129 20:12:12.927864 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:12:21.873295 0x200e47f80 incremental_pipeline.cc:620] Registering image #197 (num_reg_frames=253)
+I20261129 20:12:21.873922 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1495 / 2949 points
+I20261129 20:12:22.090796 0x200e47f80 incremental_pipeline.cc:620] Registering image #198 (num_reg_frames=254)
+I20261129 20:12:22.090913 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1417 / 2414 points
+I20261129 20:12:22.291872 0x200e47f80 incremental_pipeline.cc:620] Registering image #341 (num_reg_frames=255)
+I20261129 20:12:22.291915 0x200e47f80 incremental_pipeline.cc:623] => Image sees 150 / 4117 points
+I20261129 20:12:22.455935 0x200e47f80 incremental_pipeline.cc:620] Registering image #339 (num_reg_frames=256)
+I20261129 20:12:22.455991 0x200e47f80 incremental_pipeline.cc:623] => Image sees 163 / 4388 points
+I20261129 20:12:22.610236 0x200e47f80 incremental_pipeline.cc:620] Registering image #338 (num_reg_frames=257)
+I20261129 20:12:22.610354 0x200e47f80 incremental_pipeline.cc:623] => Image sees 174 / 4366 points
+I20261129 20:12:22.816834 0x200e47f80 incremental_pipeline.cc:620] Registering image #337 (num_reg_frames=258)
+I20261129 20:12:22.816934 0x200e47f80 incremental_pipeline.cc:623] => Image sees 370 / 4418 points
+I20261129 20:12:22.984158 0x200e47f80 incremental_pipeline.cc:620] Registering image #177 (num_reg_frames=259)
+I20261129 20:12:22.984244 0x200e47f80 incremental_pipeline.cc:623] => Image sees 843 / 4219 points
+I20261129 20:12:23.192383 0x200e47f80 incremental_pipeline.cc:620] Registering image #335 (num_reg_frames=260)
+I20261129 20:12:23.192471 0x200e47f80 incremental_pipeline.cc:623] => Image sees 904 / 4353 points
+I20261129 20:12:23.378297 0x200e47f80 incremental_pipeline.cc:620] Registering image #334 (num_reg_frames=261)
+I20261129 20:12:23.378349 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1284 / 4362 points
+I20261129 20:12:23.586002 0x200e47f80 incremental_pipeline.cc:620] Registering image #333 (num_reg_frames=262)
+I20261129 20:12:23.586060 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1542 / 4376 points
+I20261129 20:12:23.826998 0x200e47f80 incremental_pipeline.cc:620] Registering image #332 (num_reg_frames=263)
+I20261129 20:12:23.827081 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1745 / 4478 points
+I20261129 20:12:24.090408 0x200e47f80 incremental_pipeline.cc:620] Registering image #176 (num_reg_frames=264)
+I20261129 20:12:24.090447 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2163 / 4303 points
+I20261129 20:12:24.362785 0x200e47f80 incremental_pipeline.cc:620] Registering image #331 (num_reg_frames=265)
+I20261129 20:12:24.362854 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2077 / 4317 points
+I20261129 20:12:24.648231 0x200e47f80 incremental_pipeline.cc:620] Registering image #330 (num_reg_frames=266)
+I20261129 20:12:24.648286 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2167 / 4334 points
+I20261129 20:12:24.972429 0x200e47f80 incremental_pipeline.cc:620] Registering image #329 (num_reg_frames=267)
+I20261129 20:12:24.972530 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2244 / 4369 points
+I20261129 20:12:25.385993 0x200e47f80 incremental_pipeline.cc:620] Registering image #178 (num_reg_frames=268)
+I20261129 20:12:25.386052 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2456 / 4386 points
+I20261129 20:12:25.840204 0x200e47f80 incremental_pipeline.cc:620] Registering image #328 (num_reg_frames=269)
+I20261129 20:12:25.840300 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2644 / 4446 points
+I20261129 20:12:26.206552 0x200e47f80 incremental_pipeline.cc:620] Registering image #327 (num_reg_frames=270)
+I20261129 20:12:26.206603 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2481 / 4213 points
+I20261129 20:12:26.529757 0x200e47f80 incremental_pipeline.cc:620] Registering image #179 (num_reg_frames=271)
+I20261129 20:12:26.529820 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2301 / 4417 points
+I20261129 20:12:26.848610 0x200e47f80 incremental_pipeline.cc:620] Registering image #326 (num_reg_frames=272)
+I20261129 20:12:26.848669 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2606 / 4461 points
+I20261129 20:12:27.228173 0x200e47f80 incremental_pipeline.cc:620] Registering image #181 (num_reg_frames=273)
+I20261129 20:12:27.228273 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2578 / 4349 points
+I20261129 20:12:27.535324 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:12:34.444086 0x200e47f80 incremental_pipeline.cc:620] Registering image #180 (num_reg_frames=274)
+I20261129 20:12:34.444233 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2515 / 4387 points
+I20261129 20:12:34.833536 0x200e47f80 incremental_pipeline.cc:620] Registering image #325 (num_reg_frames=275)
+I20261129 20:12:34.833588 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2691 / 4373 points
+I20261129 20:12:35.249166 0x200e47f80 incremental_pipeline.cc:620] Registering image #183 (num_reg_frames=276)
+I20261129 20:12:35.249214 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2715 / 4321 points
+I20261129 20:12:35.554861 0x200e47f80 incremental_pipeline.cc:620] Registering image #182 (num_reg_frames=277)
+I20261129 20:12:35.554963 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2725 / 4442 points
+I20261129 20:12:35.898054 0x200e47f80 incremental_pipeline.cc:620] Registering image #324 (num_reg_frames=278)
+I20261129 20:12:35.898119 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2754 / 4394 points
+I20261129 20:12:36.197757 0x200e47f80 incremental_pipeline.cc:620] Registering image #184 (num_reg_frames=279)
+I20261129 20:12:36.197865 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2896 / 5689 points
+I20261129 20:12:36.561256 0x200e47f80 incremental_pipeline.cc:620] Registering image #185 (num_reg_frames=280)
+I20261129 20:12:36.561327 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2605 / 4355 points
+I20261129 20:12:36.912218 0x200e47f80 incremental_pipeline.cc:620] Registering image #323 (num_reg_frames=281)
+I20261129 20:12:36.912261 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2648 / 4279 points
+I20261129 20:12:37.289332 0x200e47f80 incremental_pipeline.cc:620] Registering image #186 (num_reg_frames=282)
+I20261129 20:12:37.289392 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2691 / 4084 points
+I20261129 20:12:37.580280 0x200e47f80 incremental_pipeline.cc:620] Registering image #217 (num_reg_frames=283)
+I20261129 20:12:37.580367 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2187 / 6469 points
+I20261129 20:12:37.927635 0x200e47f80 incremental_pipeline.cc:620] Registering image #310 (num_reg_frames=284)
+I20261129 20:12:37.927710 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2571 / 6828 points
+I20261129 20:12:38.224145 0x200e47f80 incremental_pipeline.cc:620] Registering image #311 (num_reg_frames=285)
+I20261129 20:12:38.224227 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2710 / 6782 points
+I20261129 20:12:38.604644 0x200e47f80 incremental_pipeline.cc:620] Registering image #216 (num_reg_frames=286)
+I20261129 20:12:38.604748 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2739 / 6149 points
+I20261129 20:12:39.017161 0x200e47f80 incremental_pipeline.cc:620] Registering image #309 (num_reg_frames=287)
+I20261129 20:12:39.017228 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2746 / 6460 points
+I20261129 20:12:39.383207 0x200e47f80 incremental_pipeline.cc:620] Registering image #218 (num_reg_frames=288)
+I20261129 20:12:39.383332 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2791 / 6391 points
+I20261129 20:12:39.835223 0x200e47f80 incremental_pipeline.cc:620] Registering image #308 (num_reg_frames=289)
+I20261129 20:12:39.835272 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2686 / 6403 points
+I20261129 20:12:40.259920 0x200e47f80 incremental_pipeline.cc:620] Registering image #219 (num_reg_frames=290)
+I20261129 20:12:40.259974 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2790 / 6238 points
+I20261129 20:12:40.723340 0x200e47f80 incremental_pipeline.cc:620] Registering image #307 (num_reg_frames=291)
+I20261129 20:12:40.723429 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2804 / 6263 points
+I20261129 20:12:41.172765 0x200e47f80 incremental_pipeline.cc:620] Registering image #220 (num_reg_frames=292)
+I20261129 20:12:41.172820 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2776 / 6186 points
+I20261129 20:12:41.661135 0x200e47f80 incremental_pipeline.cc:620] Registering image #306 (num_reg_frames=293)
+I20261129 20:12:41.661197 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2929 / 6165 points
+W20261129 20:12:41.874565 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.880105 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.886276 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.888739 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.891277 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.898124 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.904741 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:41.907264 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+I20261129 20:12:42.189290 0x200e47f80 incremental_pipeline.cc:620] Registering image #305 (num_reg_frames=294)
+I20261129 20:12:42.189381 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2736 / 5959 points
+I20261129 20:12:42.712119 0x200e47f80 incremental_pipeline.cc:620] Registering image #221 (num_reg_frames=295)
+I20261129 20:12:42.712224 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2930 / 5909 points
+W20261129 20:12:42.937567 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.939725 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.941864 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.943909 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.962352 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.964815 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+W20261129 20:12:42.967105 0x200e47f80 levenberg_marquardt_strategy.cc:123] Linear solver failure. Failed to compute a step: Eigen failure. Unable to perform dense Cholesky factorization.
+I20261129 20:12:43.280375 0x200e47f80 incremental_pipeline.cc:620] Registering image #222 (num_reg_frames=296)
+I20261129 20:12:43.280450 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2692 / 5808 points
+I20261129 20:12:43.874280 0x200e47f80 incremental_pipeline.cc:620] Registering image #304 (num_reg_frames=297)
+I20261129 20:12:43.874330 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2866 / 5664 points
+I20261129 20:12:44.441093 0x200e47f80 incremental_pipeline.cc:620] Registering image #223 (num_reg_frames=298)
+I20261129 20:12:44.441212 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2668 / 5292 points
+I20261129 20:12:45.007067 0x200e47f80 incremental_pipeline.cc:620] Registering image #225 (num_reg_frames=299)
+I20261129 20:12:45.007118 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2568 / 5151 points
+I20261129 20:12:45.509563 0x200e47f80 incremental_pipeline.cc:620] Registering image #224 (num_reg_frames=300)
+I20261129 20:12:45.509602 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2441 / 5459 points
+I20261129 20:12:46.021629 0x200e47f80 incremental_pipeline.cc:620] Registering image #303 (num_reg_frames=301)
+I20261129 20:12:46.021674 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2456 / 5248 points
+I20261129 20:12:46.518774 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:13:04.694166 0x200e47f80 incremental_pipeline.cc:620] Registering image #226 (num_reg_frames=302)
+I20261129 20:13:04.694279 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2401 / 4981 points
+I20261129 20:13:05.308047 0x200e47f80 incremental_pipeline.cc:620] Registering image #227 (num_reg_frames=303)
+I20261129 20:13:05.308106 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2376 / 4950 points
+I20261129 20:13:05.823233 0x200e47f80 incremental_pipeline.cc:620] Registering image #228 (num_reg_frames=304)
+I20261129 20:13:05.823332 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2431 / 5226 points
+I20261129 20:13:06.323166 0x200e47f80 incremental_pipeline.cc:620] Registering image #302 (num_reg_frames=305)
+I20261129 20:13:06.323242 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2448 / 5094 points
+I20261129 20:13:06.843188 0x200e47f80 incremental_pipeline.cc:620] Registering image #229 (num_reg_frames=306)
+I20261129 20:13:06.843281 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2430 / 4851 points
+I20261129 20:13:07.399085 0x200e47f80 incremental_pipeline.cc:620] Registering image #231 (num_reg_frames=307)
+I20261129 20:13:07.399194 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2403 / 4859 points
+I20261129 20:13:07.942338 0x200e47f80 incremental_pipeline.cc:620] Registering image #230 (num_reg_frames=308)
+I20261129 20:13:07.942424 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2358 / 5031 points
+I20261129 20:13:08.454274 0x200e47f80 incremental_pipeline.cc:620] Registering image #232 (num_reg_frames=309)
+I20261129 20:13:08.454337 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2271 / 4812 points
+I20261129 20:13:08.951455 0x200e47f80 incremental_pipeline.cc:620] Registering image #301 (num_reg_frames=310)
+I20261129 20:13:08.951578 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2430 / 4907 points
+I20261129 20:13:09.487753 0x200e47f80 incremental_pipeline.cc:620] Registering image #233 (num_reg_frames=311)
+I20261129 20:13:09.487818 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2340 / 4631 points
+I20261129 20:13:10.052882 0x200e47f80 incremental_pipeline.cc:620] Registering image #235 (num_reg_frames=312)
+I20261129 20:13:10.052941 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2266 / 4549 points
+I20261129 20:13:10.575528 0x200e47f80 incremental_pipeline.cc:620] Registering image #234 (num_reg_frames=313)
+I20261129 20:13:10.575577 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2275 / 4598 points
+I20261129 20:13:11.105003 0x200e47f80 incremental_pipeline.cc:620] Registering image #300 (num_reg_frames=314)
+I20261129 20:13:11.105069 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2388 / 4325 points
+I20261129 20:13:11.601166 0x200e47f80 incremental_pipeline.cc:620] Registering image #189 (num_reg_frames=315)
+I20261129 20:13:11.601219 0x200e47f80 incremental_pipeline.cc:623] => Image sees 115 / 3925 points
+I20261129 20:13:11.690723 0x200e47f80 incremental_pipeline.cc:620] Registering image #188 (num_reg_frames=316)
+I20261129 20:13:11.690790 0x200e47f80 incremental_pipeline.cc:623] => Image sees 114 / 3795 points
+I20261129 20:13:11.803349 0x200e47f80 incremental_pipeline.cc:620] Registering image #187 (num_reg_frames=317)
+I20261129 20:13:11.803415 0x200e47f80 incremental_pipeline.cc:623] => Image sees 681 / 3295 points
+I20261129 20:13:11.946884 0x200e47f80 incremental_pipeline.cc:620] Registering image #190 (num_reg_frames=318)
+I20261129 20:13:11.946953 0x200e47f80 incremental_pipeline.cc:623] => Image sees 965 / 3747 points
+I20261129 20:13:12.092525 0x200e47f80 incremental_pipeline.cc:620] Registering image #191 (num_reg_frames=319)
+I20261129 20:13:12.092577 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1359 / 4136 points
+I20261129 20:13:12.251720 0x200e47f80 incremental_pipeline.cc:620] Registering image #193 (num_reg_frames=320)
+I20261129 20:13:12.251760 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1779 / 4268 points
+I20261129 20:13:12.444952 0x200e47f80 incremental_pipeline.cc:620] Registering image #192 (num_reg_frames=321)
+I20261129 20:13:12.445036 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1999 / 4232 points
+I20261129 20:13:12.688677 0x200e47f80 incremental_pipeline.cc:620] Registering image #195 (num_reg_frames=322)
+I20261129 20:13:12.688758 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1930 / 4071 points
+I20261129 20:13:12.892552 0x200e47f80 incremental_pipeline.cc:620] Registering image #194 (num_reg_frames=323)
+I20261129 20:13:12.892650 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2147 / 4081 points
+I20261129 20:13:13.133775 0x200e47f80 incremental_pipeline.cc:620] Registering image #196 (num_reg_frames=324)
+I20261129 20:13:13.133812 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2234 / 4053 points
+I20261129 20:13:13.474567 0x200e47f80 incremental_pipeline.cc:620] Registering image #200 (num_reg_frames=325)
+I20261129 20:13:13.474645 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2254 / 3774 points
+I20261129 20:13:13.728324 0x200e47f80 incremental_pipeline.cc:620] Registering image #297 (num_reg_frames=326)
+I20261129 20:13:13.728371 0x200e47f80 incremental_pipeline.cc:623] => Image sees 116 / 4375 points
+I20261129 20:13:13.897745 0x200e47f80 incremental_pipeline.cc:620] Registering image #296 (num_reg_frames=327)
+I20261129 20:13:13.897872 0x200e47f80 incremental_pipeline.cc:623] => Image sees 120 / 4131 points
+I20261129 20:13:14.073130 0x200e47f80 incremental_pipeline.cc:620] Registering image #298 (num_reg_frames=328)
+I20261129 20:13:14.073175 0x200e47f80 incremental_pipeline.cc:623] => Image sees 122 / 4519 points
+I20261129 20:13:14.268250 0x200e47f80 incremental_pipeline.cc:620] Registering image #299 (num_reg_frames=329)
+I20261129 20:13:14.268296 0x200e47f80 incremental_pipeline.cc:623] => Image sees 130 / 4084 points
+I20261129 20:13:14.459738 0x200e47f80 incremental_pipeline.cc:620] Registering image #295 (num_reg_frames=330)
+I20261129 20:13:14.459844 0x200e47f80 incremental_pipeline.cc:623] => Image sees 572 / 4045 points
+I20261129 20:13:14.650895 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:13:32.801039 0x200e47f80 incremental_pipeline.cc:620] Registering image #294 (num_reg_frames=331)
+I20261129 20:13:32.801294 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1121 / 4104 points
+I20261129 20:13:33.142465 0x200e47f80 incremental_pipeline.cc:620] Registering image #293 (num_reg_frames=332)
+I20261129 20:13:33.142518 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1463 / 4288 points
+I20261129 20:13:33.493588 0x200e47f80 incremental_pipeline.cc:620] Registering image #292 (num_reg_frames=333)
+I20261129 20:13:33.493635 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1677 / 4385 points
+I20261129 20:13:33.865232 0x200e47f80 incremental_pipeline.cc:620] Registering image #290 (num_reg_frames=334)
+I20261129 20:13:33.865273 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1881 / 4463 points
+I20261129 20:13:34.231785 0x200e47f80 incremental_pipeline.cc:620] Registering image #289 (num_reg_frames=335)
+I20261129 20:13:34.231895 0x200e47f80 incremental_pipeline.cc:623] => Image sees 1771 / 4361 points
+I20261129 20:13:34.591946 0x200e47f80 incremental_pipeline.cc:620] Registering image #288 (num_reg_frames=336)
+I20261129 20:13:34.592006 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2072 / 4129 points
+I20261129 20:13:34.892774 0x200e47f80 incremental_pipeline.cc:620] Registering image #291 (num_reg_frames=337)
+I20261129 20:13:34.892991 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2375 / 4082 points
+I20261129 20:13:35.237352 0x200e47f80 incremental_pipeline.cc:620] Registering image #287 (num_reg_frames=338)
+I20261129 20:13:35.237465 0x200e47f80 incremental_pipeline.cc:623] => Image sees 2042 / 3469 points
+I20261129 20:13:35.583003 0x200e47f80 incremental_pipeline.cc:620] Registering image #342 (num_reg_frames=339)
+I20261129 20:13:35.583092 0x200e47f80 incremental_pipeline.cc:623] => Image sees 120 / 3304 points
+I20261129 20:13:35.795703 0x200e47f80 incremental_pipeline.cc:620] Registering image #340 (num_reg_frames=340)
+I20261129 20:13:35.795748 0x200e47f80 incremental_pipeline.cc:623] => Image sees 132 / 3603 points
+I20261129 20:13:36.029516 0x200e47f80 incremental_pipeline.cc:620] Registering image #336 (num_reg_frames=341)
+I20261129 20:13:36.029580 0x200e47f80 incremental_pipeline.cc:623] => Image sees 166 / 3187 points
+I20261129 20:13:36.251098 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:13:48.602860 0x200e47f80 incremental_pipeline.cc:88] Retriangulation and Global bundle adjustment
+I20261129 20:13:54.784477 0x200e47f80 incremental_pipeline.cc:826] Keeping successful reconstruction
+I20261129 20:13:54.797902 0x200e47f80 timer.cc:90] Elapsed time: 2.662 [minutes]
+DONE registered 176/176 drone frames | tourist drift 0.0000 | drone focal 1195.7521020757574 | elevation p10/50/90 [12. 17. 24.] | distance/tourist radius median 1.68

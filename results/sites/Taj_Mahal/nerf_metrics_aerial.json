@@ -1,0 +1,7 @@
+{
+ "psnr_aerial": 11.517570439703293,
+ "ssim_aerial": 0.5707204396074469,
+ "psnr_identity_colour_aerial": 11.50389386450337,
+ "n_test_aerial": 22,
+ "note": "model trained WITHOUT drone frames, scored on held-out drone frames"
+}

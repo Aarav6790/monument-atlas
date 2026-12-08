@@ -1,0 +1,19 @@
+{
+ "scene_id": 159326,
+ "label": "Victoria Memorial, Kolkata",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 296,
+ "n_test": 43,
+ "iters": 10000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "full dataset resolution (max side 1400)",
+ "psnr": 15.930044223439415,
+ "ssim": 0.6083898308665253,
+ "psnr_identity_colour": 14.282638930828494,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 64.87033539613088,
+ "eval_minutes": 25.36195371945699,
+ "arc_deg": 360.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

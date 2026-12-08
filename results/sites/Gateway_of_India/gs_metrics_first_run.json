@@ -1,0 +1,16 @@
+{
+ "scene_id": 18,
+ "label": "Gateway_of_India",
+ "n_train": 281,
+ "n_test": 41,
+ "iters": 15000,
+ "n_gaussians": 283675,
+ "n_floaters_pruned": 20030,
+ "psnr": 13.150301216960964,
+ "ssim": 0.6304598179895703,
+ "psnr_identity_colour": 10.671205275908175,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 20.074907644589743,
+ "scene_scale": 34.36500930786133,
+ "arc_deg": 180.0
+}

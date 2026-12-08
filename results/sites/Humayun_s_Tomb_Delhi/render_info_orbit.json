@@ -1,0 +1,26 @@
+{
+ "scene_id": 139979,
+ "label": "Humayun's_Tomb,_Delhi",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 190.0,
+ "full_360": false,
+ "az_range": [
+  165.0,
+  345.0
+ ],
+ "elev_range": [
+  -0.2533240130510015,
+  -0.2533240130510015
+ ],
+ "train_elev_p95": 4.349361029617287,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 5.748807875801107,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 313502,
+ "obj_radius": 2.129188102148558,
+ "focal": 973.1503297738494,
+ "n_gaussians": 650573,
+ "video": "orbit_orbit.mp4"
+}

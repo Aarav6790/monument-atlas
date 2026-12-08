@@ -1,0 +1,26 @@
+{
+ "scene_id": 203574,
+ "label": "Chennakesava_Temple,_Somanathapura",
+ "mode": "ascend",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 220.0,
+ "full_360": false,
+ "az_range": [
+  335.0,
+  545.0
+ ],
+ "elev_range": [
+  -0.441416652664166,
+  22.769844785674103
+ ],
+ "train_elev_p95": 4.7698447856741035,
+ "elev_extrapolated_deg": 18.0,
+ "orbit_radius": 4.034220035955242,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 519350,
+ "obj_radius": 1.4941555688723118,
+ "focal": 973.2918953959266,
+ "n_gaussians": 343764,
+ "video": "orbit_ascend.mp4"
+}

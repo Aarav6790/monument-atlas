@@ -1,0 +1,19 @@
+{
+ "scene_id": 18,
+ "label": "Gateway of India",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 281,
+ "n_test": 41,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 14.792224175850162,
+ "ssim": 0.5772818912093233,
+ "psnr_identity_colour": 12.468688993247723,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 33.38413258393606,
+ "eval_minutes": 6.861572213967642,
+ "arc_deg": 180.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

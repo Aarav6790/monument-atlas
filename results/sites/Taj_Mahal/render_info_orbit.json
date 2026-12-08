@@ -1,0 +1,26 @@
+{
+ "scene_id": 113197,
+ "label": "Taj_Mahal",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 360.0,
+ "full_360": true,
+ "az_range": [
+  0.0,
+  358.5
+ ],
+ "elev_range": [
+  -5.0,
+  -5.0
+ ],
+ "train_elev_p95": -0.36178065100700363,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 4.16967692736534,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 155916,
+ "obj_radius": 0.9247630355222595,
+ "focal": 1627.5431464885417,
+ "n_gaussians": 239462,
+ "video": "orbit_orbit.mp4"
+}

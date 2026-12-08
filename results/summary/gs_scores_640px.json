@@ -1,0 +1,162 @@
+{
+ "Amber_Fort": {
+  "n_test": 24,
+  "psnr": 15.016237660414651,
+  "ssim": 0.4232721421867609,
+  "psnr_identity_colour": 12.16981870485241,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Charminar": {
+  "n_test": 39,
+  "psnr": 13.175158909372536,
+  "ssim": 0.5155195685533377,
+  "psnr_identity_colour": 10.528151831980434,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Chennakesava_Temple_Belur": {
+  "n_test": 34,
+  "psnr": 16.204186806810835,
+  "ssim": 0.5543720816426417,
+  "psnr_identity_colour": 13.785389372898608,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Chennakesava_Temple_Somanathapura": {
+  "n_test": 44,
+  "psnr": 14.977386249696412,
+  "ssim": 0.48881672051819886,
+  "psnr_identity_colour": 13.723094550709005,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Durga_Temple_Aihole": {
+  "n_test": 19,
+  "psnr": 17.7316616711204,
+  "ssim": 0.6649309882992193,
+  "psnr_identity_colour": 15.39215473849689,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Gateway_of_India": {
+  "n_test": 41,
+  "psnr": 13.271864050326103,
+  "ssim": 0.6039766336723071,
+  "psnr_identity_colour": 10.725053202027876,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Harmandir_Sahib": {
+  "n_test": 43,
+  "psnr": 13.893410321283996,
+  "ssim": 0.5809846146162166,
+  "psnr_identity_colour": 10.566166062738239,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Hawa_Mahal": {
+  "n_test": 43,
+  "psnr": 17.09713682237709,
+  "ssim": 0.5884677147449449,
+  "psnr_identity_colour": 13.568054161007364,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Hoysaleswara_Temple": {
+  "n_test": 42,
+  "psnr": 13.978511606645244,
+  "ssim": 0.37593275947230204,
+  "psnr_identity_colour": 12.112212992300151,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Humayun_s_Tomb_Delhi": {
+  "n_test": 41,
+  "psnr": 15.008623523131424,
+  "ssim": 0.5942280356113504,
+  "psnr_identity_colour": 12.305771578656369,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Itmad-Ud-Daulah_s_Tomb": {
+  "n_test": 34,
+  "psnr": 15.143266175235413,
+  "ssim": 0.5614732876420021,
+  "psnr_identity_colour": 12.538522390267367,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Jama_Masjid_Delhi": {
+  "n_test": 40,
+  "psnr": 12.998380958645026,
+  "ssim": 0.5865209370851516,
+  "psnr_identity_colour": 11.00801059028397,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Konark_Sun_Temple": {
+  "n_test": 38,
+  "psnr": 14.395198084548996,
+  "ssim": 0.5087828210702068,
+  "psnr_identity_colour": 11.456689469813345,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Lotus_Mahal_Hampi": {
+  "n_test": 24,
+  "psnr": 15.52924322712918,
+  "ssim": 0.5968816578388214,
+  "psnr_identity_colour": 13.179928233848079,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Mysore_Palace": {
+  "n_test": 37,
+  "psnr": 13.663128119916063,
+  "ssim": 0.5602228349527797,
+  "psnr_identity_colour": 10.54501938098072,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Qutb_Minar": {
+  "n_test": 42,
+  "psnr": 14.37408676254405,
+  "ssim": 0.6443309918755576,
+  "psnr_identity_colour": 11.818979870727299,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Shore_Temple": {
+  "n_test": 42,
+  "psnr": 16.969414882936633,
+  "ssim": 0.6930238285234996,
+  "psnr_identity_colour": 13.564919815890086,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Taj_Mahal": {
+  "n_test": 42,
+  "psnr": 15.53654575281409,
+  "ssim": 0.6204979267148745,
+  "psnr_identity_colour": 13.302950760754495,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Victoria_Memorial_Kolkata": {
+  "n_test": 43,
+  "psnr": 16.337011831284208,
+  "ssim": 0.6585900021153827,
+  "psnr_identity_colour": 13.696569289943767,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ },
+ "Vittala_Temple": {
+  "n_test": 21,
+  "psnr": 15.844936722684652,
+  "ssim": 0.6262403740769341,
+  "psnr_identity_colour": 13.556750137060584,
+  "max_side": 640,
+  "eval_protocol": "appearance fitted on left half, scored on right half"
+ }
+}

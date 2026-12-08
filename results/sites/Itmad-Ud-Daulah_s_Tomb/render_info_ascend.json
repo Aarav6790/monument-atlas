@@ -1,0 +1,26 @@
+{
+ "scene_id": 113418,
+ "label": "Itmad-Ud-Daulah's_Tomb",
+ "mode": "ascend",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 150.0,
+ "full_360": false,
+ "az_range": [
+  195.0,
+  335.0
+ ],
+ "elev_range": [
+  1.7797170408750695,
+  24.023037380673234
+ ],
+ "train_elev_p95": 6.023037380673235,
+ "elev_extrapolated_deg": 18.0,
+ "orbit_radius": 3.38947023200608,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 402187,
+ "obj_radius": 1.2553593451874367,
+ "focal": 971.6182562781852,
+ "n_gaussians": 274222,
+ "video": "orbit_ascend.mp4"
+}

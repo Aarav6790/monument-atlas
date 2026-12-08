@@ -1,0 +1,175 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[a4paper,margin=0.7in,columnsep=0.25in]{geometry}
+\usepackage{graphicx,booktabs,amsmath,hyperref,xcolor,caption,titlesec,enumitem}
+\usepackage[T1]{fontenc}\usepackage{lmodern}\usepackage{flushend}
+\hypersetup{colorlinks,linkcolor=black,citecolor=black,urlcolor=blue!50!black}
+\captionsetup{font=small,labelfont=bf}
+\titleformat{\section}{\large\bfseries}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+\titlespacing*{\section}{0pt}{8pt}{3pt}\titlespacing*{\subsection}{0pt}{6pt}{2pt}
+\setlist{nosep,leftmargin=*}
+\graphicspath{{../results/figures/}}
+
+\title{\vspace{-1.2em}\textbf{3D Reconstruction of Indian Monuments from Tourist Photos:\\ Gaussian Splatting vs NeRF, Normalised by the Data Each Site Offers}\vspace{-0.6em}}
+\author{\textbf{Uday Sodhi \quad Aarav Singh Luthra}\\[2pt] \small Code, data and results: \url{https://github.com/Aarav6790/monument-atlas}\\ \small Live demo: \url{https://monument-atlas.netlify.app}}
+\date{\vspace{-1.6em}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We compare 3D Gaussian Splatting (3DGS) and Neural Radiance Fields (NeRF) on 20 Indian monuments reconstructed from Wikimedia tourist photos with MegaScenes camera poses. Both methods are scored on the same held-out photos (every 8th) with the same colour-corrected metric. On the 10 sites where both were trained on identical data, \textbf{3DGS has higher SSIM at all 10} (mean 0.591 vs 0.517, +15\% relative, Wilcoxon $p=0.002$), while \textbf{PSNR is a statistical tie} (15.48 vs 15.26 dB, $p=0.49$): NeRF's smoother renders match average colour but lose fine structure. We document how training data is sampled (balanced across viewing directions, filtered, masked) and normalise results by the data available per site: photo count does not predict quality ($\rho=-0.17$), the photographed arc weakly does ($\rho=+0.33$), and the 3DGS advantage is independent of how much data a site has. A drone-video experiment shows the cost of unsampled viewpoints: a tourist-only NeRF drops from 16.8 to 11.5 dB on aerial views.
+\end{abstract}
+
+\section{Introduction}
+Published NeRF/3DGS comparisons use curated captures: one camera, fixed exposure, an even ring of views. Tourist photos break all three assumptions: coverage is uneven (people photograph the famous facade), transient content (crowds, scaffolding) changes between photos, and every photo has its own exposure, white balance and season. We ask which representation reconstructs real heritage sites better from such data, and how much the answer depends on the data each site happens to have. MegaScenes~\cite{megascenes} provides COLMAP~\cite{colmap} reconstructions of Wikimedia Commons collections, so both methods start from identical poses.
+
+\textbf{Contributions.} (1) A coverage-aware sampling pipeline that selects up to 350 photos per site balanced across azimuth, filters and masks them, and fits render paths to the arc actually photographed. (2) A controlled 3DGS vs NeRF comparison on 20 monuments with one split and one metric. (3) An analysis of results against the data available per site, plus a drone experiment on viewpoints tourists never sample. (4) A public web atlas with all 20 models viewable live in the browser. All code, per-site results and the scripts that produce every number and figure in this report are in the repository.
+
+\section{Data and sampling}
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{fig1_data_sampling.pdf}
+\caption{\textbf{Data sampling.} (a) Photos surviving each step, summed over the 10 sites where both methods ran on identical data. (b--d) Azimuth coverage around each monument (36 bins of 10\textdegree, square-root scale): grey is every photo kept by the coverage analysis (usable poses after outlier cameras are removed, hence fewer than the registered counts in Table~\ref{tab:all}) per 10\textdegree{} bin, blue the balanced selection. Selection flattens the popular-facade peak but cannot fill bins nobody photographed (Gateway of India, Hawa Mahal).}
+\label{fig:data}\end{figure*}
+
+\subsection{Pipeline}
+\begin{enumerate}
+\item \textbf{Poses.} Each site's COLMAP model is streamed from the public MegaScenes bucket; we keep intrinsics, poses and the sparse points.
+\item \textbf{Coverage analysis.} From poses alone we estimate gravity (up), the monument centre and radius, and bin cameras by azimuth (36 bins of 10\textdegree) and elevation band (ground, raised, high, aerial). The \emph{photo arc} is the span of occupied azimuth bins; \emph{view balance} is the normalised entropy of the selected azimuth histogram.
+\item \textbf{Balanced selection.} Ranking photos by track length favours the most popular side, so we fill the azimuth bins round-robin, best-registered photo first, up to 350 photos. Every occupied bin keeps at least one photo: at all 20 sites the selection occupies exactly as many bins as the full collection.
+\item \textbf{Filtering and masking.} Near-greyscale archival scans, featureless frames and photos more than 18\% covered by people are dropped; Mask R-CNN~\cite{maskrcnn} person masks remove remaining crowds from the loss.
+\item \textbf{Split.} Every 8th kept photo is held out and never seen in training by either method.
+\end{enumerate}
+
+\subsection{What the data looks like}
+The 20 sites have 151 to 5,334 registered photos (21,128 in total). The 350-photo cap binds at every site with more photos than that, so training sets span only 147--350 photos; the median site trains on 47\% of what it has. On the 10 paired sites (Fig.~\ref{fig:data}a), 13,886 registered photos become 3,232 selected; filtering drops 191 (175 near-greyscale, 15 crowded, 1 featureless) and masks people in 1,782 more; 2,656 are used for training and 385 for testing. \textbf{Viewpoint, not volume, is the binding constraint}:
+\begin{itemize}
+\item \textbf{Elevation.} 10,122 of 10,174 photos with an elevation estimate (99.5\%) are at ground level, 46 raised, 6 high and none aerial; across all 20 sites only 14 photos are aerial.
+\item \textbf{Azimuth.} Only the Taj Mahal, Victoria Memorial and Qutb Minar are photographed from all sides; Hawa Mahal and Itmad-ud-Daulah reach 150\textdegree{} and Charminar 120\textdegree.
+\item \textbf{Content.} Volume can hide poor coverage: most of Hoysaleswara's 1,354 photos are close-ups of sculpture, and Vittala's are taken inside the temple complex.
+\end{itemize}
+
+\subsection{Sampling a missing viewpoint: drone video}
+To measure what unsampled viewpoints cost, we registered 176 frames of a Taj Mahal drone video into the tourist reconstruction with the tourist poses held fixed (median drift 0.0). The frames sit at 10--28\textdegree{} elevation (median 17\textdegree), above every tourist photo. Our tourist-only NeRF, tested on 22 held-out drone frames with the same metric, scores \textbf{11.5 dB / 0.571 SSIM}, against 16.8 dB / 0.611 on held-out tourist photos: a 5.3 dB drop from a modest change in elevation. A merged tourist+drone 3DGS model (Sec.~\ref{sec:demo}) is the only one that renders the complex from above.
+
+\section{Methods}
+Both methods get the same poses, masks, per-photo appearance model and split, so the comparison is between representations rather than preprocessing.
+
+\textbf{3DGS}~\cite{3dgs}. A custom trainer around the gsplat~\cite{gsplat} rasteriser, run on an 8\,GB RTX 5060 laptop GPU at 1,400\,px: anisotropic Gaussians with degree-3 SH colour initialised from the MegaScenes points; gsplat's default densification with a 1.2M cap; 15,000 steps; a per-photo affine colour transform $A_i$ applied to the render before the loss:
+\begin{equation}\mathcal{L}_{GS}=0.8\,\lVert M\odot(A_i(\hat I)-I)\rVert_1+0.2\,\bigl(1-\mathrm{SSIM}(A_i(\hat I),I)\bigr),\end{equation}
+with $M$ the person mask. Scene extent is the 90th percentile of camera distances; the reference implementation's maximum let one stray camera inflate it (34.4 vs a typical radius of 5.0 at Gateway of India), which set the position learning rate ${\sim}4\times$ too high and produced ``broken-glass'' needles. Three sites were refit with the fix: PSNR rose by 1.80 (Gateway), 1.49 (Vittala) and 0.55\,dB (Belur), SSIM by 0.014--0.039. We report the refit models.
+
+\textbf{NeRF (ours)}~\cite{nerf}. Written in PyTorch for an Apple M4 (16\,GB, MPS), trained at 640\,px: a multi-resolution tri-plane (128--1024, as in K-Planes~\cite{kplanes}) plus a coarse $96^3$ voxel grid (${\sim}10\times$ faster than a hash grid on this GPU); mip-NeRF~360 contraction~\cite{mipnerf360}; a 16-D NeRF-W appearance code per photo~\cite{nerfw}; per ray 128 no-grad coarse samples guiding 48 importance plus 48 stratified samples; 4,096 rays per step, 6,000 steps (10,000 for Victoria Memorial):
+\begin{multline}\mathcal{L}_{NeRF}=\frac{\sum_r m_r\sqrt{(\hat C_r-C_r)^2+10^{-3}}}{\sum_r m_r}\\+10^{-3}\,\frac1R\sum_r\sum_i w_{r,i}\lvert s_{r,i}-\mu_r\rvert.\end{multline}
+The Charbonnier term behaves like L1 for large errors, so transients the masks miss pull less; the distortion term concentrates each ray's weight on one surface.
+
+\textbf{NeRF on the other 10 sites.} For the 10 sites whose 3DGS models were trained first, NeRF was trained on the 3DGS machine at 640\,px and scored with the same protocol; only its PSNR was recorded. We therefore use these sites for PSNR only and keep all SSIM claims to the 10 paired sites.
+
+\textbf{Evaluation.} No model can predict the exposure of an unseen photo, so raw PSNR mostly measures colour cast (it is 1.7--2.3\,dB lower here). Following NeRF-W, for each held-out photo we fit an affine colour transform on the \emph{left} half and score PSNR and SSIM ($11{\times}11$ Gaussian window, $\sigma=1.5$) on the \emph{right} half only, with identical code for both methods. NeRF renders at 640\,px are bicubic-upsampled to the 3DGS resolution; re-rendering Victoria Memorial at full resolution changed PSNR by 0.01\,dB and SSIM by 0.014. Re-scoring 17 3DGS models at 640\,px changed PSNR by +0.20\,dB and SSIM by $-$0.026 on average.
+
+\section{Results: Gaussian Splatting vs NeRF}
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{fig2_paired_comparison.pdf}
+\caption{\textbf{Paired comparison}, 10 sites trained on identical photos and splits, scored on held-out photos. 3DGS (blue) wins SSIM everywhere (numbers: 3DGS $-$ NeRF SSIM); PSNR is split.}\label{fig:paired}\end{figure*}
+
+\textbf{3DGS wins on structure; PSNR is a tie} (Fig.~\ref{fig:paired}, Table~\ref{tab:all}). At the 10 paired sites 3DGS has the higher SSIM at every site, by 0.074 on average (0.041 at Hoysaleswara to 0.120 at Somanathapura; Wilcoxon signed-rank $p=0.002$). PSNR differs by only 0.22\,dB in 3DGS's favour, with NeRF ahead at 4 sites ($p=0.49$). On the other 10 sites, NeRF beats the 640\,px 3DGS score at all 10 (+1.16\,dB on average, $p=0.002$), by more than 3\,dB at Jama Masjid and Harmandir Sahib, but by under 0.03\,dB at Amber Fort and Lotus Mahal (Fig.~\ref{fig:psnrdiff}). Over all 20 sites NeRF has the higher PSNR at 14.
+
+\textbf{Why the metrics disagree.} PSNR averages squared colour error; SSIM compares local structure. A NeRF is a smooth field: it gets the average colour of a facade right but softens carvings, railings and window grids, which SSIM penalises and PSNR barely sees. 3DGS keeps sharp detail but also sharp mistakes (floaters, wrong-coloured Gaussians on poorly seen surfaces) that cost PSNR. Fig.~\ref{fig:qual} shows both on the same orbit camera: 3DGS resolves Belur's carved friezes that NeRF blurs, while its sky and foreground fill with floaters. Both methods rank the sites almost identically (Spearman $\rho=0.92$ on SSIM, $0.83$ on PSNR), so \emph{the site matters more than the method}.
+
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{fig3_psnr_difference.pdf}
+\caption{\textbf{NeRF minus 3DGS PSNR}, all 20 sites. Blue: paired sites at full resolution. Orange: the other 10, both at 640\,px.}\label{fig:psnrdiff}\end{figure}
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\caption{Held-out scores. Top: paired sites (full res.). Bottom: other sites (3DGS at 640\,px; NeRF SSIM not recorded). Photos = registered in MegaScenes; arc in degrees.}\label{tab:all}
+\begin{tabular}{@{}lrrcccc@{}}\toprule
+& & & \multicolumn{2}{c}{3DGS} & \multicolumn{2}{c}{NeRF}\\\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Site & Photos & Arc & PSNR & SSIM & PSNR & SSIM\\\midrule
+Victoria Memorial & 945 & 360 & 16.23 & .683 & 15.93 & .608\\
+Gateway of India & 446 & 180 & 14.95 & .669 & 14.79 & .577\\
+Vittala Temple & 303 & 220 & 17.14 & .663 & 17.41 & .590\\
+Taj Mahal & 5334 & 360 & 15.36 & .660 & 16.81 & .611\\
+Humayun's Tomb & 2447 & 190 & 14.88 & .621 & 15.16 & .577\\
+Itmad-ud-Daulah & 654 & 150 & 14.93 & .595 & 15.55 & .547\\
+Hawa Mahal & 550 & 150 & 16.84 & .592 & 16.25 & .506\\
+Chennakesava, Belur & 947 & 220 & 16.24 & .544 & 15.26 & .429\\
+Chenn., Somanath. & 906 & 220 & 14.60 & .492 & 12.80 & .372\\
+Hoysaleswara & 1354 & 250 & 13.60 & .391 & 12.62 & .350\\\midrule
+Shore Temple & 583 & 220 & 16.97 & .693 & 18.22 & --\\
+Durga, Aihole & 151 & 210 & 17.73 & .665 & 18.20 & --\\
+Qutb Minar & 2618 & 360 & 14.37 & .644 & 14.89 & --\\
+Lotus Mahal & 215 & 180 & 15.53 & .597 & 15.56 & --\\
+Jama Masjid & 744 & 190 & 13.00 & .587 & 16.48 & --\\
+Harmandir Sahib & 754 & 220 & 13.89 & .581 & 17.01 & --\\
+Mysore Palace & 451 & 210 & 13.66 & .560 & 15.48 & --\\
+Charminar & 806 & 120 & 13.18 & .516 & 13.75 & --\\
+Konark Sun Temple & 682 & 170 & 14.40 & .509 & 14.75 & --\\
+Amber Fort & 238 & 170 & 15.02 & .423 & 15.04 & --\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{Cost.} 3DGS trained in 24.5\,min on average (CUDA laptop GPU) against 34.6\,min for our NeRF (M4); the hardware differs, so this is indicative only. The rendering gap is not: 3DGS models (161\,MB mean, 0.6--9.6\,MB after web pruning) render in real time in a browser, while our NeRF evaluates its networks at 224 points along every pixel's ray and renders offline only.
+
+\textbf{Failure cases.} Hoysaleswara is last for both methods (SSIM 0.391/0.350): its photos are sculpture close-ups that never show the building. The carved Chennakesava temples have the largest gaps (27\% and 32\% relative), the Mughal tombs with broad marble surfaces the smallest (8--9\%): fine carved detail is where NeRF's smoothing costs most.
+
+\begin{figure*}[t]\centering\includegraphics[width=0.92\textwidth]{fig5_qualitative.pdf}
+\caption{\textbf{Same orbit camera, both methods} (frame 60 of the coverage-fitted path). 3DGS keeps Belur's carvings and the Taj's inlay but leaves floaters in the sky; NeRF is smoother (its videos are cropped to the monument with a density threshold, hence the black background).}\label{fig:qual}\end{figure*}
+
+\section{Results normalised by data available per site}
+\begin{figure*}[t]\centering\includegraphics[width=\textwidth]{fig4_normalised_by_data.pdf}
+\caption{\textbf{Scores against data available.} (a) SSIM does not rise with photo count; (b) it rises weakly with photo arc; (c) the 3DGS advantage over NeRF does not depend on how many photos a site has. $\rho$: Spearman rank correlation.}\label{fig:norm}\end{figure*}
+
+We normalise in three ways: pairing methods on the same site, relating scores to each measure of data, and comparing sites in data tiers.
+
+\textbf{Paired by site.} Comparing both methods on the same photos removes everything that makes one site harder than another. On that basis 3DGS SSIM is 15\% higher than NeRF's on average (8--32\%), and the gap does not change with data (Fig.~\ref{fig:norm}c): its rank correlation with photos registered is $-0.41$, with photo arc $-0.11$, with view balance $-0.10$, none significant ($p>0.24$).
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Spearman $\rho$ of each score with each data measure (20 sites; NeRF SSIM 10 sites). No $p<0.05$.}\label{tab:rho}
+\begin{tabular}{@{}lcccc@{}}\toprule
+Data measure & \multicolumn{2}{c}{3DGS} & NeRF & NeRF\\
+& SSIM & PSNR & SSIM & PSNR\\\midrule
+Photos registered & $-0.17$ & $-0.34$ & $-0.02$ & $-0.33$\\
+Photos selected & $+0.09$ & $-0.27$ & $-0.01$ & $-0.12$\\
+Photo arc & $+0.33$ & $+0.15$ & $+0.28$ & $+0.19$\\
+View balance & $+0.28$ & $+0.17$ & $+0.43$ & $+0.16$\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{Scores against data} (Fig.~\ref{fig:norm}a,b; Table~\ref{tab:rho}).
+\begin{itemize}
+\item \textbf{Photo count does not predict quality.} Selection caps training at 147--350 photos, so a site with 5,334 photos trains on about as many as one with 446, and the extra photos add no new directions. If anything famous sites score slightly \emph{lower} PSNR ($\rho\approx-0.33$ for both methods), plausibly because they have the most varied photos (crowds, seasons, night shots) that colour correction cannot fully absorb; we did not test this directly.
+\item \textbf{Spread of viewpoints is the best predictor} for both methods: photo arc and view balance have the largest positive correlations with SSIM.
+\end{itemize}
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Mean scores by data tier (all 20 sites; NeRF SSIM over the paired sites in each tier, count in brackets).}\label{tab:tiers}
+\begin{tabular}{@{}lccccc@{}}\toprule
+Tier & Sites & \multicolumn{2}{c}{3DGS} & \multicolumn{2}{c}{NeRF}\\
+& & SSIM & PSNR & SSIM & PSNR\\\midrule
+Arc 360\textdegree & 3 & .667 & 15.26 & .610 & 15.88\\
+Arc 190--250\textdegree & 10 & .594 & 15.09 & .464 & 15.86\\
+Arc 120--180\textdegree & 7 & .576 & 14.87 & .544 & 15.10\\\midrule
+151--550 photos & 7 & .612 & 15.71 & .558 (3) & 16.11\\
+583--806 photos & 6 & .607 & 14.28 & .547 (1) & 15.96\\
+906--5,334 photos & 7 & .578 & 15.02 & .491 (6) & 14.78\\\bottomrule
+\end{tabular}\end{table}
+
+\textbf{Data tiers} (Table~\ref{tab:tiers}). Sites photographed from all sides lead on every 3DGS and NeRF measure; 3DGS SSIM falls by 0.09 from the 360\textdegree{} tier to the $\le$180\textdegree{} tier. Grouping by photo count instead gives the opposite order for SSIM: the sites with the most photos score lowest, for 3DGS (.578) and NeRF (.491) alike. (The middle arc tier's low NeRF SSIM is driven by the three carved Karnataka temples.)
+
+\textbf{Caveats.} Twenty sites is a small sample, so these are trends, not effects with confidence intervals; photo arc and count both correlate with how famous a site is, which also brings crowds and appearance variety. NeRF SSIM exists only for the paired 10.
+
+\section{Demo, limitations and conclusion}\label{sec:demo}
+\textbf{The Monument Atlas} (\url{https://monument-atlas.netlify.app}) shows all 20 reconstructions on a map of India. Hovering a pin plays its flythrough; ten monuments offer NeRF and 3DGS videos of the same coverage-fitted path; every monument opens in a WebGL Gaussian-splat viewer written for the site, with a dial showing how many photos were taken from each direction and a badge warning when the viewer looks at a side nobody photographed. The Taj Mahal uses the merged tourist+drone 3DGS model (725k Gaussians, 262k after web pruning), which shows the garden complex from above.
+
+\textbf{Limitations.} Neither method invents a facade nobody photographed; we fit render paths to the photographed arc instead of hiding this. NeRF ran on two machines, and the second recorded only PSNR. Training times come from different hardware. Each site is scored on a single split of 19--44 held-out photos; we did not measure variation across seeds. All numbers come from runs already completed; no runs were added for this report.
+
+\textbf{Conclusion.} On tourist photos of Indian monuments, 3D Gaussian Splatting reconstructs structure better than NeRF at every site we could compare, by 15\% in SSIM, while NeRF stays level on PSNR. The data a site offers matters, but not as a photo count: the spread of viewpoints limits both methods, and the aerial views tourists never take are where they fail hardest. The practical case for 3DGS matches the metric one: it trains in under half an hour and renders in a browser, which is what made a public atlas of 20 monuments possible.
+
+\small
+\begin{thebibliography}{9}\setlength{\itemsep}{0pt}
+\bibitem{megascenes} J.~Tung et al. MegaScenes: Scene-level view synthesis at scale. ECCV 2024.
+\bibitem{nerf} B.~Mildenhall et al. NeRF: Representing scenes as neural radiance fields for view synthesis. ECCV 2020.
+\bibitem{3dgs} B.~Kerbl et al. 3D Gaussian Splatting for real-time radiance field rendering. ACM TOG 2023.
+\bibitem{nerfw} R.~Martin-Brualla et al. NeRF in the Wild. CVPR 2021.
+\bibitem{mipnerf360} J.~T.~Barron et al. Mip-NeRF 360: Unbounded anti-aliased neural radiance fields. CVPR 2022.
+\bibitem{kplanes} S.~Fridovich-Keil et al. K-Planes: Explicit radiance fields in space, time, and appearance. CVPR 2023.
+\bibitem{gsplat} V.~Ye et al. gsplat: An open-source library for Gaussian splatting. arXiv:2409.06765, 2024.
+\bibitem{maskrcnn} K.~He et al. Mask R-CNN. ICCV 2017.
+\bibitem{colmap} J.~L.~Sch\"onberger and J.-M.~Frahm. Structure-from-Motion revisited. CVPR 2016.
+\end{thebibliography}
+\end{document}

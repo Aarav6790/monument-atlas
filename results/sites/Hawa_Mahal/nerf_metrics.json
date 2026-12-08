@@ -1,0 +1,19 @@
+{
+ "scene_id": 178109,
+ "label": "Hawa Mahal",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 300,
+ "n_test": 43,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 16.250271560728095,
+ "ssim": 0.506469587947047,
+ "psnr_identity_colour": 14.433163828061327,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 30.405883232752483,
+ "eval_minutes": 5.8377272367477415,
+ "arc_deg": 150.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

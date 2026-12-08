@@ -1,0 +1,16 @@
+# analysis + report figures
+numpy
+scipy
+matplotlib
+pillow
+# data prep, NeRF, drone, website build
+torch
+torchvision
+imageio
+imageio-ffmpeg
+opencv-python
+pycolmap
+plyfile
+open3d
+# 3DGS (CUDA only; see env/gsenv.sh)
+# gsplat

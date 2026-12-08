@@ -1,0 +1,16 @@
+{
+ "scene_id": 113197,
+ "label": "Taj_Mahal",
+ "n_train": 292,
+ "n_test": 42,
+ "iters": 15000,
+ "n_gaussians": 395378,
+ "n_floaters_pruned": 61338,
+ "psnr": 15.359020551982992,
+ "ssim": 0.6599074871767134,
+ "psnr_identity_colour": 13.204855536811108,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 23.14349360068639,
+ "scene_scale": 8.148913383483887,
+ "arc_deg": 360.0
+}

@@ -1,0 +1,26 @@
+{
+ "scene_id": 207507,
+ "label": "Chennakesava_Temple,_Belur",
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 220.0,
+ "full_360": false,
+ "az_range": [
+  285.0,
+  495.0
+ ],
+ "elev_range": [
+  -3.7738357040687878,
+  -3.7738357040687878
+ ],
+ "train_elev_p95": 1.9351159777249816,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 2.2987970267706257,
+ "crop_radius_frac": 2.0,
+ "gaussians_cropped": 343677,
+ "obj_radius": 0.8292077145717033,
+ "focal": 1001.7925055296627,
+ "n_gaussians": 209560,
+ "video": "orbit_orbit.mp4"
+}

@@ -1,0 +1,16 @@
+{
+ "scene_id": 207507,
+ "label": "Chennakesava_Temple,_Belur",
+ "n_train": 233,
+ "n_test": 34,
+ "iters": 15000,
+ "n_gaussians": 553237,
+ "n_floaters_pruned": 50867,
+ "psnr": 15.692100335101529,
+ "ssim": 0.530267183394993,
+ "psnr_identity_colour": 13.411540296267344,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 21.655798526604972,
+ "scene_scale": 10.19841194152832,
+ "arc_deg": 220.0
+}

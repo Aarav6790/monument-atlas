@@ -1,0 +1,16 @@
+{
+ "scene_id": 207483,
+ "label": "Hoysaleswara_Temple",
+ "n_train": 290,
+ "n_test": 42,
+ "iters": 15000,
+ "n_gaussians": 577338,
+ "n_floaters_pruned": 63808,
+ "psnr": 13.604709916420212,
+ "ssim": 0.3909505217203072,
+ "psnr_identity_colour": 11.861274278692264,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "minutes": 41.65866346359253,
+ "scene_scale": 8.404481887817383,
+ "arc_deg": 250.0
+}

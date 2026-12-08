@@ -1,0 +1,26 @@
+{
+ "mode": "orbit",
+ "frames": 240,
+ "fps": 30,
+ "arc_deg": 220.0,
+ "az_range": [
+  335.0,
+  545.0
+ ],
+ "elev_range": [
+  -0.4414166526641657,
+  -0.4414166526641657
+ ],
+ "train_elev_p95": 4.791678138369406,
+ "elev_extrapolated_deg": 0.0,
+ "orbit_radius": 4.0008505704017905,
+ "obj_radius": 1.4817965075562185,
+ "render_resolution": [
+  640,
+  360
+ ],
+ "output_resolution": [
+  1600,
+  900
+ ]
+}

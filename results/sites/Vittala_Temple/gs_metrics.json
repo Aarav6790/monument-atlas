@@ -1,0 +1,12 @@
+{
+ "scene_id": 208749,
+ "label": "Vittala_Temple",
+ "n_train": 142,
+ "n_test": 21,
+ "iters": 15000,
+ "psnr": 17.13592305114425,
+ "ssim": 0.6627169052759806,
+ "eval_protocol": "appearance fitted on left half, scored on right half",
+ "arc_deg": 220.0,
+ "note": "refit with the 90th-percentile scene scale (train_gs.py as in this repo); PSNR/SSIM from results/summary/gs_scores_native.json; other fields of the refit run were not kept"
+}

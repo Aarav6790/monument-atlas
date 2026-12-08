@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Monument Atlas of India</title>
+<link rel="icon" href="thumb.png">
+<meta property="og:title" content="Monument Atlas of India">
+<meta property="og:description" content="20 Indian monuments reconstructed in 3D from tourist photos: NeRF flythroughs and live Gaussian-splat models.">
+<meta property="og:image" content="thumb.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: the India map on the left, a sticky monument card on the right (stacks on phones); a full-screen 3D viewer opens over both. */
+:root {
+  --ground: #0f0d0b;
+  --surface: #1a1713;
+  --raised: #221e19;
+  --line: #322b24;
+  --fg: #efe7da;
+  --muted: #a1968a;
+  --sandstone: #d69c57;
+  --glow: #f2c17d;
+  --land: #1c1915;
+  --coast: #5a4c3d;
+  --warn: #e0796b;
+  --display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
+  --body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: dark;
+}
+html, body { background: var(--ground); color: var(--fg); }
+body { font-family: var(--body); font-size: 15px; line-height: 1.5; }
+[hidden] { display: none !important; }
+.wrap {
+  max-width: 1240px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 28px 48px;
+  display: grid; gap: 22px;
+}
+header { display: grid; gap: 8px; }
+.eyebrow { font: 500 0.75rem var(--body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sandstone); }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5.5vw, 3.6rem); line-height: 1.02; margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 70ch; }
+
+.atlas { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+.mapbox { position: relative; min-width: 0; }
+svg.map { width: 100%; height: auto; display: block; }
+.land { fill: var(--land); stroke: var(--coast); stroke-width: 1.4; stroke-linejoin: round; }
+.pin { cursor: pointer; outline: none; }
+.pin .lead { stroke: var(--coast); stroke-width: 1.2; }
+.pin .dot { fill: var(--sandstone); stroke: var(--ground); stroke-width: 2.5; transition: r 0.15s; }
+.pin .lbl { font: 500 19px var(--body); fill: var(--fg); paint-order: stroke; stroke: var(--ground); stroke-width: 5px; stroke-linejoin: round; }
+.pin .sub { font: 400 14px var(--body); fill: var(--muted); paint-order: stroke; stroke: var(--ground); stroke-width: 5px; }
+.pin:hover .dot, .pin:focus-visible .dot, .pin.on .dot { fill: var(--glow); r: 9; }
+.pin:hover .lbl, .pin:focus-visible .lbl, .pin.on .lbl { fill: var(--glow); }
+.pin.on .lead { stroke: var(--sandstone); }
+.pin:focus-visible .lbl { text-decoration: underline; }
+.legend { position: absolute; left: 0; bottom: 0; font: 0.78rem var(--body); color: var(--muted); }
+
+.card { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: grid; min-width: 0; }
+.vid { position: relative; aspect-ratio: 16 / 9; width: 100%; max-width: 100%; background: #000; cursor: ew-resize; touch-action: pan-y; user-select: none; }
+.vid video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vid .chip { position: absolute; left: 10px; bottom: 10px; font: 500 0.74rem var(--body); background: rgba(15, 13, 11, 0.78); border: 1px solid var(--line); border-radius: 999px; padding: 4px 10px; color: var(--fg); pointer-events: none; }
+.tabs { position: absolute; right: 10px; top: 10px; display: flex; gap: 4px; background: rgba(15, 13, 11, 0.78); border: 1px solid var(--line); border-radius: 999px; padding: 3px; }
+.tab { font: 500 0.76rem var(--body); color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 4px 10px; cursor: pointer; }
+.tab[aria-pressed="true"] { background: var(--sandstone); color: #1a1208; }
+.body { padding: 18px 20px 20px; display: grid; gap: 14px; }
+.title h2 { font-family: var(--display); font-weight: 400; font-size: 2rem; line-height: 1.05; margin: 0; }
+.title p { margin: 2px 0 0; color: var(--muted); }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; }
+.dial { width: 92px; height: 92px; }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 18px; }
+.k { font: 500 0.68rem var(--body); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.v { font: 500 1rem var(--mono); font-variant-numeric: tabular-nums; }
+.note { margin: 0; font-size: 0.86rem; color: var(--warn); }
+.cta { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.btn { font: 600 0.95rem var(--body); color: #1a1208; background: var(--sandstone); border: 0; border-radius: 8px; padding: 10px 16px; cursor: pointer; }
+.btn:hover { background: var(--glow); }
+.btn:focus-visible, .tab:focus-visible, .lchip:focus-visible, .close:focus-visible { outline: 2px solid var(--glow); outline-offset: 2px; }
+.hint { font-size: 0.8rem; color: var(--muted); }
+
+.list { display: grid; gap: 10px; }
+.list h3 { margin: 0; font: 500 0.75rem var(--body); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.lchips { display: flex; flex-wrap: wrap; gap: 8px; }
+.lchip { font: 500 0.86rem var(--body); color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.lchip[aria-pressed="true"] { border-color: var(--sandstone); color: var(--sandstone); }
+footer { color: var(--muted); font-size: 0.82rem; max-width: 90ch; display: grid; gap: 6px; }
+footer p { margin: 0; }
+
+/* 3D viewer */
+.modal { position: fixed; inset: 0; z-index: 50; background: rgba(8, 7, 6, 0.96); display: grid; grid-template-rows: auto 1fr auto;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) max(12px, env(safe-area-inset-right, 0px)) calc(env(safe-area-inset-bottom, 0px) + 10px) max(12px, env(safe-area-inset-left, 0px)); gap: 10px; }
+.mbar { display: flex; align-items: center; gap: 14px; justify-content: space-between; }
+.mbar h2 { font-family: var(--display); font-weight: 400; font-size: 1.7rem; margin: 0; }
+.mbar .sub { color: var(--muted); font-size: 0.85rem; }
+.close { font: 600 0.9rem var(--body); color: var(--fg); background: var(--raised); border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+.stage { position: relative; min-height: 0; border-radius: 8px; overflow: hidden; background: #0a0908; cursor: grab; touch-action: none; user-select: none; }
+.stage.dragging { cursor: grabbing; }
+.stage canvas { width: 100%; height: 100%; display: block; }
+.badge { position: absolute; top: 12px; left: 12px; font: 500 0.78rem var(--body); padding: 5px 10px; border-radius: 999px; background: rgba(15, 13, 11, 0.8); border: 1px solid var(--line); pointer-events: none; }
+.badge.warn { border-color: var(--warn); color: var(--warn); }
+.mdial { position: absolute; right: 12px; top: 12px; width: 118px; height: 118px; background: rgba(15, 13, 11, 0.7); border-radius: 50%; pointer-events: none; }
+.mdial text { font: 9px var(--mono); fill: var(--muted); }
+.loading { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; }
+.progress { width: min(320px, 70%); display: grid; gap: 8px; justify-items: center; color: var(--muted); font: 0.85rem var(--mono); }
+.bar { width: 100%; height: 4px; background: var(--surface); border-radius: 2px; overflow: hidden; }
+.bar > div { height: 100%; width: 0; background: var(--sandstone); }
+.mfoot { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; justify-content: space-between; color: var(--muted); font-size: 0.82rem; }
+.err { color: var(--warn); text-align: center; padding: 0 16px; }
+
+@media (max-width: 900px) {
+  .atlas { grid-template-columns: 1fr; }
+  .card { position: static; }
+}
+@media (max-width: 520px) {
+  .pin .sub { display: none; }
+  .mdial { width: 92px; height: 92px; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Photos to 3D · MegaScenes · NeRF and Gaussian Splatting</div>
+    <h1>Monument Atlas of India</h1>
+    <p class="lede">Twenty monuments rebuilt in 3D from ordinary tourist photographs on Wikimedia Commons. Hover a pin to watch its flythrough, drag the video to turn it, and open the live 3D model to orbit it yourself.</p>
+  </header>
+
+  <div class="atlas">
+    <div class="mapbox">
+      <svg class="map" id="map" role="group" aria-label="Map of India with 20 monuments"></svg>
+    </div>
+
+    <section class="card" id="card" aria-live="polite">
+      <div class="vid" id="vid" aria-label="Flythrough video. Drag sideways to turn the monument.">
+        <video id="video" muted loop playsinline preload="auto"></video>
+        <div class="tabs" id="tabs" role="group" aria-label="Video source">
+          <button class="tab" type="button" data-src="nerf" aria-pressed="true">NeRF</button>
+          <button class="tab" type="button" data-src="gs" aria-pressed="false">Splats</button>
+        </div>
+        <div class="chip" id="vchip">drag to turn</div>
+      </div>
+      <div class="body">
+        <div class="title"><h2 id="name">–</h2><p id="place">–</p></div>
+        <div class="facts">
+          <svg class="dial" id="dial" viewBox="0 0 100 100" aria-label="Photo coverage around the monument"></svg>
+          <div class="stats">
+            <div><div class="k">Photo coverage</div><div class="v" id="arc">–</div></div>
+            <div><div class="k">Photos used</div><div class="v" id="photos">–</div></div>
+            <div><div class="k">3DGS PSNR · SSIM</div><div class="v" id="gs">–</div></div>
+            <div><div class="k">NeRF PSNR · SSIM</div><div class="v" id="nerf">–</div></div>
+          </div>
+        </div>
+        <p class="note" id="note" hidden></p>
+        <div class="cta">
+          <button class="btn" id="open3d" type="button">Explore in 3D</button>
+          <span class="hint" id="nsplat">–</span>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="list">
+    <h3>All monuments</h3>
+    <div class="lchips" id="lchips"></div>
+  </section>
+
+  <footer>
+    <p>Scores are on held-out photographs never used for training: a per-photo colour transform is fitted on the left half of each photo and PSNR/SSIM are measured on the right half. 3DGS models were scored at 1400 px, NeRF at 640 px (re-scoring the splats at 640 px changed PSNR by only +0.17 dB on average).</p>
+    <p>Camera poses: MegaScenes (COLMAP reconstructions of Wikimedia Commons photos). Photographs: Wikimedia Commons contributors. Map boundary: Natural Earth, India point of view (public domain). The 3D models are 3D Gaussian Splatting reconstructions, shown with simplified colour and cropped to the monument so they load in a browser.</p>
+  </footer>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mname" hidden>
+  <div class="mbar">
+    <div><h2 id="mname">–</h2><div class="sub" id="msub">drag to orbit · scroll or pinch to zoom · double-click to reset</div></div>
+    <button class="close" id="close" type="button">Close</button>
+  </div>
+  <div class="stage" id="stage" tabindex="0" aria-label="3D model. Drag to orbit, scroll to zoom, arrow keys to turn.">
+    <canvas id="cv"></canvas>
+    <div class="badge" id="badge" hidden></div>
+    <svg class="mdial" id="mdial" viewBox="0 0 160 160" aria-hidden="true"></svg>
+    <div class="loading" id="loading"><div class="progress"><span id="ptext">loading model…</span><div class="bar"><div id="pbar"></div></div></div></div>
+  </div>
+  <div class="mfoot"><span id="mfacts">–</span><span id="mfootnote">The dial shows, from above, how many photos were taken from each direction. Sides with none are the model guessing.</span></div>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let M = [], byKey = {}, cur = null, src = "nerf";
+
+  // ---------------- map
+  function drawMap(geo) {
+    const svg = $("map"), W = geo.W, H = geo.H, NS = "http://www.w3.org/2000/svg";
+    svg.setAttribute("viewBox", `-70 0 ${W + 70} ${H}`);  // room on the left for right-aligned labels
+    const land = document.createElementNS(NS, "path"); land.setAttribute("d", geo.d); land.setAttribute("class", "land"); svg.appendChild(land);
+    const proj = (lon, lat) => [(lon - geo.LON0) * geo.C * geo.S, (geo.LAT1 - lat) * geo.S];
+    // labels sit in two columns beside the map so close neighbours (Delhi, Agra, Hampi, the Hoysala temples) stay readable
+    const LX = { L: 185, R: 452 };
+    M.forEach(m => {
+      const [x, y] = proj(m.lon, m.lat);
+      const g = document.createElementNS(NS, "g");
+      g.setAttribute("class", "pin"); g.setAttribute("tabindex", "0"); g.setAttribute("role", "button");
+      g.setAttribute("aria-label", `${m.name}, ${m.place}`); g.dataset.key = m.key;
+      let lx = LX[m.side], ly = m.ly;
+      if (m.key === "Victoria_Memorial_Kolkata") lx = 735;
+      if (m.key === "Konark_Sun_Temple") lx = 668;
+      if (m.key === "Shore_Temple") lx = 470;
+      if (m.key === "Charminar") lx = 432;
+      if (m.key === "Gateway_of_India") lx = 140;
+      const anchor = m.side === "L" ? "end" : "start", gap = m.side === "L" ? 8 : -8;
+      g.innerHTML =
+        `<line class="lead" x1="${x.toFixed(1)}" y1="${y.toFixed(1)}" x2="${(lx + gap).toFixed(1)}" y2="${(ly - 6).toFixed(1)}"/>` +
+        `<circle class="dot" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="6.5"/>` +
+        `<text class="lbl" x="${lx}" y="${ly}" text-anchor="${anchor}">${m.name}</text>` +
+        `<text class="sub" x="${lx}" y="${ly + 17}" text-anchor="${anchor}">${m.place.split(",")[0]}</text>`;
+      let t = null;
+      g.addEventListener("mouseenter", () => { clearTimeout(t); t = setTimeout(() => select(m.key), 90); });
+      g.addEventListener("mouseleave", () => clearTimeout(t));
+      g.addEventListener("click", () => { select(m.key); if (window.innerWidth < 900) $("card").scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" }); });
+      g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); select(m.key); if (e.key === "Enter") open3d(); } });
+      svg.appendChild(g);
+      // generous invisible hover target around the label and the dot
+      const bb = g.getBBox(), hit = document.createElementNS(NS, "rect");
+      hit.setAttribute("x", (bb.x - 6).toFixed(1)); hit.setAttribute("y", (bb.y - 4).toFixed(1));
+      hit.setAttribute("width", (bb.width + 12).toFixed(1)); hit.setAttribute("height", (bb.height + 8).toFixed(1));
+      hit.setAttribute("fill", "transparent"); hit.setAttribute("pointer-events", "all");
+      g.insertBefore(hit, g.firstChild);
+    });
+  }
+
+  // ---------------- card
+  const video = $("video");
+  function polar(a, r, c = 50) { const t = (a - 90) * Math.PI / 180; return [c + r * Math.cos(t), c + r * Math.sin(t)]; }
+  function arcPath(a0, a1, r, c = 50) {
+    const [x0, y0] = polar(a0, r, c), [x1, y1] = polar(a1, r, c);
+    return `M${x0.toFixed(2)},${y0.toFixed(2)} A${r},${r} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(2)},${y1.toFixed(2)}`;
+  }
+  function select(key) {
+    const m = byKey[key]; if (!m || cur === m) return;
+    cur = m;
+    document.querySelectorAll(".pin").forEach(p => p.classList.toggle("on", p.dataset.key === key));
+    document.querySelectorAll(".lchip").forEach(c => c.setAttribute("aria-pressed", String(c.dataset.key === key)));
+    $("name").textContent = m.name; $("place").textContent = m.place;
+    $("arc").textContent = m.arc >= 350 ? "360°" : Math.round(m.arc) + "°";
+    $("photos").textContent = m.photos;
+    $("gs").textContent = `${m.gs_psnr.toFixed(1)} · ${m.gs_ssim.toFixed(2)}` + (m.gs_refit ? " (refit)" : "");
+    $("nerf").textContent = m.nerf_psnr != null ? `${m.nerf_psnr.toFixed(1)}` + (m.nerf_ssim != null ? ` · ${m.nerf_ssim.toFixed(2)}` : "") : "–";
+    $("nsplat").textContent = `${m.splats.toLocaleString("en-IN")} splats · loads ${(m.splats * 32 / 1e6).toFixed(1)} MB`;
+    $("note").hidden = !m.note; $("note").textContent = m.note || "";
+    const cov = m.arc >= 350 ? 359.9 : m.arc;
+    $("dial").innerHTML = `<circle cx="50" cy="50" r="38" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="3 4"/>` +
+      `<path d="${arcPath(0, cov, 38)}" fill="none" stroke="var(--sandstone)" stroke-width="7" stroke-linecap="round"/>` +
+      `<rect x="43" y="43" width="14" height="14" rx="2" fill="var(--raised)" stroke="var(--muted)"/>`;
+    const gsBtn = document.querySelector('.tab[data-src="gs"]');
+    gsBtn.hidden = !m.gs_video;
+    if (!m.gs_video && src === "gs") src = "nerf";
+    setVideo();
+  }
+  function setVideo() {
+    document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-pressed", String(t.dataset.src === src)));
+    video.poster = cur.key + "_poster.jpg";
+    video.src = cur.key + (src === "gs" ? "_gs.mp4" : "_hover.mp4");
+    $("vchip").textContent = (src === "gs" ? "3D Gaussian Splatting" : "NeRF") + " flythrough · drag to turn";
+    if (!reduce) video.play().catch(() => {});
+  }
+  document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", e => { e.stopPropagation(); src = t.dataset.src; setVideo(); }));
+
+  // drag to scrub the flythrough (frames are keyframed every 6, so seeking is quick)
+  const vid = $("vid"); let scrub = null, resume = null;
+  vid.addEventListener("pointerdown", e => {
+    if (e.target.closest(".tabs") || !video.duration) return;
+    vid.setPointerCapture(e.pointerId); clearTimeout(resume); video.pause();
+    scrub = { x: e.clientX, t: video.currentTime };
+  });
+  vid.addEventListener("pointermove", e => {
+    if (!scrub) return;
+    const d = video.duration, dt = (e.clientX - scrub.x) / vid.clientWidth * d;
+    video.currentTime = ((scrub.t + dt) % d + d) % d;
+  });
+  const endScrub = () => { if (!scrub) return; scrub = null; if (!reduce) resume = setTimeout(() => video.play().catch(() => {}), 2500); };
+  vid.addEventListener("pointerup", endScrub); vid.addEventListener("pointercancel", endScrub);
+
+  // ---------------- 3D viewer (WebGL2 Gaussian splat renderer, depth-sorted in a worker)
+  const stage = $("stage"), cv = $("cv"), loading = $("loading"), modal = $("modal");
+  let gl = null, prog, vao, idxBuf, tex, worker, U = {};
+  let count = 0, sortBusy = false, sortDirty = true, sceneId = 0, loaded = false, info = null, hist = new Array(36).fill(0);
+  let needDraw = true, lastSortView = null, running = false, interacted = false;
+  const cam = { theta: 0, elev: 5, dist: 2.7, target: [0, 0.12, 0] };
+  let start = { theta: 0, elev: 5, dist: 2.7 };
+  const VFOV = 50 * Math.PI / 180;
+
+  function initGL() {
+    gl = cv.getContext("webgl2", { antialias: false, premultipliedAlpha: true, alpha: false });
+    if (!gl) return false;
+    const VS = `#version 300 es
+precision highp float; precision highp int;
+uniform highp usampler2D u_tex;
+uniform mat4 u_view;
+uniform vec2 u_focal;
+uniform vec2 u_vp;
+uniform float u_near;
+in vec2 a_corner;
+in uint a_index;
+out vec4 v_col;
+out vec2 v_pos;
+void main() {
+  uint i2 = a_index * 2u;
+  ivec2 t0 = ivec2(int(i2 & 2047u), int(i2 >> 11));
+  uvec4 A = texelFetch(u_tex, t0, 0);
+  uvec4 B = texelFetch(u_tex, t0 + ivec2(1, 0), 0);
+  vec4 cam = u_view * vec4(uintBitsToFloat(A.xyz), 1.0);
+  if (cam.z < u_near) { gl_Position = vec4(0.0, 0.0, 2.0, 1.0); return; }
+  vec2 ctr = vec2(u_focal.x * cam.x / cam.z, u_focal.y * cam.y / cam.z);
+  if (abs(ctr.x) > 0.65 * u_vp.x || abs(ctr.y) > 0.65 * u_vp.y) { gl_Position = vec4(0.0, 0.0, 2.0, 1.0); return; }
+  vec3 s = uintBitsToFloat(B.xyz);
+  vec4 q = normalize((vec4(float(B.w & 255u), float((B.w >> 8) & 255u), float((B.w >> 16) & 255u), float(B.w >> 24)) - 128.0) / 128.0);
+  float w = q.x, x = q.y, y = q.z, z = q.w;
+  mat3 R = mat3(1.0 - 2.0 * (y * y + z * z), 2.0 * (x * y + w * z), 2.0 * (x * z - w * y),
+                2.0 * (x * y - w * z), 1.0 - 2.0 * (x * x + z * z), 2.0 * (y * z + w * x),
+                2.0 * (x * z + w * y), 2.0 * (y * z - w * x), 1.0 - 2.0 * (x * x + y * y));
+  mat3 M = R * mat3(s.x, 0.0, 0.0, 0.0, s.y, 0.0, 0.0, 0.0, s.z);
+  float zc = cam.z;
+  mat3 J = mat3(u_focal.x / zc, 0.0, 0.0, 0.0, u_focal.y / zc, 0.0, -u_focal.x * cam.x / (zc * zc), -u_focal.y * cam.y / (zc * zc), 0.0);
+  mat3 T = J * mat3(u_view) * M;
+  mat3 C = T * transpose(T);
+  float a = C[0][0] + 0.3, b = C[0][1], c = C[1][1] + 0.3;
+  float mid = 0.5 * (a + c), rad = length(vec2(0.5 * (a - c), b));
+  float l1 = mid + rad, l2 = max(mid - rad, 0.1);
+  vec2 v1 = abs(b) < 1e-7 ? (a >= c ? vec2(1.0, 0.0) : vec2(0.0, 1.0)) : normalize(vec2(b, l1 - a));
+  vec2 maj = min(sqrt(2.0 * l1), 1024.0) * v1;
+  vec2 mnr = min(sqrt(2.0 * l2), 1024.0) * vec2(-v1.y, v1.x);
+  vec2 px = ctr + a_corner.x * maj + a_corner.y * mnr;
+  gl_Position = vec4(px.x / (0.5 * u_vp.x), -px.y / (0.5 * u_vp.y), 0.0, 1.0);
+  v_col = vec4(float(A.w & 255u), float((A.w >> 8) & 255u), float((A.w >> 16) & 255u), float(A.w >> 24)) / 255.0;
+  v_pos = a_corner;
+}`;
+    const FS = `#version 300 es
+precision highp float;
+in vec4 v_col;
+in vec2 v_pos;
+out vec4 o;
+void main() {
+  float A = -dot(v_pos, v_pos);
+  if (A < -4.0) discard;
+  float B = exp(A) * v_col.a;
+  if (B < 1.0 / 255.0) discard;
+  o = vec4(B * v_col.rgb, B);
+}`;
+    const sh = (type, srcText) => { const s = gl.createShader(type); gl.shaderSource(s, srcText); gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
+    prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
+    gl.useProgram(prog);
+    ["u_view", "u_focal", "u_vp", "u_near", "u_tex"].forEach(n => U[n] = gl.getUniformLocation(prog, n));
+    gl.uniform1i(U.u_tex, 0);
+    vao = gl.createVertexArray(); gl.bindVertexArray(vao);
+    const cb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, cb);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-2, -2, 2, -2, 2, 2, -2, 2]), gl.STATIC_DRAW);
+    const aC = gl.getAttribLocation(prog, "a_corner"); gl.enableVertexAttribArray(aC); gl.vertexAttribPointer(aC, 2, gl.FLOAT, false, 0, 0);
+    idxBuf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, idxBuf);
+    const aI = gl.getAttribLocation(prog, "a_index"); gl.enableVertexAttribArray(aI); gl.vertexAttribIPointer(aI, 1, gl.UNSIGNED_INT, 0, 0); gl.vertexAttribDivisor(aI, 1);
+    tex = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.disable(gl.DEPTH_TEST); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    worker = new Worker(URL.createObjectURL(new Blob([`
+      let pos = null, n = 0;
+      onmessage = e => {
+        if (e.data.pos) { pos = e.data.pos; n = pos.length / 3; return; }
+        if (!pos) return;
+        const v = e.data.view, id = e.data.id;
+        const depth = new Float32Array(n); let mn = Infinity, mx = -Infinity;
+        for (let i = 0; i < n; i++) { const d = v[2] * pos[3*i] + v[6] * pos[3*i+1] + v[10] * pos[3*i+2] + v[14]; depth[i] = d; if (d < mn) mn = d; if (d > mx) mx = d; }
+        const NB = 65536, counts = new Uint32Array(NB), sc = (NB - 1) / ((mx - mn) || 1), key = new Uint16Array(n);
+        for (let i = 0; i < n; i++) { const k = ((mx - depth[i]) * sc) | 0; key[i] = k; counts[k]++; }
+        for (let k = 1; k < NB; k++) counts[k] += counts[k - 1];
+        const out = new Uint32Array(n);
+        for (let i = n - 1; i >= 0; i--) out[--counts[key[i]]] = i;
+        postMessage({ idx: out, id }, [out.buffer]);
+      };`], { type: "text/javascript" })));
+    worker.onmessage = e => {
+      sortBusy = false;
+      if (e.data.id !== sceneId) return;
+      gl.bindBuffer(gl.ARRAY_BUFFER, idxBuf); gl.bufferData(gl.ARRAY_BUFFER, e.data.idx, gl.DYNAMIC_DRAW);
+      count = e.data.idx.length; needDraw = true;
+    };
+    return true;
+  }
+
+  function viewMatrix() {
+    const t = cam.theta * Math.PI / 180, e = cam.elev * Math.PI / 180, T = cam.target;
+    const p = [T[0] + cam.dist * Math.cos(e) * Math.sin(t), T[1] + cam.dist * Math.sin(e), T[2] + cam.dist * Math.cos(e) * Math.cos(t)];
+    let f = [T[0] - p[0], T[1] - p[1], T[2] - p[2]]; const fl = Math.hypot(...f); f = f.map(v => v / fl);
+    let r = [-f[2], 0, f[0]]; const rl = Math.hypot(...r); r = r.map(v => v / rl);
+    const d = [f[1] * r[2] - f[2] * r[1], f[2] * r[0] - f[0] * r[2], f[0] * r[1] - f[1] * r[0]];
+    const dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+    return new Float32Array([r[0], d[0], f[0], 0, r[1], d[1], f[1], 0, r[2], d[2], f[2], 0, -dot(r, p), -dot(d, p), -dot(f, p), 1]);
+  }
+  function draw() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    const w = Math.max(1, Math.round(stage.clientWidth * dpr)), h = Math.max(1, Math.round(stage.clientHeight * dpr));
+    if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; }
+    gl.viewport(0, 0, cv.width, cv.height);
+    gl.clearColor(0.039, 0.035, 0.031, 1); gl.clear(gl.COLOR_BUFFER_BIT);
+    const V = viewMatrix();
+    if (loaded && !sortBusy) {
+      const moved = !lastSortView || Math.abs(V[2] - lastSortView[2]) + Math.abs(V[6] - lastSortView[6]) + Math.abs(V[10] - lastSortView[10]) + Math.abs(V[14] - lastSortView[14]) > 0.01;
+      if (moved || sortDirty) { sortBusy = true; sortDirty = false; lastSortView = V; worker.postMessage({ view: V, id: sceneId }); }
+    }
+    if (count) {
+      const fy = (cv.height / 2) / Math.tan(VFOV / 2);
+      gl.useProgram(prog);
+      gl.uniformMatrix4fv(U.u_view, false, V); gl.uniform2f(U.u_focal, fy, fy); gl.uniform2f(U.u_vp, cv.width, cv.height);
+      gl.uniform1f(U.u_near, Math.max(0.05, cam.dist - (info ? info.near_margin || 1.15 : 1.15)));
+      gl.bindVertexArray(vao); gl.drawArraysInstanced(gl.TRIANGLE_FAN, 0, 4, count);
+    }
+    hud();
+  }
+  const DIAL_NOTE = "The dial shows, from above, how many photos were taken from each direction. Sides with none are the model guessing.";
+  function zclamp(d) { return Math.max(info && info.min_dist || 0.9, Math.min(info && info.max_dist || 6, d)); }
+  function buildDial() {
+    hist = new Array(36).fill(0);
+    $("mdial").style.display = info.aerial ? "none" : ""; $("mfootnote").textContent = info.aerial ? "Merged model from tourist photos plus a drone video, so it is seen from every side and from above. Zoom out to see the whole garden." : DIAL_NOTE;
+    info.photo_theta.forEach(t => { hist[Math.floor((((t % 360) + 360) % 360) / 10) % 36]++; });
+    const mx = Math.max(...hist, 1); let bars = "";
+    hist.forEach((h, k) => {
+      const a0 = k * 10 + 1, a1 = k * 10 + 9, r0 = 34, r1 = 34 + (h ? 6 + 30 * h / mx : 1.5);
+      const P = [polar(a0, r0, 80), polar(a1, r0, 80), polar(a1, r1, 80), polar(a0, r1, 80)];
+      bars += `<path d="M${P.map(q => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(" L")} Z" fill="${h ? "var(--sandstone)" : "var(--line)"}" opacity="${h ? (0.35 + 0.65 * h / mx).toFixed(2) : 1}"/>`;
+    });
+    $("mdial").innerHTML = bars + `<rect x="72" y="72" width="16" height="16" rx="2" fill="var(--raised)" stroke="var(--muted)"/>` +
+      `<line id="ray" x1="80" y1="80" x2="80" y2="10" stroke="var(--fg)" opacity="0.4"/><circle id="camdot" cx="80" cy="10" r="6" fill="var(--fg)" stroke="var(--ground)" stroke-width="2"/>`;
+  }
+  function hud() {
+    if (!info) return;
+    const a = ((cam.theta % 360) + 360) % 360, [x, y] = polar(a, 70, 80), c = $("camdot"), r = $("ray");
+    if (c) { c.setAttribute("cx", x.toFixed(1)); c.setAttribute("cy", y.toFixed(1)); r.setAttribute("x2", x.toFixed(1)); r.setAttribute("y2", y.toFixed(1)); }
+    const k = Math.floor(a / 10) % 36, near = hist[k] + hist[(k + 1) % 36] + hist[(k + 35) % 36], b = $("badge");
+    b.hidden = !loaded;
+    if (info.aerial) { b.className = "badge"; b.textContent = "Tourist photos + drone video"; return; }
+    if (near === 0) { b.className = "badge warn"; b.textContent = "No photos from this side: the model is guessing"; }
+    else { b.className = "badge"; b.textContent = hist[k] + " photos taken from this direction"; }
+  }
+
+  async function load(m) {
+    const my = ++sceneId; loaded = false; count = 0; needDraw = true; interacted = false;
+    loading.hidden = false; loading.innerHTML = '<div class="progress"><span id="ptext">loading ' + m.name + '…</span><div class="bar"><div id="pbar"></div></div></div>';
+    try {
+      info = await (await fetch(m.key + ".json")).json();
+      if (my !== sceneId) return;
+      buildDial();
+      let best = 0, bv = -1;
+      for (let k = 0; k < 36; k++) { const v = hist[(k + 35) % 36] + 2 * hist[k] + hist[(k + 1) % 36]; if (v > bv) { bv = v; best = k; } }
+      start = { theta: info.start_theta != null ? info.start_theta : best * 10 + 5, elev: info.start_elev, dist: info.start_dist };
+      cam.target = [0, info.target_y != null ? info.target_y : 0.12, 0];
+      Object.assign(cam, start);
+      $("mfacts").textContent = info.aerial ? `${info.n.toLocaleString("en-IN")} splats · tourist photos + drone video` : `${info.n.toLocaleString("en-IN")} splats · ${info.n_photos} photos · ${info.arc_deg >= 350 ? "photographed all round" : Math.round(info.arc_deg) + "° photographed"}`;
+      const res = await fetch(m.key + ".splat.wasm");  // raw 32-byte splat records (named .wasm so the host serves them as binary)
+      if (!res.ok) throw new Error("http " + res.status);
+      const total = +res.headers.get("content-length") || info.n * 32;
+      const buf = new Uint8Array(info.n * 32); let got = 0; const rd = res.body.getReader();
+      for (;;) {
+        const { done, value } = await rd.read(); if (done) break;
+        buf.set(value.subarray(0, Math.max(0, Math.min(value.length, buf.length - got))), got); got += value.length;
+        const pb = $("pbar"); if (pb) pb.style.width = Math.min(100, 100 * got / total).toFixed(1) + "%";
+      }
+      if (my !== sceneId) return;
+      const n = info.n, src32 = new Uint32Array(buf.buffer), f32 = new Float32Array(buf.buffer);
+      const H = Math.ceil(2 * n / 2048), tdata = new Uint32Array(2048 * H * 4), pos = new Float32Array(3 * n);
+      for (let i = 0; i < n; i++) {
+        const o = 8 * i;
+        tdata[o] = src32[o]; tdata[o + 1] = src32[o + 1]; tdata[o + 2] = src32[o + 2]; tdata[o + 3] = src32[o + 6];
+        tdata[o + 4] = src32[o + 3]; tdata[o + 5] = src32[o + 4]; tdata[o + 6] = src32[o + 5]; tdata[o + 7] = src32[o + 7];
+        pos[3 * i] = f32[o]; pos[3 * i + 1] = f32[o + 1]; pos[3 * i + 2] = f32[o + 2];
+      }
+      gl.bindTexture(gl.TEXTURE_2D, tex);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA32UI, 2048, H, 0, gl.RGBA_INTEGER, gl.UNSIGNED_INT, tdata);
+      worker.postMessage({ pos }, [pos.buffer]);
+      loaded = true; sortDirty = true; lastSortView = null; loading.hidden = true; needDraw = true; draw();
+    } catch (err) {
+      if (my === sceneId) loading.innerHTML = '<p class="err">The 3D model did not load. Check your connection, close this and try again.</p>';
+    }
+  }
+
+  let lastFocus = null, prevT = performance.now();
+  function frame(now) {
+    if (!running) return;
+    const dt = Math.min(0.05, (now - prevT) / 1000); prevT = now;
+    if (!reduce && !interacted && loaded) { cam.theta += 8 * dt; needDraw = true; }
+    if (needDraw || sortBusy) { needDraw = false; draw(); }
+    requestAnimationFrame(frame);
+  }
+  function open3d() {
+    if (!cur) return;
+    lastFocus = document.activeElement;
+    modal.hidden = false; document.body.style.overflow = "hidden";
+    $("mname").textContent = cur.name;
+    if (!gl) {
+      let ok = false; try { ok = initGL(); } catch (e) { ok = false; }
+      if (!ok) { loading.hidden = false; loading.innerHTML = '<p class="err">This browser has no WebGL2, which the 3D viewer needs. Try a recent Chrome, Safari or Firefox.</p>'; $("close").focus(); return; }
+    }
+    video.pause();
+    running = true; prevT = performance.now(); requestAnimationFrame(frame);
+    load(cur);
+    $("close").focus();
+  }
+  function close3d() {
+    modal.hidden = true; running = false; sceneId++; document.body.style.overflow = "";
+    if (!reduce) video.play().catch(() => {});
+    if (lastFocus) lastFocus.focus();
+  }
+  $("open3d").addEventListener("click", open3d);
+  $("close").addEventListener("click", close3d);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !modal.hidden) close3d(); });
+
+  // orbit controls
+  const pts = new Map(); let pinch0 = 0, dist0 = 0;
+  stage.addEventListener("pointerdown", e => { stage.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); stage.classList.add("dragging"); interacted = true;
+    if (pts.size === 2) { const [a, b] = [...pts.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); dist0 = cam.dist; } });
+  stage.addEventListener("pointermove", e => {
+    if (!pts.has(e.pointerId)) return;
+    const prev = pts.get(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pts.size === 1) { cam.theta -= (e.clientX - prev[0]) * 0.35; cam.elev = Math.max(-10, Math.min(80, cam.elev + (e.clientY - prev[1]) * 0.3)); }
+    else if (pts.size === 2 && pinch0) { const [a, b] = [...pts.values()]; cam.dist = zclamp(dist0 * pinch0 / Math.max(1, Math.hypot(a[0] - b[0], a[1] - b[1]))); }
+    needDraw = true;
+  });
+  const up = e => { pts.delete(e.pointerId); if (!pts.size) stage.classList.remove("dragging"); pinch0 = 0; };
+  stage.addEventListener("pointerup", up); stage.addEventListener("pointercancel", up);
+  stage.addEventListener("wheel", e => { e.preventDefault(); interacted = true; cam.dist = zclamp(cam.dist * Math.exp(e.deltaY * 0.0012)); needDraw = true; }, { passive: false });
+  stage.addEventListener("dblclick", () => { Object.assign(cam, start); needDraw = true; });
+  stage.addEventListener("keydown", e => {
+    const k = e.key; if (!["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "+", "-", "="].includes(k)) return;
+    e.preventDefault(); interacted = true;
+    if (k === "ArrowLeft") cam.theta -= 5; if (k === "ArrowRight") cam.theta += 5;
+    if (k === "ArrowUp") cam.elev = Math.min(80, cam.elev + 4); if (k === "ArrowDown") cam.elev = Math.max(-10, cam.elev - 4);
+    if (k === "+" || k === "=") cam.dist = zclamp(cam.dist * 0.9); if (k === "-") cam.dist = zclamp(cam.dist * 1.1);
+    needDraw = true;
+  });
+  new ResizeObserver(() => { needDraw = true; }).observe(stage);
+
+  // ---------------- boot
+  Promise.all([fetch("monuments.json").then(r => r.json()), fetch("india_map.json").then(r => r.json())]).then(([ms, geo]) => {
+    M = ms; M.forEach(m => byKey[m.key] = m);
+    drawMap(geo);
+    const lc = $("lchips");
+    [...M].sort((a, b) => b.lat - a.lat).forEach(m => {
+      const b = document.createElement("button"); b.className = "lchip"; b.type = "button"; b.dataset.key = m.key; b.textContent = m.name + (m.name.startsWith("Chennakesava") ? ", " + m.place.split(",")[0] : "");
+      b.addEventListener("click", () => select(m.key)); lc.appendChild(b);
+    });
+    select("Taj_Mahal");
+  }).catch(() => { $("name").textContent = "The monument list did not load. Reload the page to try again."; });
+})();
+</script>
+
+</body>
+</html>

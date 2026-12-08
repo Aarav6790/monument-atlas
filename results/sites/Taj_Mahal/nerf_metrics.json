@@ -1,0 +1,19 @@
+{
+ "scene_id": 113197,
+ "label": "Taj Mahal",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 290,
+ "n_test": 42,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 16.812609586961166,
+ "ssim": 0.6114157942079362,
+ "psnr_identity_colour": 14.430029275415203,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 40.564067832628886,
+ "eval_minutes": 8.043910936514537,
+ "arc_deg": 360.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}

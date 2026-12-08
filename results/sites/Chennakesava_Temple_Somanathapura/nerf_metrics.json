@@ -1,0 +1,19 @@
+{
+ "scene_id": 203574,
+ "label": "Chennakesava Temple, Somanathapura",
+ "method": "our NeRF (recon/nerf.py: tri-plane+voxel grid, NeRF-W appearance, mip-NeRF360 contraction)",
+ "n_train": 303,
+ "n_test": 44,
+ "iters": 6000,
+ "rays_per_iter": 4096,
+ "train_resolution_max_side": 640,
+ "eval_resolution": "rendered at training res, bicubic-upsampled to full dataset res, scored at full res",
+ "psnr": 12.798695038165057,
+ "ssim": 0.3722327280450951,
+ "psnr_identity_colour": 11.83004446305306,
+ "eval_protocol": "appearance fitted on left half, scored on right half (same as train_gs.py); test = every 8th frame",
+ "train_minutes": 30.650522780418395,
+ "eval_minutes": 5.864234606424968,
+ "arc_deg": 220.0,
+ "hardware": "Apple M4, 16 GB, PyTorch MPS"
+}
